@@ -55,7 +55,7 @@ createTime: 2026/12/20 08:24:00
 
 ### 1. 提问态度
 
-请先端正态度：是您请求别人回答，而非要求别人回复。根据 ClassSoftwareHub 开源许可，ClassSoftwareHub 开发者对您不承担任何责任，也不提供任何担保，社区其他成员亦是如此。
+请先端正态度：是您请求别人回答，而非要求别人回复。根据 ClassSoftwareHub 开源许可，ClassSoftwareHub 开发者对您不承担任何责任，也不提供任何担保，社区其他成员亦是如此。在提问前请先阅读[提问的智慧](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/blob/main/README-zh_CN.md))
 
 ### 2. 提问前先搜索
 
