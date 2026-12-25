@@ -15,6 +15,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: 取出源码
         uses: actions/checkout@v4
@@ -46,6 +47,7 @@ jobs:
   publish-ecs-branch:
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: write
     steps:
@@ -66,4 +68,8 @@ jobs:
           git config core.quotePath false
           git add -A
           git commit -q -m "deploy: ${GITHUB_SHA::7}"
-          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/deploy-ecs
+          for i in 1 2 3 4; do
+            if git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/deploy-ecs; then break; fi
+            if [ "$i" = 4 ]; then echo "::error::发布 deploy-ecs 分支失败（已重试 4 次）"; exit 1; fi
+            sleep $((RANDOM % 4 + 2))
+          done
