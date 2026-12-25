@@ -1,0 +1,48 @@
+# ClassSoftwareHubThis file contains links to all documentation sections.
+
+## Table of Contents
+
+### 常见问题
+
+- [基础设置问题](/faq/basic-settings.md)
+- [提交与反馈问题](/faq/ipc-url-faq.md)
+- [启动与安装问题](/faq/startup-issues.md)
+
+### 文档
+
+- [概览](/doc/overview.md)
+- [网页端使用说明](/doc/guide/web.md)
+- [桌面端使用说明](/doc/guide/desktop.md)
+- [桌面端（Windows 10）使用说明](/doc/guide/win10.md)
+- [Windows 7 版本使用说明](/doc/guide/win7.md)
+- [管理员指南](/doc/guide/admin.md)
+- [常见问题](/doc/guide/faq.md)
+- [故障排查](/doc/guide/troubleshooting.md)
+- [接口清单](/doc/appendix/api.md)
+- [配置项清单](/doc/appendix/config.md)
+- [数据模型清单](/doc/appendix/models.md)
+- [脚本清单](/doc/appendix/scripts.md)
+- [术语表](/doc/appendix/glossary.md)
+
+### 开发
+
+- [开发文档](/dev/index.md)
+- [总体架构与仓库关系](/dev/architecture.md)
+- [技术栈与目录结构](/dev/stack.md)
+- [环境要求](/dev/requirements.md)
+- [构建、运行与测试](/dev/build.md)
+- [配置说明](/dev/config.md)
+- [网页端开发说明](/dev/web.md)
+- [桌面端（Win10）开发说明](/dev/desktop.md)
+- [Windows 7 兼容开发说明](/dev/win7.md)
+- [接口与数据模型](/dev/api.md)
+- [CI/CD 与发布](/dev/cicd.md)
+- [安全与权限](/dev/security.md)
+- [贡献指南](/dev/contribute.md)
+
+### Others
+
+- [社区规范](/community.md)
+- [下载](/download.md)
+- [致谢与许可](/friends.md)
+- [团队](/team.md)

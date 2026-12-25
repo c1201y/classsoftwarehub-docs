@@ -1,0 +1,3 @@
+Sitemap: https://docs.classsoftwarehub.cn/sitemap.xml
+User-agent:*
+Disallow:

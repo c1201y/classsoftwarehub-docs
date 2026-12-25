@@ -1,0 +1,3814 @@
+---
+url: /community.md
+---
+# ClassSoftwareHub 用户交流社区规范
+
+欢迎来到 ClassSoftwareHub 用户交流社区！您可以在这里讨论与 ClassSoftwareHub 软件相关的内容、提出问题，也可以闲聊交流。为维护良好的交流环境，请在交流时遵守以下规则。
+
+## 一、基本规范
+
+交流时请遵守相关法律法规，禁止以任何形式（包括但不限于直接或间接提及、转发）发布以下内容：
+
+1. 涉黄、涉赌、涉毒、恐怖暴力等违法违规内容；
+2. 涉政、涉宗等敏感或违法言论；
+3. 侵犯他人隐私或冒充他人的内容；
+4. VPN 及其他可用于绕过网络防火墙的工具、技术和方法；
+5. 可能令人不适的内容；
+6. 包含任何形式（包括但不限于直接/间接链接、二维码、口令）的指向异常社群、网站等平台的推广内容；
+7. 其他违反相关法律法规的内容。
+
+为保护未成年人身心健康，您必须年满 13 周岁才能加入本社区并参与交流。
+
+禁止发布包含病毒、木马等恶意内容的文件和链接。
+
+禁止发布商业广告。
+
+禁止骚扰其他社区成员。
+
+请友好交流，提倡在社区中传播正能量，不宜过度传播负能量。
+
+如果您不确定要发布的内容是否违反上述规定，那么最好不要发布。
+
+## 二、交流秩序
+
+可以适度复读，但不得单人刷屏或实施其他可能干扰他人正常交流的行为。有以下行为之一者，即视为干扰他人正常交流并将受到处罚：
+
+1. 刷屏：在 5 分钟内发布超过 3 条相同或相似的消息；
+2. 频繁调用机器人功能：在 10 分钟内以任意形式主动调用机器人超过 3 次；
+3. 戳一戳刷屏：在 10 分钟内对任意目标发送超过 3 次戳一戳消息，或对单个目标发送超过 1 次戳一戳消息；
+4. 过度复读：发送与 30 分钟内其他成员所发消息相同或类似的消息，且使 30 分钟内相同或类似的消息数量超过 75 条；
+5. 其他可能干扰他人正常交流的行为。
+
+已撤回的消息也计入上述消息数量。计时以消息发送时间为基准，向前追溯 X 分钟（含边界时刻）。例如，“30 分钟内”是指从当前消息发布时起，向前追溯 30 分钟（含边界时刻）的时间范围。
+
+## 三、机器人管理
+
+邀请机器人进群前，请先征得管理员同意，否则机器人将被清退，且邀请者也会受到处罚。
+
+“机器人”指由程序全部或部分控制，能够根据群聊活动自动做出回应的账号。账号是否同时由真人操作，不影响其被认定为机器人。
+
+目前暂停对新增机器人申请的受理。
+
+## 四、提问与求助
+
+### 1. 提问态度
+
+请先端正态度：是您请求别人回答，而非要求别人回复。根据 ClassSoftwareHub 开源许可，ClassSoftwareHub 开发者对您不承担任何责任，也不提供任何担保，社区其他成员亦是如此。在提问前请先阅读[提问的智慧](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/blob/main/README-zh_CN.md))
+
+### 2. 提问前先搜索
+
+提问前，请在以下渠道搜索相关问题及其答案：
+
+* 常见问题；
+* Issues；
+* 搜索引擎（必应、百度等）。
+
+如果通过这些渠道未能解决问题，再在社区里提问。
+
+> 注意：如果通过搜索上述链接等方式就能轻易找到问题的答案，很可能没有人会回答您提出的问题。
+
+### 3. 提供足够信息
+
+提问和求助时请提供足够的信息。提供的有效信息越多，就越有可能获得帮助，不要让别人云里雾里。您至少应该提供以下信息，否则即使提问，也没人能帮上您，而且很可能没有人回应您的问题：
+
+1. 您是如何遇到这个问题的，以及如何稳定复现这个问题；
+2. 您做过哪些尝试来缓解或解决这个问题；
+3. 系统环境（如操作系统版本等）；
+4. 程序日志；
+5. 问题发生时的截图和录屏；
+6. 错误堆栈信息（如有）。
+
+在没有错误日志的情况下诊断任何问题无异于闭眼开车。
+—— Apache 官方文档 Getting Started 章节
+
+例如：
+
+✅ 正确示范：
+
+我打开应用后没有任何反应，也没有出现应用主界面或报错窗口。我试过卸载并重新安装软件，但仍然无法解决问题。日志中也没有错误信息，不过我在事件查看器中找到了这样的错误报告：
+
+（错误报告内容）
+
+我的系统版本是 10.0.22000.0，应用版本是 2.0.0.0，能否请人帮忙看看是什么情况？
+
+❌ 错误示范：
+
+没有提供任何有用信息，神仙来了也只能给你算一卦。
+
+* 软件打不开怎么办？
+* XXX 功能为什么无法使用？
+* 我没带日志回来，只记得 XXX 用不了了，能不能先帮我看看什么情况？
+
+如果您要反馈软件 Bug，或者提出功能请求，建议提交一个 Issue。开发者可能会遗漏在聊天中提出的 Bug 反馈和功能请求。
+
+如果无人回答，请先考虑问题是否过于简单；也有可能是在场的人都无法解决。如果对方不再回答，可能是暂时有事离开，或已不愿继续回答。请不要反复 @ 对方或通过私聊打扰对方，这样非常不礼貌。如果对方已经明确表示无力解决，请不要过多打扰。
+
+提出与 ClassSoftwareHub 有关的问题时，请附上日志等诊断信息；否则开发团队不予受理。
+
+## 五、违规处理
+
+如果您违反上述规定，将视情节轻重受到以下处罚：
+
+1. 口头警告、撤回违规内容；
+2. 禁言（24h → 7d → 14d）；
+3. 移出群聊并列入黑名单。
+
+处罚力度会随着违规次数的增加而升级。如果违规情节严重，您可能会直接受到较高等级的处罚。
+
+如果您对处理结果有异议，请在处理后 48 小时内联系管理员申诉。
+
+如果您发现讨论区有异常情况，可以通过私聊向管理员反映。
+
+## 六、结语
+
+感谢您对本规范的支持与配合！希望大家共同营造一个友好、和谐的交流社区。
+
+---
+
+---
+url: /dev/index.md
+---
+# 开发文档
+> **面向参与本项目开发的工程师** - 架构、环境、构建、接口与工程协作
+
+## 阅读顺序
+
+1. [总体架构与仓库关系](./architecture.md) —— 四个仓库的职责、依赖关系与数据流
+2. [技术栈与目录结构](./stack.md) —— 逐仓库的目录职责、核心模块与入口
+3. [环境要求](./requirements.md) —— Node.js、.NET SDK、Windows App SDK、Inno Setup
+4. [构建、运行与测试](./build.md) —— 安装、开发、构建、打包、发布命令
+5. [配置说明](./config.md) —— 环境变量、配置文件、默认值与敏感项
+6. 各端开发 —— [网页端](./web.md)、[Win10 桌面端](./desktop.md)、[Windows 7 兼容](./win7.md)
+7. [接口与数据模型](./api.md) —— 后端路由、下载协议、数据模型
+8. [CI/CD 与发布](./cicd.md) —— 流水线、产物、版本号规则、回滚
+9. [安全与权限](./security.md) —— 鉴权、密钥、签名、日志脱敏
+10. [贡献指南](./contribute.md) —— 分支、提交、代码风格、评审流程
+
+## 一句话概括
+
+网页端仓库是**唯一数据权威源**；后端 `csh-api` 提供提交、反馈、签名、下载票据与公告等动态能力；两个桌面端是**外壳客户端**，均通过 GitHub 公开仓库直读软件数据，安装包不含软件清单（Win7 版仅内置镜像站清单与图标）。
+
+## 仓库一览
+
+| 仓库 | 角色 | 主要语言 / 框架 | 发布物 |
+| --- | --- | --- | --- |
+| `ClassSoftwareHub` | 网站与软件数据权威源 | Vue 3 + Vite + TypeScript | 静态站点（另有单文件 HTML 构建可选） |
+| `csh-api` | 后端 | JavaScript（EdgeOne Pages Functions） | 边缘函数（自动部署） |
+| `ClassSoftwareHub-Desktop` | Win10 桌面端 | C# / WinUI 3 / .NET 10 | Inno Setup 安装包 |
+| `ClassSoftwareHub-windows7` | Win7 兼容桌面端 | C# / Avalonia / .NET 6 | 安装包、便携版 zip |
+
+## 已确认与待确认
+
+**已确认**：四仓职责与数据流、网页端路由与 12 个内置工具、Win10 与 Win7 的版本号规则与更新双通道、两版安装脚本的系统门槛与进程处理策略、日志与缓存目录、后端 EdgeOne 路由与环境变量、OSS 直传 / 票据下载 / 加速签名协议、age 公钥加密联系方式。
+
+**待确认 / 已知遗留**：
+
+| 项 | 说明 |
+| --- | --- |
+| 客户端迁移到新后端 | 网页端源码已切到 `api.classsoftwarehub.cn`；两个桌面端的提交入口仍留有旧域常量，需在后续版本切换 |
+| 访问统计服务 | 旧统计服务 `service.132614.xyz` 仍在用；是否并入 `csh-api` 待定 |
+| Authenticode 签名 | 两个安装脚本均未配置签名工具，当前依赖 `.md5` 校验；是否引入待确认 |
+| 站点内容清单 | `content/manifest.json` 作为备用同步来源尚未正式发布 |
+
+## 代码依据约定
+
+本文档中的命令、路径、端口、环境变量、接口与配置项均来自仓库文件或脚本。关键结论附代码依据，格式为 `相对路径/文件名:行号` 或 `相对路径/文件名`。无法从代码确认的信息统一标注「待确认」。
+
+---
+
+---
+url: /dev/api.md
+---
+# 接口与数据模型
+> 后端路由、请求响应示例、错误码、下载协议、数据模型与迁移方式
+
+## API 清单
+
+后端仓库为 `c1201y/csh-api`，部署于腾讯 EdgeOne Pages，基址 `https://api.classsoftwarehub.cn`，主入口 `functions/api/[[default]].js`。完整路由表见[接口清单](../doc/appendix/api.md)。
+
+### 公共路由
+
+| 路由 | 方法 | 请求 | 响应 | 说明 |
+| --- | --- | --- | --- | --- |
+| `/api/status` | GET | — | 健康检查 JSON | 存储、OSS、GitHub API、加速签名配置、中继、下载模式 |
+| `/api/submit` | POST | 应用字段 + `_` 前缀审核字段 | `{ success: true, message }` 或 `{ error }` | 写入 `submissions/<id>.json` |
+| `/api/echocave` | POST | `{ "text": "…" }` | 同上 | 写入 `submissions/echo-<时间戳>-<随机>.json` |
+| `/api/feedback` | POST | 反馈表单 + age 密文联系方式 | 同上，可能带回 `url` | 拒绝明文 `contact` |
+| `/api/oss-sign` | POST | `{ name, size, contentType, purpose, fp }` | 预签名 PUT 地址 | 只能写指定对象，短时有效 |
+| `/api/mirror-sign` | GET | `u=<GitHub URL>` | `{ url }` 短时签名链接 | 自建加速 |
+| `/api/dl-ticket` | POST | `{ key, 设备指纹 }` | 15 分钟票据 | 每设备每日默认 25 次 |
+| `/api/dl` | GET / HEAD | 票据 | 文件流（支持 Range） | 按模式走中继 / 直连 |
+| `/api/icon` | GET / HEAD | 对象键 | 图片 | 公开只读 |
+| `/api/announce/send` | POST | `{ pairCode, text, from, duration, targets? }` | `{ ok, id, devices }` | 配对码 6 位 |
+| `/api/announce/poll` | GET | `deviceId` + `pairCode` | 公告或 204 | 设备轮询 |
+| `/api/announce/list` | GET | `pairCode` | 设备列表 | 管理端查看 |
+
+### 管理路由（`X-Purge-Token`）
+
+`/api/purge`、`/api/files`、`/api/dl-stats`、`/api/link`、`/api/promote`、`/api/gc`、`/api/registry-sync`、`/api/dl-mode`、`/api/oss-check`。无令牌一律 401。
+
+### 请求示例（提交软件，节选）
+
+```json
+{
+  "id": "7-zip",
+  "name": "7-Zip",
+  "icon": "https://...",
+  "category": "system",
+  "tagline": "开源压缩软件",
+  "description": "…",
+  "version": "26.03",
+  "size": "2.1 MB",
+  "system": "Windows（x86 / x64 / ARM64）",
+  "downloads": [
+    {
+      "platform": "Windows x64 安装版",
+      "kind": "file",
+      "url": "https://github.com/ip7z/7zip/releases/download/26.03/7z2603-x64.msi"
+    }
+  ],
+  "_联系方式": "<age 密文>",
+  "_提交时间": "2026-10-19T12:00:00Z"
+}
+```
+
+## OSS 直传协议
+
+网页端 `src/gallery/ossUpload.ts` 与两个桌面端实现**同一套协议**：
+
+1. 客户端把 `{ name, size, contentType, purpose, fp }` 发给 `/api/oss-sign`，换回预签名 PUT 地址。
+2. 客户端自己 PUT 到 OSS。
+3. 回填的是**对象键**而非公开直链（桶是私有的，直链谁打开都是 403）。
+
+| purpose | 前缀 | 读取路径 |
+| --- | --- | --- |
+| `icon` | `icon/…` | 小图，上传签名上限 1 MB，走 `/api/icon` 公开只读（读取上限 5 MB） |
+| 其他或缺省 | `upload/…`（由 `OSS_PREFIX` 决定） | 私有，下载要过 `/api/dl` 的短时票据闸门 |
+
+::: warning Content-Type 必须一致
+`Content-Type` 是签名的一部分。发的值必须与签名接口回传的值一致，否则 OSS 返回 403 `SignatureDoesNotMatch`。
+:::
+
+单文件上限 2.5 GB（`OSS_MAX_BYTES`）。修改客户端上限时必须同时修改后端常量。
+
+## OSS 下载协议
+
+1. 客户端把 `{ key, 设备指纹 }` 发给 `/api/dl-ticket`。
+2. 后端检查对象前缀（`upload/`、`soft/`、`releases/`）、登记状态与设备今日额度（默认 25 次/天），发一张约 15 分钟票据。
+3. 客户端用票据请求 `/api/dl`，后端按下载模式取流：
+
+| 模式 | 路径 |
+| --- | --- |
+| `auto` | 优先 ECS 中继，失败回退后端直连 OSS |
+| `relay` | 固定 ECS 中继 |
+| `backend` | EdgeOne 函数直连 OSS |
+| `direct` | 票据直接指向 OSS 公网签名地址 |
+
+数据中用 `oss://对象键` 伪协议表示本站对象。票据短时有效，避免永久直链被转发后产生持续流量账单。
+
+## 加速签名协议
+
+1. 客户端带 GitHub 原始地址请求 `/api/mirror-sign`。
+2. 后端校验主机与路径，调用签名节点，返回 `https://download.classsoftwarehub.cn/d?u=&e=&s=`。
+3. nginx 校验签名、有效期与 Referer 白名单后反代 GitHub。
+4. 签名失败时客户端按公共镜像列表回退。
+
+限额：每 IP 每日 20 次（`SIGN_PER_IP_PER_DAY`）、全局每日 3000 次（`SIGN_GLOBAL_PER_DAY`）、全局每日 20 GiB 流量（`SIGN_GLOBAL_BYTES_PER_DAY`）。
+
+## 错误码
+
+### 下载 / 票据
+
+| 码 | 含义 |
+| --- | --- |
+| `unreachable` | 后端或中继不可达 |
+| `quota` | 今日下载额度用尽 |
+| `refused` | 后端明确拒绝（key 非法 / 服务未配置 / 未登记） |
+| `invalid` | 响应形状不对 |
+| `expired` | 票据过期 |
+
+### OSS 上传
+
+| 码 | 含义 |
+| --- | --- |
+| `TooLarge` | 本地预检：超过 2.5 GB |
+| `SignFailed` | 签名接口拒绝（服务未配置 / 用途关闭） |
+| `Unreachable` | 签名接口不可达 |
+| `Network` | 传输中断 |
+| `Aborted` | 用户取消 |
+| `Http` | OSS 拒绝（403 / 400 等） |
+
+### 更新异常
+
+| 异常 | 触发条件 |
+| --- | --- |
+| `ChecksumMismatchException` | 下载包校验不通过；携带算法、期望值、实际值与处置建议 |
+| `MissingChecksumException` | Win7 版专用：发布未提供任何可用校验值（`.md5` 与 SHA256 都没有）时中止更新，绝不执行未校验的安装包。Win10 版当前只记警告并继续，不发该异常 |
+
+### 后端响应约定
+
+成功回 `success: true` 或 `{ ok: true }`，失败回 `{ error }` 并附合适的 HTTP 状态码。管理接口未授权返回 401；额度超限返回 429；明确拒绝返回 403。客户端据此展示可读提示，不暴露堆栈。
+
+## 数据模型
+
+### 软件数据模型
+
+`软件数据/apps/*.json`，完整参考 `软件数据/README-维护手册.md` 与 `_模板.json`：
+
+| 字段 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| `id` | string | 是 | 唯一 ASCII 标识，英文小写、数字、短横线；URL 为 `#/download/<id>` |
+| `name` | string | 是 | 软件名称 |
+| `icon` | string | 否 | 图标图片 URL，正方形 256×256 建议 |
+| `category` | string | 是 | `classroom` / `office` / `system` / `media` / `network` / `utility` |
+| `tagline` | string | 是 | 一句话简介 |
+| `description` | string | 是 | 详细介绍 |
+| `version` | string | 否 | 版本号 |
+| `size` | string | 否 | 体积 |
+| `system` | string | 是 | 系统限制（给人看的说明） |
+| `platforms` | string\[] | 否 | 平台筛选键（`windows` / `macos` / `linux` / `android` / `ios` / `web`）；只用于筛选，展示文案仍取 `system` |
+| `website` | string | 否 | 官方网站 |
+| `github` | string | 否 | GitHub 仓库地址（只填仓库地址） |
+| `notice` | string | 否 | 详情页下载区上方蓝色提示条 |
+| `store` | string | 否 | 商店链接 |
+| `downloads` | array | 是 | 下载项数组 |
+| `sort` | number | 否 | 显示顺序，越小越靠前 |
+| `维护备注` | string | 否 | 维护者备注，网页不显示 |
+
+### 下载项模型
+
+| 字段 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| `platform` | string | 是 | 平台标签，如 `Windows x64 安装版` |
+| `url` | string | 是 | 文件直链、官网下载页、网盘页或 `oss://对象键` |
+| `kind` | string | 否 | `file` / `page` / `netdisk` / `store`；不写按网址自动判断 |
+| `note` | string | 否 | 说明文字（**不要**写入完整校验值） |
+| `size` | string | 否 | 体积；无直链时可写 `网页` |
+| `hash` | string | 否 | 十六进制校验值，算法按长度自动识别 |
+
+### 分类与平台
+
+分类 key：`classroom` / `office` / `system` / `media` / `network` / `utility`。平台 key：`windows` / `macos` / `linux` / `android` / `ios` / `web`，每个平台可带 `versionRange` 与 `versions[]`。
+
+### 回声洞消息模型
+
+`回声洞/messages/message<N>.json`：
+
+```json
+{
+  "text": "…"
+}
+```
+
+`N` 为当前最大 `message(\d+)` + 1，2 空格缩进。不匹配 `message<数字>.json` 的文件仍会被渲染但排序靠后。
+
+### 后端状态模型
+
+| 模型 | 关键字段 |
+| --- | --- |
+| 下载票据 | 对象键、设备指纹、签发时间、过期时间、使用次数 |
+| 文件登记 | 对象键、大小、来源（投稿 / 发布 / 图标）、创建时间 |
+| 公告 | 配对码、消息 ID、正文、发送者、时长、目标设备、时间戳 |
+| 设备 | 设备 ID、配对码、名称、最近轮询时间 |
+| 配置覆盖 | 下载模式、GC 阈值、投稿限额、更新时间 |
+
+### 桌面端数据模型
+
+**Win10**：`Data/` 下 `SoftwareApp`、`DownloadLinkKind`、`SearchIndex`、`ToolDef`、`SidebarModule`、`NameRoster`、`PickNumberConfig`、`AutoShutdown`、`ExperimentalFeature`、`Feedback`、`EasiNoteGuard`、`ProcessGuard`、`UiText` 等。
+
+**Win7**：`src/Data/` 下同名模型，另有 `DownloadCategory`、`DataIssue`、`MirrorInfo`、`MessageConfig`、`LegalDocs`、`ClockPresets`、`ClockSettings`。
+
+两个桌面端 `ContentStore` 的解析逻辑与网页端 `src/gallery/data/index.ts` 一致：逐文件容错解析 → 坏文件跳过并记 `DataIssue` → 必填 `id`/`name` 校验 → `id` 重复跳过 → 按 `sort` 排序 → 分类读取（坏了就从软件里现推）。
+
+## 数据库与迁移
+
+项目**无关系型数据库**。软件数据为 JSON 文件并随 git 版本控制；后端票据、登记、公告与配置覆盖写入 EdgeOne 状态存储；文件写入 OSS。桌面端「数据同步」只是把 JSON 拉到本地缓存目录，不涉及 schema 迁移。
+
+---
+
+---
+url: /dev/architecture.md
+---
+# 总体架构与仓库关系
+> 四个仓库的职责、依赖关系、数据流与部署形态
+
+## 职责划分
+
+```mermaid
+graph TB
+    subgraph Web["网页端 ClassSoftwareHub（数据权威源）"]
+        VueApp["Vue 3 SPA<br/>src/gallery/"]
+        Data["软件数据<br/>软件数据/apps/*.json"]
+        Tools["内置工具<br/>src/gallery/tools/"]
+        VueApp --> Data
+        VueApp --> Tools
+    end
+
+    subgraph API["后端 csh-api（EdgeOne Pages Functions）"]
+        Routes["/api/* 路由"]
+        State["EdgeOne 状态存储<br/>票据 / 登记 / 公告"]
+        Routes --> State
+    end
+
+    subgraph Win10["桌面端 ClassSoftwareHub-Desktop"]
+        WinUI["WinUI 3 + .NET 10<br/>+ Windows App SDK 2.5"]
+    end
+
+    subgraph Win7["Windows 7 兼容版 ClassSoftwareHub-windows7"]
+        Avalonia["Avalonia 11.2.8 + .NET 6<br/>src/"]
+        Launcher["启动器<br/>src/Launcher/"]
+        Avalonia --> Launcher
+    end
+
+    subgraph Cloud["云资源"]
+        OSS["阿里云 OSS<br/>私有桶 classsoftwarehub"]
+        ECS["ECS 中转<br/>:8091，OSS 内网"]
+        Mirror["自建 GitHub 加速<br/>download.classsoftwarehub.cn"]
+    end
+
+    Data -->|"GitHub 公开仓库直读<br/>raw / jsDelivr / gh-proxy"| Avalonia
+    Data -->|"GitHub 公开仓库直读"| WinUI
+    VueApp -->|"提交 / 反馈 / 签名 / 票据"| Routes
+    WinUI -->|"同一套 /api/*（旧域常量待切换）"| Routes
+    Avalonia -->|"同一套 /api/*（旧域常量待切换）"| Routes
+    Routes -->|"写 submissions/*.json"| Data
+    Routes -->|"直传签名 / 票据"| OSS
+    Routes -->|"Range 取流"| ECS
+    ECS -->|"内网"| OSS
+    Routes -->|"签名"| Mirror
+
+    style Web fill:#e1f5ff
+    style API fill:#f3e5f5
+    style Win10 fill:#fff4e1
+    style Win7 fill:#e8f5e9
+    style Cloud fill:#f5f5f5
+```
+
+## 依赖关系
+
+1. **数据流向**：网站仓库的 `软件数据/apps/*.json` 是唯一权威源。两个桌面端安装包**不自带软件数据**，首次启动必须联网，通过 GitHub 公开仓库直读该目录（`ClassSoftwareHub-Desktop/Services/GithubContentSync.cs`、`ClassSoftwareHub-windows7/src/Services/GithubContentSync.cs`）。这样已下架的软件不会因装机残留「删了又复活」，文案也不会被旧缓存锁死。Win7 版安装包仍附带系统镜像站清单与图标，仅作离线兜底。
+2. **提交回流**：访客通过网页端或桌面端提交软件 / 回声洞 / 反馈，后端校验后写入 `submissions/*.json`，GitHub Actions 转为 Issue，维护者打标签后由 `review-submission.yml` 合并回 `软件数据/apps/<id>.json` 或 `回声洞/messages/`。
+3. **发布隔离**：两个桌面端使用各自的更新仓库与 AppId，独立发布、独立更新，互不接收对方版本。
+4. **可同机共存**：两个桌面端安装目录、AppId 均不同（`...\Programs\ClassSoftwareHub` / `...\Programs\ClassSoftwareHub-Win7`）。
+5. **后端无状态化**：函数本身不持久化业务数据；票据、登记、公告写入 EdgeOne 状态存储，文件写入 OSS。
+
+## 数据流细节
+
+### 内容同步（桌面端）
+
+```mermaid
+sequenceDiagram
+    participant App as 桌面端
+    participant GH as GitHub API
+    participant Raw as raw / CDN
+    participant Cache as 本地缓存
+
+    App->>GH: 查询分支头 commit sha（1 次请求）
+    alt sha 未变
+        GH-->>App: 相同 sha
+        App->>App: 收工，一个文件都不下
+    else sha 已变
+        GH-->>App: 新 sha
+        App->>GH: 列出「软件数据/」下的 json
+        App->>Raw: 逐个取文件内容（走 CDN，不吃 API 配额）
+        App->>Cache: 落地到 content 目录
+        App->>Cache: 删除上游已不存在的文件（tree 被截断时跳过）
+    end
+```
+
+设计要点：未登录的 GitHub 接口只有 60 次/小时，机房通常共用一个出口 IP，因此同步前先用 1 次请求判断 sha 是否变化。文件内容走 CDN（jsDelivr）与 gh-proxy 镜像，因为 `raw.githubusercontent.com` 在国内 / 校园网经常不通。成功的入口记在 `content-base.txt`，下次优先使用。
+
+### 提交与审核
+
+```mermaid
+sequenceDiagram
+    participant V as 访客
+    participant API as csh-api（EdgeOne）
+    participant R as 仓库 submissions/
+    participant CI as GitHub Actions
+    participant M as 维护者
+
+    V->>API: POST /api/submit
+    API->>API: 校验字段 / 设备限额 / 来源
+    API->>R: 写 submissions/<id>.json
+    R->>CI: push 触发
+    CI->>CI: 创建 [待审核] Issue
+    M->>CI: 打标签 approved / 覆盖已存在 / rejected
+    CI->>R: 合并到 apps/<id>.json 或删除草稿
+    CI->>CI: 主动派发 deploy.yml
+```
+
+### 文件上传与下载
+
+```mermaid
+sequenceDiagram
+    participant C as 客户端
+    participant API as csh-api
+    participant OSS as 阿里云 OSS
+    participant ECS as ECS 中继
+
+    C->>API: POST /api/oss-sign
+    API-->>C: 短时 PUT 签名
+    C->>OSS: PUT 对象（upload/…）
+    C->>API: POST /api/dl-ticket
+    API-->>C: 下载票据（约 15 分钟）
+    C->>API: GET /api/dl?ticket=…
+    alt auto / relay
+        API->>ECS: Range 请求
+        ECS->>OSS: 内网读取
+        ECS-->>API: 流
+    else backend / direct
+        API->>OSS: 直连读取
+    end
+    API-->>C: 206 / 200 流
+```
+
+### 加速签名
+
+GitHub 文件不经过后端转发：客户端把原始地址发给 `/api/mirror-sign`，后端调用自建签名节点返回 `download.classsoftwarehub.cn/d?u=&e=&s=` 短时链接，由 nginx 校验后反代 GitHub。后端不可用或签名失败时，客户端按公共镜像列表回退。
+
+## 部署形态
+
+| 形态 | 产物 | 部署目标 |
+| --- | --- | --- |
+| 网页端 | `dist/`（`index.html` + `assets/`） | GitHub Pages、FTP、OpenList WebDAV 三路并行 |
+| 网页端单文件 | `dist/index.html`（约 2 MB） | 离线双击，**线上不使用** |
+| 后端 | EdgeOne Pages Functions | 腾讯 EdgeOne Pages（`api.classsoftwarehub.cn`） |
+| Win10 桌面端 | `ClassSoftwareHub-Setup-dv<版本>.exe` | Inno Setup 6 编译，GitHub Releases |
+| Win7 安装版 | `ClassSoftwareHub-Setup-win7-dv<版本>.exe` | Inno Setup 6 编译，GitHub Releases |
+| Win7 便携版 | `ClassSoftwareHub-Portable-win7-dv<版本>.zip` | 用户自行下载解压 |
+
+网页端 `deploy.yml` 只构建一次，产物由三个上传任务共用；`vite.config.ts` 设置 `base: './'`，使同一份产物同时适配根目录与子目录。hash 路由保证部署深度变化时路径不变。
+
+## 桌面端产物结构
+
+### Win10
+
+```
+ClassSoftwareHub.exe      ← 应用本体 + 依赖（自包含发布）
+installer/                ← 安装脚本（不随包发布）
+```
+
+安装包直接把自包含发布产物装入 `%LOCALAPPDATA%\Programs\ClassSoftwareHub`，更新时原地替换。
+
+### Win7
+
+```
+ClassSoftwareHub.exe      ← 启动器（src/Launcher，自包含 + 裁剪 + 单文件，约 5–9 MB）
+app\                      ← 应用本体（publish 产物）
+使用说明.txt              ← 便携版才有
+```
+
+好处：以后更新只换 `app\` 子目录，启动器不动，桌面快捷方式指向的路径永远有效。启动器只负责拉起 `app\ClassSoftwareHub.exe` 并转发参数，不常驻、不做单实例判断。
+
+---
+
+---
+url: /dev/build.md
+---
+> 安装依赖、开发模式、构建、测试、打包与发布命令，均注明来源文件
+
+## 网页端
+
+```bash
+npm install           # 首次安装依赖
+npm run dev           # 开发预览，默认 http://localhost:5173（--host=0.0.0.0）
+npm run build         # 常规打包 → dist/（CI 部署使用此产物）
+npm run build:single  # 单文件打包 → dist/index.html（约 2MB，离线双击）
+npm run type-check    # TypeScript 类型检查（vue-tsc --build）
+npm run check         # type-check + build
+```
+
+脚本定义见 `package.json:8-16`。开发服务器监听 `0.0.0.0:5173`，配置见 `vite.config.ts:20-23`（未启用轮询监视）。
+
+## 桌面端（Win10）
+
+### 调试构建
+
+```powershell
+dotnet build ClassSoftwareHub.Desktop.csproj -c Debug
+.\bin\Debug\net10.0-windows10.0.26100.0\win-x64\ClassSoftwareHub.exe
+```
+
+### 打安装包
+
+```powershell
+# 1. 自包含发布到 dist\app
+dotnet publish ClassSoftwareHub.Desktop.csproj -c Release -r win-x64 -p:Platform=x64 `
+  --self-contained true -p:PublishTrimmed=false -o dist\app
+
+# 2. 编译安装脚本
+& "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" installer\ClassSoftwareHub.iss
+```
+
+产物为 `dist\installer\ClassSoftwareHub-Setup-dv<DesktopVersion>.exe`。版本号默认取 `.iss` 中的 `DesktopVersion`，可临时用 `/DDesktopVersion=...` 覆盖。
+
+::: danger 版本号四处一致
+发版前 `Core/ShellConfig.cs` 的 `ShellVersion`、`.csproj` 的 `Version` / `InformationalVersion`、`.iss` 的 `DesktopVersion`、git tag 必须一致（tag 带 `dv` 前缀，`.iss` 不带）。任何一处不一致，更新器都认不出新版本。
+:::
+
+::: warning 不要带内置内容
+`dotnet publish -o dist\app` 是覆盖式写入、不清理目录。发布前请确认 `dist\app\content` 不存在；工程里的 `VerifyNoBundledContent` 会在检测到内容包时直接让 publish 失败。
+:::
+
+## 后端（csh-api）
+
+后端无本地构建产物，修改 `functions/` 后部署到 EdgeOne Pages：
+
+```bash
+# 本地冒烟（需要 Node.js；会请求线上接口）
+node smoke.mjs
+node smoke-blob.mjs
+```
+
+部署后先访问 `https://api.classsoftwarehub.cn/` 或 `GET /api/status`，确认状态存储、OSS、GitHub API、中继与下载模式的检查项均为通过。环境变量在 EdgeOne 控制台配置，**不要写进仓库**。
+
+## Windows 7 兼容版
+
+### 调试构建
+
+```powershell
+dotnet build src\ClassSoftwareHub.Win7.csproj -c Release
+```
+
+产物位于 `src\bin\Release\net6.0-windows7.0\win-x64\ClassSoftwareHub.exe`（`BUILDING.md:13-17`）。
+
+开发机上可加 `--simulate-win7` 参数强制走 Win7 判定分支，无需真装一台 Windows 7 即可复现教室机的代码路径（`BUILDING.md:19-20`、`src/Platform/OsInfo.cs:16-27`）。
+
+### 打便携版
+
+```powershell
+# 1. 应用本体（WinExe：不带 CshConsoleBuild，双击不出黑窗）
+dotnet publish src\ClassSoftwareHub.Win7.csproj -c Release -r win-x64 `
+  --self-contained true -p:PublishTrimmed=false -p:PublishReadyToRun=true -o dist\win7\app
+
+# 2. 启动器
+dotnet publish src\Launcher\ClassSoftwareHub.Launcher.csproj -c Release -r win-x64 -o dist\win7
+
+# 3. 组装 + 打 zip
+.\tools\pack-win7-portable.ps1 -AppDir dist\win7\app -LauncherDir dist\win7 `
+  -Version 1.0.0 -OutRoot dist -Zip
+```
+
+产物为 `dist\ClassSoftwareHub-Win7-Portable\`（目录）与 `dist\ClassSoftwareHub-Portable-win7-dv<版本>.zip`（`BUILDING.md:36-49`）。
+
+::: warning 不要加 CshConsoleBuild
+`-p:CshConsoleBuild=true` 会把子系统从 Windows 换成控制台，双击多弹一个黑窗。该开关只用于现场排障（见 `src/Platform/DiagConsole.cs`），产物不进发布包。
+:::
+
+::: warning 便携包命名
+便携包 zip 的名字里**必须含 `portable`**：客户端的更新器会跳过含这个词的资产，免得把整个便携包当成安装包去静默安装（`BUILDING.md:54-56`、`tools/pack-win7-portable.ps1:19-21`）。
+:::
+
+### 打安装版
+
+```powershell
+& "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" `
+  installer\ClassSoftwareHub-Win7.iss /DDesktopVersion=1.0.0
+```
+
+产物为 `dist\installer\ClassSoftwareHub-Setup-win7-dv<版本>.exe`。安装脚本的 `[Files]` 段读取 `..\dist\win7\ClassSoftwareHub.exe` 与 `..\dist\win7\app\*`，因此**必须先执行便携版构建的第 1、2 步**（`BUILDING.md:59-67`）。
+
+### 命令行开关
+
+| 开关 | 作用 |
+| --- | --- |
+| `--software-render` | 强制软件渲染。老显卡 D3D11 与 OpenGL 均不可用时应急使用 |
+| `--gpu-render` | 放行 GPU 渲染降级链（ANGLE → WGL → 软件），用于在 Win7 上对比验证 |
+| `--takeover` | 单实例冲突时跳过敲门等待，直接结束拿不出可见主窗口的现有实例 |
+| `--simulate-win7` | 强制按 Win7 分支运行（开发机复现教室机代码路径） |
+
+上述开关见 `src/Program.cs`，正式版同样识别。另支持环境变量 `CSH_SIMULATE_WIN7=1`，与 `--simulate-win7` 等效（`src/Program.cs:77-79`）。
+
+## 测试
+
+```powershell
+dotnet test tools\package-tests\package-tests.csproj
+```
+
+测试工程位于 `tools/package-tests/`，针对打包相关逻辑（`tools/package-tests/Program.cs`、`tools/package-tests/Stubs.cs`）。
+
+网页端仓库**未配置自动化测试框架**，质量保障依赖 `npm run type-check` 与 `npm run check`。
+
+### 手工验收项
+
+1. 网页端：首页卡片渲染、详情页下载项按钮文案与行为、搜索面板结果、来源切换与签名刷新、单文件构建可离线打开。
+2. 桌面端（Win10）：首次启动联网同步、软件列表从空到有的刷新、各工具页与侧边栏、截屏贴图全流程、Hub AI 配置与工具调用。
+3. 桌面端（Win10）：安装、覆盖升级、回滚、卸载残留清理；WebView2 缺失时的降级路径。
+4. 后端：`/api/status` 全绿；投稿、直传签名、下载票据、加速签名、公告各走通一次；管理接口在无令牌时返回 401。
+5. Windows 7 版：`--simulate-win7` 分支下的渲染与背景降级、WebView2 缺失时的降级路径、静默更新全链路。
+6. 打包产物：Win7 便携版 zip 名含 `portable`；两个安装版文件名含 `Setup`；`.md5` 已生成；Win7 两层结构完整。
+
+---
+
+---
+url: /dev/cicd.md
+---
+# CI/CD 与发布
+> 流水线、产物、版本号规则、发布流程与回滚方案
+
+## 网页端工作流
+
+| 工作流 | 触发 | 职责 |
+| --- | --- | --- |
+| `deploy.yml` | push `main`、手动 | 构建一次 → GitHub Pages + FTP + OpenList WebDAV 三路发布 |
+| `check-updates.yml` | 每周五、手动 | 运行 `check-updates.mjs` 与 `resolve-direct-links.mjs`，可确定的自动写回并触发部署，不可确定的汇总为体检 Issue |
+| `create-review-issue.yml` | push（`submissions/` 有变化） | 把提交草稿转为带标签的 Issue；反馈类草稿在建完 Issue 后删除 |
+| `review-submission.yml` | Issue 打标签 | 合并草稿到 `软件数据/apps/` 或 `回声洞/messages/`，或删除草稿；结束主动派发 `deploy.yml` |
+| `update-ignore-command.yml` | Issue 编辑、评论 | 处理体检 Issue 的复选框与 `/ignore` `/unignore` 命令 |
+| `oss-audit.yml` | 每 6 小时、手动 | 对比 OSS 桶内对象与仓库引用，发现断链即失败告警；区分断链与真孤儿 |
+
+### 关键约束
+
+1. **`GITHUB_TOKEN` 推送不触发其他工作流**（GitHub 防递归规则），因此 `review-submission.yml` 与 `check-updates.yml` 写回后必须**主动派发** `deploy.yml`。
+2. **`review-submission.yml` 必须用 `concurrency: { group: review-submission, queue: max }`**：不要换成 `cancel-in-progress: false`（那只保留「1 running + 1 pending」，新 pending 会顶掉旧的，批量评审会静默丢失条目）。
+3. **`create-review-issue.yml` 必须用事件自带的 `before` / `after` SHA 计算 diff 范围**：不要回到 `git diff HEAD~1 HEAD`（checkout 落在那一刻拉到的 tip，两次相近的推送会重复建票或一个都不建），因此 `fetch-depth: 0` 必需。
+4. **幂等键必须基于草稿文件路径，不能基于 Issue 标题**：历史上向日葵远程的第二次提交因标题与已关闭的旧 Issue 相同而被静默跳过，草稿永远留在 `submissions/` 而提交者收到「提交成功」。
+5. **`deploy.yml` 的 `concurrency.cancel-in-progress` 必须为 `false`**：一次部署要往三个目标发布，中途取消会留下「Pages 是新的、网盘还是旧的」半成品镜像且无任何报错（`.github/workflows/deploy.yml:13-22`）。
+6. **`index.html` 必须用相对路径引用资源**（`vite.config.ts` 的 `base: './'`），以适配根目录与子目录两种形态。
+7. **行结尾必须保持原样**：`scripts/check-updates.mjs` 逐个重写 JSON 文件以保留原始行结尾。
+
+## 桌面端（Win10）发布
+
+Win10 仓库当前以本地脚本发版为主（仓库未包含自动发布工作流）：
+
+```powershell
+$env:GITHUB_TOKEN = "..."   # 需要仓库写权限，别写进任何文件
+node --use-system-ca tools\publish-release.mjs `
+  --tag dv1.2.0-insider1.4 --channel insider `
+  --installer "dist\installer\ClassSoftwareHub-Setup-dv1.2.0-insider1.4.exe" `
+  --image "dist\release\dv1.2.0.png" `
+  --name "ClassSoftwareHub dv1.2.0-insider1.4" --notes "dist\release\notes.md"
+```
+
+顺序：**先 push main → 再打 tag → 最后跑脚本发 Release**（tag 必须指向已推送的提交）。脚本会计算 MD5 / SHA256、生成同名 `.md5`、创建 Release，并上传安装包、校验值与配图。加 `--dry-run` 可只打印摘要与写 `.md5`，不碰 GitHub。
+
+| 产物 | 文件 |
+| --- | --- |
+| 安装版 | `ClassSoftwareHub-Setup-dv<版本>.exe` + `.md5` |
+| 配图 | Release 正文首行引用的 png（随 `--image` 上传） |
+
+tag 含 `insider` 时自动标为 Pre-release，仅预览版通道客户端能收到。
+
+## 后端（csh-api）部署
+
+后端通过 EdgeOne Pages 部署，无 GitHub Actions 构建步骤：
+
+1. 合并 `functions/` 变更到主分支。
+2. 在 EdgeOne 控制台触发部署（或由平台关联自动部署）。
+3. 部署后访问 `/api/status`，确认所有服务检查通过。
+4. 如需变更环境变量，先在控制台更新，再重新部署使新值生效。
+
+回滚：在 EdgeOne 控制台回退到上一个部署版本；状态存储中的票据 / 公告会自然过期，必要时用 `/api/gc` 清理。
+
+## Windows 7 兼容版工作流
+
+`.github/workflows/win7-release.yml`：
+
+| 触发 | 说明 |
+| --- | --- |
+| push tag `dv*` | 自动构建并创建 Release |
+| `workflow_dispatch` | 手动运行，可填版本号、更新说明，勾 `publish` 则一并发 Release |
+
+### 流程
+
+1. 检出源码（`fetch-depth: 0`，读 tag / 生成变更说明需完整历史）。
+2. 安装 .NET `6.0.x`。
+3. 确定版本号：优先 tag（`dv1.2.0` → `1.2.0`，兼容历史 `win7-` 前缀）→ 其次 `inputs.version` → 最后读 `src/Core/ShellConfig.cs` 的 `ShellVersion`。版本号含 `insider` 则通道为 `insider`，否则 `stable`。
+4. `dotnet publish` 应用本体（WinExe，不带 `CshConsoleBuild`）。
+5. `dotnet publish` 启动器。
+6. `tools/pack-win7-portable.ps1` 组装便携版并打 zip。
+7. Inno Setup 6 编译安装包。
+8. 上传构建产物（artifact 留档 30 天）。
+9. 生成更新说明（手动未提供时，取上个 `dv*` tag 至 HEAD 的提交列表）。
+10. 创建 GitHub Release（tag 触发或勾选 `publish` 时）。
+
+### 产物
+
+| 形态 | 文件 |
+| --- | --- |
+| 便携版 | `ClassSoftwareHub-Portable-win7-dv<版本>.zip` |
+| 安装版 | `ClassSoftwareHub-Setup-win7-dv<版本>.exe` |
+
+### 本地手动发版
+
+```powershell
+$env:GITHUB_TOKEN = "..."     # 需要仓库写权限，不要写进任何文件
+node tools\publish-release-win7.mjs `
+  --version 1.2.0 --channel stable `
+  --installer "dist\installer\ClassSoftwareHub-Setup-win7-dv1.2.0.exe" `
+  --portable  "dist\ClassSoftwareHub-Portable-win7-dv1.2.0.zip" `
+  --notes "dist\release\notes.md"
+```
+
+加 `--dry-run` 可先看摘要（只算哈希、写 `.md5`，不碰 GitHub）（`BUILDING.md:85-96`）。
+
+## 版本号规则
+
+### 网页端
+
+* 对外版本号 `X.Y.Z` + 代号后缀（保留，如 `- Autumn`）：X = 大版本（底层架构 / UI 大改动），Y = 功能更新，Z = 小修小补。
+* 内部版本号 `AAAABBCCPRDD`（年 / 月 / 日 / 文件版次），例 `20260915PR01`。
+* 需同步修改：`文字设置.ts` 的 `app.version`、`home.subtitle`、`welcome.intro`（3 处）；`src/gallery/Strings/en-US/Resources.ts` 的 `app.version`；`package.json` 的 `version`（裸 `2.3.5`，无代号 / 内部号）与 `package-lock.json` 顶部两个 `version` 字段。
+* Release tag 命名 `vX.Y.Z-<codename>`。
+
+### 桌面端（Win10 / Win7 共用规则）
+
+`dv` + `主.功能.补丁` + `-insider架构.迭代`，唯一来源分别是两仓库的 `ShellConfig.ShellVersion`：
+
+| 位 | 含义 |
+| --- | --- |
+| 第一位「架构」 | 只有整个应用的技术路线发生重大变动才动 |
+| 第二位「功能」 | 每叠加一块新功能涨一次 |
+| 第三位「补丁」 | 小功能 / 小更新 / 小修复 |
+| `insider` 第一位 | 预览线自己的架构 / 思路基线 |
+| `insider` 第二位 | 这条预览线上的具体更改次数 |
+
+流程：做出一个能用的版本 → 发 `1.0.0-insider1.0` → 用户反馈还有问题 → 继续改成 `1.0.0-insider1.1` → 一直改到没问题 → 删掉 `-insider` 后缀 → 上线正式版 `1.0.0`。
+
+**Win10 版发版需四处一致**：`ShellVersion`、`.csproj` 的 `Version` / `InformationalVersion`、`.iss` 的 `DesktopVersion`、git tag（tag 带 `dv`，`.iss` 不带）。**Win7 版发版需五处一致**：`ShellVersion`、`src/ClassSoftwareHub.Win7.csproj` 与 `src/Launcher/ClassSoftwareHub.Launcher.csproj` 的 `Version`（应用本体另有 `InformationalVersion`）、`.iss` 的 `DesktopVersion`、git tag。
+
+::: warning 基数不随便抬
+否则旧包会被强制顶掉。
+:::
+
+## 回滚方案
+
+| 对象 | 回滚方式 |
+| --- | --- |
+| 网页端数据 | git 提交历史回溯；`git show <父提交>:软件数据/apps/<id>.json` 找回任一历史版本 |
+| 网页端部署 | 重新推送历史提交触发 `deploy.yml`；或手动 `workflow_dispatch` |
+| 后端 | EdgeOne 控制台回退到上一个部署版本；环境变量改回旧值 |
+| 桌面端版本 | 客户端内置回滚：设置页查看历史版本列表，选择任意版本安装（不校验版本高低） |
+| 安装版覆盖安装 | Win7 版替换 `app\` 子目录；Win10 版原地覆盖安装 |
+
+---
+
+---
+url: /dev/config.md
+---
+# 配置说明
+> 环境变量、配置文件、默认值、必填项与敏感项
+
+## 网页端
+
+网页端**无运行时配置文件**，全部配置以源码常量形式存在：
+
+| 配置项 | 位置 | 说明 |
+| --- | --- | --- |
+| 站点全部中文文案 | `文字设置.ts` | 主要修改点；键名不可改 |
+| 条款 / 法律文本 | `法律文本.ts` | 用户协议、隐私政策、免责声明 |
+| 英文站文案 | `src/gallery/Strings/en-US/Resources.ts` | 与中文站同步 |
+| 致谢列表 | `鸣谢文本.ts` | 独立于 `文字设置.ts` |
+| AI 导航站点 | `AI导航文本.ts` | 名称 / 简介 / 网址 |
+| 软件数据 | `软件数据/apps/*.json` | 一软件一文件 |
+| 分类 | `软件数据/categories.json` | 6 个分类 |
+| 平台 | `软件数据/platforms.json` | 6 个平台 |
+| 版本号 | `文字设置.ts` 中的版本字符串（首页副标题、欢迎语、`app.version` 共 3 处）、英文站 `Resources.ts`、`package.json` | 需同步修改 |
+| 加速下载镜像通道 | `src/gallery/githubMirror.ts` 的 `MIRROR_CHANNELS` | 增删镜像只改此处 |
+| 加速签名入口 | `src/gallery/githubMirror.ts` 的 `SIGN_ENDPOINTS` | 首选 `https://api.classsoftwarehub.cn/api/mirror-sign` |
+| 后端入口 | `src/gallery/submitEndpoints.ts` | 当前仅 `https://api.classsoftwarehub.cn` |
+| 忽略名单 | `软件数据/update-ignore.json` | 由 `scripts/update-ignore.mjs` 维护 |
+
+### 构建期环境变量
+
+| 变量 | 取值 | 作用 |
+| --- | --- | --- |
+| `SINGLEFILE` | `1` | 单文件打包（`npm run build:single` 即 `cross-env SINGLEFILE=1 vite build`） |
+
+### CI Secrets
+
+| Secret | 用途 |
+| --- | --- |
+| `FTP_SERVER` / `FTP_USERNAME` / `FTP_PASSWORD` | FTP 镜像部署 |
+| `WEBDAV_USERNAME` / `WEBDAV_PASSWORD` | OpenList WebDAV 部署 |
+| `GITHUB_TOKEN` | 工作流内置，自动注入 |
+
+::: danger 凭据绝不入仓
+仓库是公开的，写入即公开，且进入 git 历史后无法撤回，只能更换凭据。所有凭据必须通过仓库 Secrets 或平台环境变量注入，**不得明文写入仓库任何文件（含注释）**。
+:::
+
+## 后端（csh-api）
+
+后端所有配置都来自 EdgeOne 环境变量，代码中的 `ENV_DEFAULTS` 只提供非敏感默认值。完整清单见[配置项清单](../doc/appendix/config.md#后端（csh-api-edgeone-pages）)。
+
+### 必填项
+
+| 变量 | 缺失后果 |
+| --- | --- |
+| `GITHUB_TOKEN` | 回声洞、反馈、提交草稿写入不可用 |
+| `OSS_ACCESS_KEY_ID` / `OSS_ACCESS_KEY_SECRET` / `OSS_BUCKET` | 直传签名、下载票据不可用 |
+| `SIGN_API_KEY` | 自建 GitHub 加速签名不可用（`/api/mirror-sign` 返回未配置） |
+| `DL_SIGN_SECRET` | 下载票据使用空密钥签名，生产环境必须配置 |
+| `PURGE_TOKEN` | 所有管理接口返回 401 |
+| `RELAY_HOST` / `RELAY_TOKEN` | 下载中继不可用，只能走 backend / direct 模式 |
+
+### 敏感项
+
+`GITHUB_TOKEN`、`OSS_ACCESS_KEY_SECRET`、`SIGN_API_KEY`、`DL_SIGN_SECRET`、`RELAY_TOKEN`、`PURGE_TOKEN` 只能配置在平台环境变量中，不写入日志、不返回给客户端、不进入 git。
+
+### 运行时可调项
+
+下载模式、GC 阈值、投稿限额可通过 `POST /api/dl-mode` 写入状态存储，优先级高于环境变量；`GET /api/dl-mode` 会返回 `modeSource`（`runtime` / `env`）以便确认当前生效来源。
+
+## 桌面端（Win10）
+
+外壳常量集中在 `Core/ShellConfig.cs`，用户设置持久化于 `%LOCALAPPDATA%\ClassSoftwareHub\settings.json`，AI 密钥单独存于 `hubai-key.bin`（DPAPI 加密）。
+
+### 核心常量
+
+| 常量 | 当前值 | 说明 |
+| --- | --- | --- |
+| `SiteUrl` | `https://classsoftwarehub.us.ci` | 站点地址（代码当前值；站点主域已切到 `classsoftwarehub.cn`，桌面端常量尚未跟进） |
+| `ShellVersion` | `1.2.0-insider1.4` | 版本号唯一来源 |
+| `VersionPrefix` | `dv` | 版本号前缀 |
+| `UpdateRepoOwner` / `UpdateRepoName` | `c1201y` / `ClassSoftwareHub-Desktop` | 更新仓库 |
+| `SiteRepoOwner` / `SiteRepoName` / `SiteRepoBranch` | `c1201y` / `ClassSoftwareHub` / `main` | 软件数据来源仓库 |
+| `SiteRepoDataDir` | `软件数据` | 仓库中软件数据目录 |
+| `ContentManifestUrl` | 主站 `/content/manifest.json` | 备用内容来源 |
+| `BundledContentDir` | 无 | 1.1.1 起取消内置内容 |
+| `SiteVersionTarget` / `SiteVersionDisplay` | `v2.3.4` / `v2.3.4 - Tangram (20260927PR01)` | 代码中的站点对齐值；网页端实际已是 `v2.3.5` |
+| `MutexName` | `ClassSoftwareHub.Desktop.SingleInstance` | 单实例互斥名 |
+| `ActivateEventName` | `ClassSoftwareHub.Desktop.ActivateMainWindow` | 唤醒主窗口的命名事件 |
+
+### 用户设置（节选）
+
+| 设置项 | 默认值 | 说明 |
+| --- | --- | --- |
+| `Backdrop` | `mica` | `mica` / `acrylic` / `solid`，不可用时自动降级 |
+| `Theme` | `system` | `system` / `light` / `dark` |
+| `CloseToTray` | `true` | 点关闭收进托盘 |
+| `PaletteOnTop` | `true` | 工具浮窗置顶 |
+| `SidebarEnabled` | `true` | 启用工具侧边栏 |
+| `SidebarEdge` | `right` | 贴靠边 |
+| `SidebarMode` | `dock` | `dock` / `free` |
+| `SidebarModuleIds` | 抽号、计时、秒表、时钟 | 侧边栏模块与顺序 |
+| `HubAiEnabled` | `true` | 启用 Hub AI |
+| `HubAiProvider` | `deepseek` | AI 服务商 |
+| `HubAiBaseUrl` | `https://api.deepseek.com/v1` | 接口地址 |
+| `HubAiModel` | `deepseek-v4-flash` | 模型 |
+| `AutoCheckUpdate` | `true` | 启动时检查更新 |
+| `LogKeepDays` | `7` | 日志保留天数 |
+| `TelemetryEnabled` | `false` | 遥测，默认关闭；当前为空操作 |
+
+## 桌面端（Windows 7）
+
+外壳常量集中在 `src/Core/ShellConfig.cs`，用户设置同样写入 `%LOCALAPPDATA%\ClassSoftwareHub\settings.json`。
+
+| 常量 | 当前值 | 说明 |
+| --- | --- | --- |
+| `SiteUrl` | `https://classsoftwarehub.us.ci` | 站点地址（代码当前值；站点主域已切到 `classsoftwarehub.cn`，桌面端常量尚未跟进） |
+| `ShellVersion` | `1.2.0` | 版本号唯一来源 |
+| `DisplayVersion` | `1.2.0`（预览版形如 `1.2.0-Pr1.11`） | 界面显示的版本号，由 `ShellVersion` 推导：`insider` 段替换为 `Pr`，正式版与 `ShellVersion` 相同 |
+| `DisplayTag` | `dv1.2.0` | 界面显示的完整标签，等于 `VersionPrefix + DisplayVersion` |
+| `VersionPrefix` | `dv` | 版本号前缀 |
+| `UpdateRepoOwner` / `UpdateRepoName` | `c1201y` / `ClassSoftwareHub-windows7` | 更新仓库 |
+| `SiteRepoOwner` / `SiteRepoName` / `SiteRepoBranch` | `c1201y` / `ClassSoftwareHub` / `main` | 软件数据来源仓库 |
+| `SiteRepoDataDir` | `软件数据` | 仓库中软件数据目录 |
+| `SubmitEndpoints` | `https://cshapi.132614.xyz`、`https://submit.132614.xyz` | 历史入口；待切换到 `api.classsoftwarehub.cn` |
+| `SubmitTimeoutMs` | `10000` | 提交请求超时 |
+| `ContentManifestUrl` / `ContentManifestUrlFallback` | 主站 / 网盘 | 备用内容来源 |
+| `MutexName` | `ClassSoftwareHub.Desktop.SingleInstance` | 单实例互斥名 |
+| `ActivateEventName` | `ClassSoftwareHub.Desktop.ActivateMainWindow` | 唤醒主窗口的命名事件 |
+| `DevContentDir` | 开发机站点工程产物目录 | 仅本机存在 |
+
+## 安装脚本
+
+| 配置 | Win10 | Windows 7 |
+| --- | --- | --- |
+| 版本号 | `#define DesktopVersion` | `#define DesktopVersion` |
+| AppId | `{{7A2C4D18-9F31-4C6B-8E5A-2D0B7F4A1C93}` | `{{C4E7B2A1-6D38-4F5C-9A17-0E8B3D5C7F42}` |
+| 默认安装目录 | `{localappdata}\Programs\ClassSoftwareHub` | `{localappdata}\Programs\ClassSoftwareHub-Win7` |
+| 权限要求 | `lowest` | `lowest` |
+| 最低系统版本 | `6.1sp1` + `[Code]` 检查 17763 | `6.1sp1` |
+| 允许架构 | `x64compatible` | `x64compatible` |
+| 输出文件名 | `ClassSoftwareHub-Setup-dv<版本>.exe` | `ClassSoftwareHub-Setup-win7-dv<版本>.exe` |
+
+---
+
+---
+url: /dev/contribute.md
+---
+# 贡献指南
+> 分支规范、提交规范、代码风格与评审流程
+
+## 分支规范
+
+* 主分支为 `main`。
+* 不得擅自 commit / push：维护者审查后才推送。无明确指示时保持在工作区。
+* 后端源码在独立仓库 `csh-api`；旧提交服务的源码备份在网站仓库的 `submit-worker` 分支（**不是** `main`，不要在工作区找该文件夹），那是迁移前备份，不再作为部署源。
+* 后端改动不要直接把密钥写进代码；新增配置项必须同时补 `ENV_DEFAULTS`（非敏感默认值）与文档。
+
+## 提交规范
+
+提交信息使用简短中文短语，遵循既有历史风格：
+
+```text
+chore(version): ...
+review: approved #12
+fix: ...
+```
+
+提交信息沿用仓库既有历史风格即可。
+
+## 代码风格
+
+| 项 | 要求 |
+| --- | --- |
+| 网页端文案 | 只改 `文字设置.ts` 引号内的值，不改键名 |
+| 网页端数据 | 只改 `软件数据/apps/*.json`，不改加载器 |
+| 网页端上游目录 | `src/components`、`src/styles`、`src/utils` 保持结构与上游一致，便于 diff |
+| 网页端样式 | 页面专属样式写成组件内 scoped 规则 |
+| 网页端行结尾 | 无 `.gitattributes`，行结尾混合；编辑前读实际字节并保持原样 |
+| 桌面端命名空间 | 统一 `ClassSoftwareHub.Desktop.*` |
+| Win10 桌面端 | 单进程；页面放 `Pages/`，窗口放 `Views/`，业务放 `Services/`，常量放 `Core/ShellConfig.cs`；平台 API 直接调用，不做额外抽象层 |
+| Windows 7 平台抽象 | 所有 P/Invoke 集中在 `src/Platform/NativeMethods*.cs`，禁止在业务代码另写 `DllImport` |
+| Windows 7 版本判定 | 一律走 `Platform.OsInfo`，不得使用 `Environment.OSVersion` |
+| Windows 7 移植原则 | 语义等价 + UI 1:1；原注释（尤其「为什么这么写」）不删不精简；只在 WinUI API 确实不存在时才偏离 |
+| Windows 7 平台目录 | 不得修改 `src/Platform/` 下已有文件；缺什么在该目录下新增文件并说明 |
+| Windows 7 C# 版本 | 锁 10，不引入 C# 11/12 特性 |
+| 后端 | 只改 `functions/`；路由按现有风格集中注册；错误返回 `{ error }`；管理接口必须走 `adminOk` |
+| 通用 | 仓库是公开的：不写「已知问题 / TODO」段落、不写过往配置失误记录、不写沙箱或工具绕法、不写临时文件路径 |
+
+## 评审流程
+
+1. **提交前自检**：网页端触碰 `.ts` / `.vue` 后运行 `npm run type-check`；Win10 版运行 `dotnet build ClassSoftwareHub.Desktop.csproj -c Debug`；Windows 7 版运行 `dotnet build src\ClassSoftwareHub.Win7.csproj -c Release`；后端部署前跑 `node smoke.mjs` 并检查 `/api/status`。
+2. **提交 Pull Request 或 Issue**。
+3. **维护者评审**。
+4. **访客提交的软件**：进入 `submissions/` → `create-review-issue.yml` 建 `[待审核]` Issue → 维护者打 `approved` / `覆盖已存在` / `rejected` → `review-submission.yml` 执行合并或删除 → 主动派发 `deploy.yml`。
+5. **反馈类提交**：建 Issue 后草稿即删除（反馈的终点就是 Issue，无合并步骤）。
+
+## 提交前必读
+
+| 仓库 | 必读文件 |
+| --- | --- |
+| 网页端 | `README.md`、`软件数据/README-维护手册.md` |
+| Windows 7 版 | `README.md`、`BUILDING.md`、`src/PORTING.md` |
+
+## 移植工作交付要求
+
+参与 Windows 7 移植时，每个交付须用中文总结，并包含：
+
+1. 移植了哪些文件（原路径 → 新路径），各多少行。
+2. 编译结果（自己文件的错误是否清零）。
+3. 所有偏离原版的地方，逐条说明「原写法 → 新写法 → 为什么」。
+4. 没做完 / 不敢确定 / 需要主控决策的事项，直说，不要粉饰。
+5. 依赖了哪些他人负责的文件（如果它们还没就绪）。
+
+依据：`src/PORTING.md:208-216`。
+
+---
+
+---
+url: /dev/desktop.md
+---
+# 桌面端（Win10）开发说明
+> WinUI 3 单进程架构、页面与服务、内容同步、下载、更新、Hub AI 与系统集成
+
+## 技术栈与运行形态
+
+| 项目 | 值 |
+| --- | --- |
+| 框架 | WinUI 3 + Windows App SDK 2.5.1 |
+| 运行时 | .NET 10（`net10.0-windows10.0.26100.0`） |
+| 发布 | 自包含、`win-x64`、不裁剪 |
+| 进程模型 | **单进程**：主窗口、工具浮窗、侧边栏、截屏编辑器都在同一进程内 |
+| 安装 | Inno Setup 6，当前用户安装到 `%LOCALAPPDATA%\Programs\ClassSoftwareHub` |
+| 系统底线 | Windows 10 1809（build 17763） |
+
+与 Electron 不同，本应用没有主进程 / 渲染进程之分，也没有 IPC 通道。所有 UI 都是 XAML，网页内容通过 WebView2 以控件形式嵌入。
+
+## 后端入口
+
+新后端为 `https://api.classsoftwarehub.cn`（`c1201y/csh-api`，EdgeOne Pages Functions）。当前本版 `Core/ShellConfig.cs` 的 `SubmitEndpoints` 仍是 `cshapi.132614.xyz` / `submit.132614.xyz` 两个旧域常量，属于迁移遗留，做切换时只需把端点列表改为新域；`Services/MirrorSign.cs` 的首选自建节点已是 `download.classsoftwarehub.cn`，旧域仅留在降级列表里。
+
+## 启动与单实例
+
+`App.xaml.cs` 负责：
+
+1. **单实例判定**：构造阶段抢占命名互斥体 `ClassSoftwareHub.Desktop.SingleInstance`。
+2. **唤醒已有实例**：第二个实例打开命名事件 `ClassSoftwareHub.Desktop.ActivateMainWindow`，让第一个实例显示主窗口，然后自行退出。
+3. **命令行**：`--minimized` 启动时不显示主窗口；`--palette` 以工具浮窗形态启动。
+4. **加载设置与内容**：读取 `settings.json`，触发内容同步。
+5. **托盘与退出**：默认关闭窗口收进托盘；「应用正在退出」标记确保浮窗不会拦截退出流程。
+
+::: warning 互斥名不可随意改
+互斥体与唤醒事件名属于跨进程契约，改动会导致旧版本无法被新版本唤醒，也会影响安装器识别运行中实例。
+:::
+
+## 页面与导航
+
+主窗口使用 `NavigationView` 承载 `ShellPage`，页面位于 `Pages/`：
+
+| 分组 | 页面 |
+| --- | --- |
+| 软件 | `SoftwarePage`（列表 / 分类）、`DetailPage`、`DownloadsPage` |
+| 工具 | `ToolsPage`、工具页共 10 个（`Pages/Tools/*` 8 个，另有根目录的 `FunctionPlotPage`、`AutoShutdownPage`） |
+| AI | `HubAiPage`、`HubAiSettingsPage` |
+| 系统 | `StartupPage`、`SystemRepairPage`、`UninstallPage`、`AppDataPage`、`AutoShutdownPage`、`ProcessGuardPage`、`EasiNoteGuardPage`、`MachineCheckPage`、`ExperimentalPage` |
+| 其他 | `SettingsPage`、`ChangelogPage`、`LogViewerPage`、`SubmitPage`、`FeedbackPage` |
+
+`Views/` 存放独立窗口：工具浮窗、工具侧边栏、截屏编辑器等。侧边栏支持贴靠（左右）与自由（四边）、双栏、模块勾选与排序。
+
+## 服务层
+
+| 领域 | 主要文件 | 说明 |
+| --- | --- | --- |
+| 内容同步 | `GithubContentSync.cs`、`ContentUpdater.cs` | GitHub 仓库直读，sha 未变则跳过 |
+| 数据加载 | `Core/ContentStore.cs` | 容错解析，坏文件跳过并记 `DataIssue` |
+| 下载选路 | `GithubRoute.cs`、`MirrorSign.cs` | 自建加速 / GitHub 直连探测与缓存 |
+| 下载 | `DownloadService.cs`、`DownloadManager.cs` | 分片、并发、重试、进度 |
+| 更新 | `Services/Updating/*` | 双通道、校验、静默安装、历史回滚 |
+| 设置 | `SettingsStore.cs` | `settings.json`，即时落盘 |
+| AI | `Services/HubAi/*` | 多提供方、会话、工具调用、DPAPI 密钥 |
+| 日志 | `Core/AppLog.cs`、`LogHome.cs`、`LogReader.cs` | 每次启动一个目录 |
+| 系统集成 | `StartupItems.cs`、`SystemRepair.cs`、`AppUninstaller.cs`、`AppDataScan.cs`、`AutoShutdown.cs` | 启动项、修复、卸载残留、应用数据、定时关机 |
+| 截屏 | `ScreenCapture.cs`、`Views/*` | Win32 GDI `BitBlt` + 编辑器 |
+| 托盘 | `TrayIcon.cs` | 托盘菜单与显示 / 退出 |
+
+## 内容同步
+
+算法与 Win7 版一致：
+
+1. 请求分支头 commit sha（1 次 API 调用）。
+2. sha 未变 → 直接结束。
+3. sha 变化 → 列出 `软件数据/` 下的 JSON，逐个从 raw / jsDelivr / gh-proxy 拉取。
+4. 落地到 `%LOCALAPPDATA%\ClassSoftwareHub\content\`。
+5. 上游已删除的文件同步删除；若目录列表疑似被截断（`truncated`），跳过删除以免误伤。
+6. 成功入口记入 `content-base.txt`，下次优先使用。
+
+Debug 构建读开发目录优先，Release 读缓存优先；**没有「安装包自带」这一档**。
+
+## 下载与加速
+
+`GithubRoute` 维护候选入口（`auto` / `selfhosted` / `github`），对候选做 Range 探测并缓存 8 分钟。`DownloadService` 对 ≥ 8 MB 的文件分片下载：目标分片 16 MB、最多 8 路、每路 3 次重试、每主机 16 连接；不支持跨重启续传。加速签名失败有 5 分钟冷却，期间直接走直连或公共镜像。
+
+## 更新
+
+`UpdateService` 编排「查 → 下 → 校验 → 装」：
+
+* 更新源抽象为 `IUpdateSource`，默认 `GitHubReleaseSource`。
+* 正式版只读非预发布 Release；预览版读预发布 + 非预发布。
+* 校验值优先取 Release 的 `.md5` 资产，其次用 GitHub Release API 返回的 SHA256。**两版行为不同**：Win7 版在两者都没有时抛 `MissingChecksumException` 中止更新；Win10 版当前只记一条「未提供校验值（已跳过校验）」警告并继续安装。校验不匹配抛 `ChecksumMismatchException`。
+* 安装为静默安装；历史版本列表按当前通道过滤，回滚不校验版本高低。
+
+## Hub AI
+
+| 组件 | 职责 |
+| --- | --- |
+| `AiProvider.cs` | 提供方定义、默认 Base URL、模型与思考样式 |
+| `AiClient.cs` | OpenAI 兼容 HTTP 调用与流式解析 |
+| `AiChatService.cs` | 会话编排，最多 5 轮工具调用、20 条历史消息 |
+| `SecretStore.cs` | DPAPI 加密读写 `hubai-key.bin` |
+| `BuiltinTools.cs` / `ToolRunner.cs` | 内置工具与受控执行 |
+| `WebTools.cs` | 联网检索类工具 |
+| `ToolPack.cs` / `ToolPackInstaller.cs` | 工具包与安装 |
+
+支持的提供方：DeepSeek（默认）、通义千问、Kimi、智谱、MiniMax、OpenAI、本地（Ollama / LM Studio）、自定义 OpenAI 兼容接口。密钥只存本机，不进入设置同步、不写日志。
+
+## 系统集成与权限
+
+* 常规功能为普通用户权限。
+* 「所有用户」级启动项、系统修复命令、卸载残留清理需要管理员权限，通过 `runas` 启动提权助手执行，结果写回文件后助手退出。
+* 应用数据页只读扫描 `%APPDATA%` / `%LOCALAPPDATA%`，删除前二次确认。
+* 机器体检为实验性功能，采集硬件与系统信息，不上传。
+
+## 数据目录
+
+| 内容 | 位置 |
+| --- | --- |
+| 设置 | `%LOCALAPPDATA%\ClassSoftwareHub\settings.json` |
+| 内容缓存 | `%LOCALAPPDATA%\ClassSoftwareHub\content\` |
+| 日志 | `%LOCALAPPDATA%\ClassSoftwareHub\logs\{启动时间}\` |
+| AI 密钥 | `%LOCALAPPDATA%\ClassSoftwareHub\hubai-key.bin` |
+| WebView2 | `%LOCALAPPDATA%\ClassSoftwareHub\WebView2\` |
+| 内容源记忆 | `%LOCALAPPDATA%\ClassSoftwareHub\content-base.txt` |
+
+## 构建与发版
+
+见[构建、运行与测试](./build.md#桌面端-win10)。发版时 `ShellVersion`、`.csproj` 版本、`.iss` 的 `DesktopVersion` 与 git tag 四处一致；安装包文件名必须含 `Setup`，否则更新器不识别。
+
+## 与 Windows 7 兼容版的关系
+
+Win7 版以本版为功能基准，在 Avalonia 上做「语义等价、UI 1:1」移植。改动共享行为（内容同步、下载、更新协议、数据模型）时应同时检查 Win7 仓库；平台差异见 [Windows 7 兼容开发说明](./win7.md)。
+
+---
+
+---
+url: /dev/requirements.md
+---
+# 环境要求
+> Node.js、.NET SDK、Windows 平台组件、打包工具与后端运行环境
+
+## 网页端
+
+| 项目 | 要求 | 依据 |
+| --- | --- | --- |
+| Node.js | `^20.19.0` 或 `>=22.12.0` | `package.json:36-38` |
+| 包管理器 | npm（CI 使用 `npm ci`） | `.github/workflows/deploy.yml:40` |
+| 构建工具 | Vite 8 | `package.json:33` |
+| 类型检查 | vue-tsc 3.2.6 + TypeScript ~6.0 | `package.json:31,34` |
+| Python | 运行 `scripts/icon-sync.py` 与 `scripts/upload-webdav.py` 需要 Python 3 + Pillow | 脚本源码 |
+| 后端 | 无需自建；开发时调用线上 `https://api.classsoftwarehub.cn` | `src/gallery/submitEndpoints.ts` |
+
+## 桌面端（Win10）
+
+| 项目 | 要求 | 依据 |
+| --- | --- | --- |
+| 系统 | Windows 10 1809 及以上（x64） | `installer/ClassSoftwareHub.iss` |
+| IDE | Visual Studio 2022 或更新，安装 .NET 桌面开发与 Windows App SDK 组件 | `BUILDING.md:7` |
+| .NET SDK | 10.0 | `ClassSoftwareHub.Desktop.csproj` |
+| 目标框架 | `net10.0-windows10.0.26100.0`，RID `win-x64` | `ClassSoftwareHub.Desktop.csproj` |
+| Windows App SDK | 2.5.1 | `ClassSoftwareHub.Desktop.csproj` |
+| 安装包 | Inno Setup 6（默认装在 `%LOCALAPPDATA%\Programs\Inno Setup 6\`） | `BUILDING.md:24-25` |
+| 发版脚本 | Node.js（运行 `tools/publish-release.mjs`） | `BUILDING.md:63-70` |
+| 目标机 .NET 运行时 | **不需要**。应用为自包含发布 | `BUILDING.md:21-22` |
+| 目标机 WebView2 运行时 | 可选；缺失时安装程序会引导安装 | `installer/ClassSoftwareHub.iss` |
+
+## Windows 7 兼容版
+
+| 项目 | 要求 | 依据 |
+| --- | --- | --- |
+| .NET SDK | 6.0（`dotnet --version` 应为 6.x） | `BUILDING.md:7` |
+| 目标框架 | `net6.0-windows7.0`，RID `win-x64` | `src/ClassSoftwareHub.Win7.csproj:20,27` |
+| 构建平台 | Windows x64 | `BUILDING.md:8` |
+| 安装包 | Inno Setup 6 | `BUILDING.md:9` |
+| C# 语言版本 | 10（.NET 6 SDK 上限） | `src/ClassSoftwareHub.Win7.csproj:31` |
+| 发版脚本 | Node.js（运行 `tools/publish-release-win7.mjs`） | `BUILDING.md:89` |
+| 目标机 .NET 运行时 | **不需要**。应用为自包含发布 | `installer/ClassSoftwareHub-Win7.iss:107` |
+| 目标机 WebView2 运行时 | 可选，最高 109.0.1518.x | `src/PORTING.md:198-200` |
+| 目标机系统 | Windows 7 SP1 及以上（x64） | `installer/ClassSoftwareHub-Win7.iss:190-193` |
+
+### 不得升级的依赖
+
+| 组件 | 锁定版本 | 原因 |
+| --- | --- | --- |
+| .NET | 6.0 | 最后一个官方支持 Windows 7 的 .NET 版本 |
+| Avalonia | 11.2.8 | 支持 `net6.0`；12.x baseline 更高，Win7 / D3D11 上跑不了 |
+| FluentAvaloniaUI | 2.4.1 | 支持 `net6.0`；2.5+ 依赖 `net10` |
+| WebView2 SDK | ≤ 1.0.1587 | Win7 上 WebView2 运行时止于 109.0.1518.x |
+
+依据：`README.md:54-62`、`src/ClassSoftwareHub.Win7.csproj:3-15`。
+
+## 后端（csh-api）
+
+| 项目 | 要求 |
+| --- | --- |
+| 运行环境 | 腾讯 EdgeOne Pages（Functions，V8 隔离环境） |
+| 语言 | JavaScript（ES Modules）；平台不提供 Node.js 完整 API |
+| 状态存储 | EdgeOne Blob / KV（由平台注入） |
+| 对象存储 | 阿里云 OSS，私有桶；需 AccessKey 与 V4 签名权限 |
+| 下载中继 | 自建 ECS，Node 服务监听 `8091`，能访问 OSS 内网 |
+| 本地开发 | Node.js 22+（仅用于 `smoke.mjs` / `smoke-blob.mjs` 冒烟与静态检查） |
+| 部署 | EdgeOne Pages 控制台或关联仓库自动部署；无本地构建产物 |
+| 环境变量 | 见[配置项清单](../doc/appendix/config.md) |
+
+## 数据库
+
+项目**无关系型数据库**。软件数据为 JSON 文件并随 git 版本控制；后端票据、登记与公告写入 EdgeOne 状态存储；文件写入 OSS。桌面端「数据同步」只是把 JSON 拉到本地缓存目录，不涉及 schema 迁移。
+
+---
+
+---
+url: /dev/security.md
+---
+# 安全与权限
+> 鉴权、授权、敏感数据处理、日志脱敏与依赖安全
+
+## 鉴权与授权
+
+| 层 | 机制 |
+| --- | --- |
+| 网页端 | 无账号体系；所有功能对访客开放 |
+| 后端公共接口 | 无用户鉴权；按设备指纹、IP 与每日配额限流 |
+| 后端管理接口 | 需请求头 `X-Purge-Token` 与环境变量 `PURGE_TOKEN` 一致，否则 401 |
+| GitHub 仓库 | 公开仓库；写权限由维护者持有，通过 Secrets 注入凭据 |
+| Issue 操作 | 体检 Issue 由机器人创建，只有拥有写权限的用户才能编辑其正文；`/ignore` 命令三重门控：必须是那个 Issue + 评论者需有写权限 + 正文必须以 `/ignore` 或 `/unignore` 开头 |
+| 桌面端 | 普通权限运行；仅卸载残留清理、系统修复、「所有用户」级启动项走提权助手 |
+| AI 密钥 | 桌面端使用 Windows DPAPI 加密保存，仅本机当前用户可解 |
+
+## 敏感数据处理
+
+1. **凭据绝不入仓**：仓库是公开的，写入即公开，且进入 git 历史后无法撤回，只能更换凭据。所有凭据走仓库 Secrets（`FTP_*`、`WEBDAV_*`）。`ShellConfig.UpdateToken` 注释明确「永远不要写死在公开仓库里」（`src/Core/ShellConfig.cs`）。
+2. **联系方式加密**：「提交软件」与「反馈中心」的联系方式在浏览器 / 客户端本地用 age 公钥加密后再提交，公开的提交记录与复制出的文本中均为密文，仅维护者可用私钥解密。后端函数拒绝明文 `contact`（400，检查 `-----BEGIN AGE ENCRYPTED FILE-----` 前缀）——该值会被原文发布在公开 Issue 中，明文泄露无法撤回（`functions/api/[[default]].js:1224`）。
+3. **age 实现只加密不解密**：`src/Services/AgeEncryption.cs` 完全复刻 age v1（X25519）规范，产出标准 ASCII armor 密文，可被标准 age 工具用私钥解密。私钥仅开发者本地持有，绝不进入任何客户端代码或版本库；该类只持有接收方公钥、只做加密（`src/Services/AgeEncryption.cs:8-13`）。
+4. **OSS 私有桶 + 票据闸门**：桶是私有的，OSS 直链谁打开都是 403；下载需经约 15 分钟票据，且每设备每日默认 25 次。票据由后端校验对象前缀与登记状态后签发。
+5. **OSS AccessKey 只在服务端**：浏览器与桌面端拿到的都是短时 PUT 签名，签名把对象键、Content-Type 与有效期锁死；AccessKey 不进入任何客户端产物。
+6. **加速链接短时有效**：自建加速链接约 15 分钟过期，并校验 Referer 白名单；签名接口按 IP 与全局双重限额，防止被当作免费 CDN 刷流量。
+7. **审核字段隔离**：草稿中 `_` 前缀键为审核专用，合并时按前缀（而非按名称）全部剥除，因此新增提交专用字段不可能泄露到发布数据中。
+8. **提交路径防目录穿越**：`review-submission.yml` 只处理 `submissions/` 下的路径（Issue 正文部分是提交者可控制的，其他内容——包括 `..`——一律拒绝）；回声洞的目标目录硬编码，不来自草稿。
+9. **AI 密钥本地加密**：Hub AI 的 API Key 使用 DPAPI 写入 `hubai-key.bin`，不进入 `settings.json`、不上传、不写日志。
+
+## 后端安全边界
+
+| 风险 | 处置 |
+| --- | --- |
+| 管理接口被匿名调用 | `PURGE_TOKEN` 非空且请求头完全匹配才放行；未配置令牌时所有管理路由 401 |
+| 投稿刷屏 | 每设备每日 6 次、最多 3 条待审核；`SUBMIT_REQUIRE_SOURCE` 可要求来源 |
+| 下载盗链 | 私有桶 + 短时票据 + 设备每日限额；对象前缀白名单 |
+| 加速被滥用 | 签名有效期、Referer 白名单、IP / 全局每日限额 |
+| 签名接口 SSRF | `/api/mirror-sign` 只接受 GitHub 主机与允许的路径形状，不代理任意 URL |
+| 跨站调用 | `ALLOWED_ORIGIN` 控制 CORS，默认 `*`；生产可按需收紧 |
+| 密钥泄露 | 只从环境变量读取；不返回客户端；不写日志；不进入 git |
+| 对象残留 | 惰性 GC 清理孤儿文件与失效登记，管理接口可预览后手动执行 |
+
+::: danger 密钥纪律
+`GITHUB_TOKEN`、`OSS_ACCESS_KEY_SECRET`、`SIGN_API_KEY`、`DL_SIGN_SECRET`、`RELAY_TOKEN`、`PURGE_TOKEN` 只配置在 EdgeOne 环境变量中。任何密钥一旦进入公开仓库或日志，视为已泄露，必须立即轮换。
+:::
+
+## 日志脱敏
+
+| 措施 | 说明 |
+| --- | --- |
+| 不含凭据 | 代码中无任何将令牌 / 密码写入日志的路径；`GITHUB_TOKEN` 仅作为环境变量在 CI 中使用 |
+| 联系方式加密后才可能进入日志链路 | 日志记录的是提交结果（成功 / 失败 / 错误码），不含明文联系方式 |
+| 崩溃日志独立 | `crash.log` 与主日志分离，用户出问题时只需提供这一个文件，降低无关信息暴露面（`src/Core/AppLog.cs:29-31`） |
+| 遥测默认关闭且为空实现 | `TelemetryEnabled` 默认 `false`；当前实现 `NoopTelemetryService` 不联网、不上报（`src/Services/Telemetry.cs:6-8`、`src/Services/SettingsStore.cs:39`） |
+| WebView2 语言 | `Language = "zh-CN"`，不加载本地回退页面（`src/Services/WebViewRuntimeService.cs:51-52`） |
+
+## 依赖安全
+
+| 措施 | 说明 |
+| --- | --- |
+| 锁定文件 | 网页端 `package-lock.json`（CI 使用 `npm ci`）；Windows 7 版 NuGet 包版本显式锁定 |
+| 升级禁令 | Windows 7 版的 .NET / Avalonia / FluentAvaloniaUI / WebView2 SDK 版本为兼容性硬约束，不得升级（`README.md:54-62`） |
+| 镜像通道审查 | 加速下载使用的第三方镜像必须逐一审查后才可加入，**绝不在网上复制镜像列表**。域名过期会被抢注并跳转到广告页（`gh-proxy.net` 曾于 2026-09-19 因此被移除）。审查顺序：`HEAD` 小文件应返回 200 + `application/octet-stream`；带 `Range: bytes=0-1023` 应返回 206（支持续传）；完整下载一个小文件并比对 sha256。任何返回 `30x` 或 `text/html` 的都是死域名或被劫持域名，一律移除 |
+| 上游组件补丁可追溯 | WinUIonWeb 保持目录结构不变，便于与上游 diff；`WinNavigationView` 的图片图标补丁需在上游升级后重新应用 |
+| DOM 净化 | 使用 `dompurify` 处理 Markdown / HTML 渲染（`package.json:19`） |
+
+---
+
+---
+url: /dev/stack.md
+---
+# 技术栈与目录结构
+> 逐仓库说明目录职责、核心模块、入口文件与关键配置
+
+## 网页端（ClassSoftwareHub）
+
+**技术栈**：Vue 3.5 + Vue Router 4（hash 路由）+ Vite 8 + TypeScript ~6.0；UI 组件库 WinUIonWeb（上游源码内置于 `src/components`、`src/styles`、`src/utils`）；静态部署，动态能力调用 `csh-api`（`package.json`）。
+
+**Node 版本要求**：`^20.19.0 || >=22.12.0`（`package.json:36-38`）。
+
+```
+ClassSoftwareHub/
+├── 文字设置.ts                ★ 中文 UI 文案的主要修改点
+├── 法律文本.ts                 用户协议 / 隐私政策 / 免责声明
+├── 鸣谢文本.ts                 设置页致谢列表
+├── AI导航文本.ts               AI 导航站点配置
+├── index.html                 入口 HTML（异步注入百度统计）
+├── vite.config.ts             base:'./'、ASCII chunk 名、dev 轮询
+├── package.json               脚本与依赖
+├── 软件数据/
+│   ├── apps/*.json            一软件一文件（另含 `_模板.json`）
+│   ├── categories.json        6 个分类
+│   ├── platforms.json         6 个平台与版本范围
+│   ├── update-ignore.json     更新检查的忽略与跳过记录
+│   └── README-维护手册.md      ★ 数据维护手册
+├── 回声洞/messages/*.json     构建期 import.meta.glob 收集
+├── submissions/               访客提交草稿（勿手工编辑）
+├── public/                    robots.txt · sitemap.xml · favicon.ico 等
+├── scripts/                   维护脚本（见附录脚本清单）
+├── src/
+│   ├── main.ts                挂载入口
+│   ├── gallery/               ★ 本站应用代码（唯一应改动代码的位置）
+│   │   ├── App.vue           外壳：导航窗格 / 主题 / 节日皮肤 / 欢迎弹窗 / 数据错误条
+│   │   ├── router.ts         12 条路由记录（10 条命名路由 + 2 条重定向）
+│   │   ├── pages/            HomePage / DownloadDetailPage / SettingsPage /
+│   │   │                     SubmitPage / FeedbackPage / AiNavPage / EchoCavePage / AgreementPage
+│   │   ├── tools/            ★ 内置工具：index.ts 注册表 + ToolShell.vue + 一工具一 .vue
+│   │   ├── data/index.ts     数据加载器（容错解析，勿改）
+│   │   ├── appIcons.ts       图标解析：优先本地 64px，回退 icon URL
+│   │   ├── searchIndex.ts    全站搜索索引
+│   │   ├── GlobalSearch.vue  Ctrl+K 搜索面板
+│   │   ├── feedback.ts       反馈中心纯逻辑（无 Vue 依赖）
+│   │   ├── githubImport.ts   从 GitHub 一键读取
+│   │   ├── githubMirror.ts   加速下载镜像通道与签名
+│   │   ├── ossUpload.ts      OSS 直传
+│   │   ├── ossDownload.ts    票据换下载
+│   │   ├── desktopDownload.ts 桌面端 Release 查询
+│   │   ├── deviceFingerprint.ts  设备指纹
+│   │   ├── submitEndpoints.ts    后端入口
+│   │   ├── visitor.ts        自建访问统计 + 百度统计 SPA 回放
+│   │   ├── holidayTheme.ts   节日皮肤
+│   │   ├── Strings/en-US/    英文站文案
+│   │   └── styles/           首页 / 详情页样式
+│   ├── components/ styles/ utils/ assets/   ⛔ WinUIonWeb 上游源码
+│   └── assets/               站点自有资源（icons/ · holiday/ · Fonts/ · AppIcon-* · feedback/）
+├── dist/                     构建产物（勿提交）
+└── .github/workflows/         6 个工作流
+```
+
+**入口链**：`index.html` → `src/main.ts` → `src/gallery/App.vue`（外壳）→ `src/gallery/router.ts`（路由）。
+
+**路由表**（`src/gallery/router.ts`）：
+
+| 路径 | 名称 | 组件 |
+| --- | --- | --- |
+| `/` | — | 重定向 `/home` |
+| `/home` | `home` | `pages/HomePage.vue` |
+| `/download/:id` | `download-detail` | `pages/DownloadDetailPage.vue` |
+| `/settings` | `settings` | `pages/SettingsPage.vue` |
+| `/agreement` | `agreement` | `pages/AgreementPage.vue` |
+| `/echo-cave` | `echo-cave` | `pages/EchoCavePage.vue` |
+| `/submit` | `submit` | `pages/SubmitPage.vue` |
+| `/feedback` | `feedback` | `pages/FeedbackPage.vue` |
+| `/ai` | `ai` | `pages/AiNavPage.vue` |
+| `/tools` | `tools` | `tools/ToolsPage.vue` |
+| `/tools/<id>` | `tool-<id>` | 由 `tools/index.ts` 注册表自动生成 |
+| `/:pathMatch(.*)*` | — | 重定向 `/home` |
+
+**内置工具（12 个）**：教室喊话、图片取色、颜色转换、随机抽号、课堂计时器、全屏时钟、文本处理、编码 / 哈希工具、Markdown 预览、二维码、时间戳转换、系统镜像下载。
+
+## 后端（csh-api）
+
+**技术栈**：JavaScript（ES Modules），运行于腾讯 EdgeOne Pages Functions（V8 隔离环境）；状态存储使用平台 Blob / KV；对象存储为阿里云 OSS，签名算法 V4；下载中继为自建 ECS（默认 `http://<RELAY_HOST>:8091`，走 OSS 内网）。
+
+```
+csh-api/
+├── functions/
+│   ├── api/[[default]].js   ★ 全部 API 路由与业务逻辑
+│   ├── index.js             根路径入口
+│   └── status.js            状态面板（HTML）
+├── docs/后端使用文档.md       ★ 架构、接口、运维
+├── edgeone.json              EdgeOne 项目配置
+├── smoke.mjs / smoke-blob.mjs 线上冒烟脚本
+├── package.json              仅开发依赖与脚本
+└── README-deploy.md          部署说明
+```
+
+**路由**：`/api/status`、`/api/submit`、`/api/echocave`、`/api/feedback`、`/api/oss-sign`、`/api/mirror-sign`、`/api/icon`、`/api/dl-ticket`、`/api/dl`、`/api/announce/*`，以及管理路由 `/api/purge`、`/api/files`、`/api/dl-stats`、`/api/link`、`/api/promote`、`/api/gc`、`/api/registry-sync`、`/api/dl-mode`、`/api/oss-check`。详见[接口清单](../doc/appendix/api.md)。
+
+**核心常量**（`functions/api/[[default]].js`）：
+
+| 常量 | 值 |
+| --- | --- |
+| 分类 | `classroom` / `office` / `system` / `media` / `network` / `utility` |
+| 下载类型 | `file` / `store` / `netdisk` / `page` |
+| 票据有效期 | 900 秒 |
+| 每设备每日下载 | 25 次 |
+| 默认下载模式 | `auto` |
+| GC 孤儿阈值 | 15 分钟 |
+| GC 失效登记阈值 | 24 小时 |
+| 每设备每日投稿 | 6 次 |
+| 每设备待审核投稿 | 3 条 |
+| OSS 单对象上限 | 2.5 GB |
+| 加速签名限额 | 20 次/IP/日，3000 次/全局/日，20 GiB/全局/日 |
+
+## 桌面端（Win10，ClassSoftwareHub-Desktop）
+
+**技术栈**：.NET 10（`net10.0-windows10.0.26100.0`）+ WinUI 3 + Windows App SDK 2.5.1；自包含发布；安装器 Inno Setup 6。
+
+```
+ClassSoftwareHub-Desktop/
+├── ClassSoftwareHub-Desktop.sln
+├── ClassSoftwareHub.Desktop.csproj   应用本体工程
+├── App.xaml(.cs)                     应用入口、单实例、激活、托盘、生命周期
+├── MainWindow.xaml(.cs)              主窗口与导航壳
+├── BUILDING.md                       ★ 构建 / 打包 / 发版说明
+├── Core/                             常量与基础设施
+│   ├── ShellConfig.cs                ★ 站点、版本、仓库、互斥名等常量
+│   ├── AppLog.cs                     统一日志入口
+│   ├── ContentStore.cs               软件数据加载器
+│   ├── GithubMirror.cs               GitHub 加速路由
+│   ├── ModernWindow.cs / WindowChrome.cs  自绘窗口与标题栏
+│   └── ...
+├── Data/                             数据模型（SoftwareApp / ToolDef / SidebarModule 等）
+├── Services/                         服务层
+│   ├── Updating/                     更新：UpdateService / GitHubReleaseSource / UpdateFlow
+│   ├── HubAi/                        AI：提供方、会话、工具调用、DPAPI 密钥
+│   ├── Diagnostics/                  机器体检
+│   ├── GithubContentSync.cs          内容同步（首选数据源）
+│   ├── ContentUpdater.cs             同步入口
+│   ├── GithubRoute.cs                下载加速选路
+│   ├── MirrorSign.cs                 加速签名
+│   ├── DownloadService.cs            多线程下载
+│   ├── ScreenCapture.cs              截屏
+│   ├── TrayIcon.cs                   托盘
+│   └── ...
+├── Pages/                            页面
+│   ├── ShellPage / SoftwarePage / DetailPage / DownloadsPage / SettingsPage
+│   ├── HubAiPage / HubAiSettingsPage / ChangelogPage / LogViewerPage
+│   ├── StartupPage / SystemRepairPage / UninstallPage / AppDataPage / AutoShutdownPage
+│   ├── ProcessGuardPage / EasiNoteGuardPage / ExperimentalPage / MachineCheckPage
+│   ├── FunctionPlotPage                  函数图像（工具之一，页面放在 Pages 根）
+│   └── Tools/                            其余工具页（图片取色 / 抽号 / 计时 / 时钟 / 编码 /
+│                                         方程求解 / 化学方程式配平 / 磁盘空间）
+├── Views/                            独立窗口（工具浮窗、侧边栏、截屏编辑器等）
+├── Controls/                         自定义控件
+├── Web/                              内嵌网页注入脚本
+├── Assets/                           图标与图片资源
+├── installer/
+│   └── ClassSoftwareHub.iss          ★ Inno Setup 6 安装脚本
+└── tools/
+    ├── publish-release.mjs           发版脚本
+    ├── sync-legal.mjs                条款同步
+    └── package-tests/                打包测试
+```
+
+**入口文件**：
+
+| 入口 | 文件 | 职责 |
+| --- | --- | --- |
+| 应用入口 | `App.xaml.cs` | 单实例判定、激活事件、设置与内容加载、托盘、退出 |
+| 主窗口 | `MainWindow.xaml.cs` | 导航壳与页面宿主 |
+| 安装器 | `installer/ClassSoftwareHub.iss` | 安装、升级、卸载、WebView2 引导 |
+
+**命名空间**：统一 `ClassSoftwareHub.Desktop.*`，程序集名 `ClassSoftwareHub`。
+
+## Windows 7 兼容版（ClassSoftwareHub-windows7）
+
+**技术栈**：.NET 6（`net6.0-windows7.0`）+ Avalonia 11.2.8 + Avalonia.Themes.Fluent + FluentAvaloniaUI 2.4.1 + Microsoft.Web.WebView2 1.0.1587.40 + System.Management 8.0.0 + System.Drawing.Common 6.0.0（`src/ClassSoftwareHub.Win7.csproj:83-99`）。
+
+```
+ClassSoftwareHub-windows7/
+├── README.md                  项目说明、功能、技术选型
+├── BUILDING.md                ★ 本地构建 / 打包 / 发版完整说明
+├── LICENSE                    GPL-3.0
+├── Assets/                    图片 / 图标资源
+├── Web/shell-shim.js          站点外壳脚本（内嵌资源）
+├── installer/
+│   ├── ClassSoftwareHub-Win7.iss   ★ Inno Setup 6 安装脚本
+│   ├── ChineseSimplified.isl       中文安装界面语言
+│   └── Legal.rtf                  条款文本（随仓库维护）
+├── tools/
+│   ├── pack-win7-portable.ps1     便携版组装脚本
+│   ├── publish-release-win7.mjs   发版脚本
+│   └── package-tests/             打包相关测试工程
+├── src/
+│   ├── ClassSoftwareHub.Win7.csproj   应用本体工程
+│   ├── Program.cs                    入口（命令行开关、Win7 渲染决策）
+│   ├── App.axaml(.cs)                应用对象（单实例、生命周期、设置、内容）
+│   ├── MainWindow.axaml(.cs)         主窗口
+│   ├── app.manifest                  应用程序清单
+│   ├── Platform/                     ★ 平台抽象层（勿改已有文件）
+│   │   ├── NativeMethods*.cs         P/Invoke 集中处
+│   │   ├── OsInfo.cs                 版本判定（RtlGetVersion）
+│   │   ├── Backdrop.cs               背景材质分级降级
+│   │   ├── ThemeCompat.cs            主题兼容
+│   │   ├── PageBase.cs               页面基类
+│   │   └── DiagConsole.cs            诊断控制台
+│   ├── Core/                         外壳常量与基础设施
+│   │   ├── ShellConfig.cs            ★ 常量集中处
+│   │   ├── AppLog.cs                 统一日志入口
+│   │   ├── ContentStore.cs           软件数据加载器
+│   │   └── SettingsStore.cs          用户设置
+│   ├── Services/                     服务层（80+ 个文件）
+│   │   ├── Updating/                 更新：UpdateService / GitHubReleaseSource / UpdateFlow
+│   │   ├── HubAi/                    AI 助手
+│   │   ├── GithubContentSync.cs      GitHub 仓库直读内容（首选数据源）
+│   │   ├── ContentUpdater.cs         内容同步入口
+│   │   ├── MirrorSign.cs             加速签名
+│   │   ├── DownloadManager.cs        下载管理
+│   │   ├── ScreenCapture.cs          GDI 截屏
+│   │   ├── TrayIcon.cs               托盘图标
+│   │   └── ...（数学 / 化学 / 系统工具等业务服务）
+│   ├── Pages/                        各页面（含 Hub AI、启动项、系统修复、卸载残留等）
+│   ├── Views/                        各窗口
+│   ├── Controls/                     自定义控件
+│   ├── Data/                         数据模型
+│   ├── Launcher/                     ★ 便携版启动器独立工程
+│   └── PORTING.md                    ★ 移植契约（WinUI → Avalonia API 替换表）
+└── .github/workflows/win7-release.yml  构建与发布工作流
+```
+
+**入口文件**：
+
+| 入口 | 文件 | 职责 |
+| --- | --- | --- |
+| 应用本体 | `src/Program.cs` | `Main`：解析命令行开关、Win7 渲染决策 |
+| 应用对象 | `src/App.axaml.cs` | 构造函数中做单实例判定；`OnFrameworkInitializationCompleted` 中加载设置并创建主窗口 |
+| 启动器 | `src/Launcher/Program.cs` | 仅把 `app\ClassSoftwareHub.exe` 拉起并转发命令行参数 |
+
+**命名空间约定**：统一使用 `ClassSoftwareHub.Desktop.*`（与 WinUI 原版一致），程序集名为 `ClassSoftwareHub`（`src/PORTING.md:51-53`、`src/ClassSoftwareHub.Win7.csproj:21-22`）。
+
+---
+
+---
+url: /dev/web.md
+---
+# 网页端开发说明
+> 路由、页面、组件、状态管理、后端调用、错误处理、日志、测试与部署
+
+## 代码组织原则
+
+1. **改文案只改 `文字设置.ts`**，只改引号内的值，不改左侧键名。
+2. **改数据只改 `软件数据/apps/*.json`**，不改 `src/gallery/data/index.ts`（加载器）。
+3. **`src/components`、`src/styles`、`src/utils`、`src/assets` 是 WinUIonWeb 上游源码**，保持目录结构不变以便与上游 diff。唯一偏离是 `WinNavigationView` 打了「图片图标」补丁。
+4. **页面专属样式写成组件内的 scoped 规则**，不要加到全局。
+5. **不得提交 `dist/` 与 `.workbuddy/`**（已在 `.gitignore`）。
+6. **不得擅自 commit / push**：维护者审查后才推送。
+7. **注意行结尾**：仓库无 `.gitattributes`，行结尾混合。编辑前读取文件实际字节并保持原样，否则小改动会显示为整文件 diff。
+
+## 数据加载与容错
+
+数据加载器为 `src/gallery/data/index.ts`，采用逐文件容错解析：
+
+* 单个软件 JSON 格式错误时跳过该文件，其余软件正常渲染；
+* 页面顶部显示红色提示条，列出失败文件数、文件名、大致行号与原因；
+* 问题清单通过 `dataLoadIssues` 暴露。
+
+分类与平台来自 `软件数据/categories.json`（6 类）与 `软件数据/platforms.json`（6 平台）。**新增工具**只需两步：创建工具页面（用 `ToolShell.vue` 包裹），在 `src/gallery/tools/index.ts` 的 `TOOLS` 数组中加一条。导航卡片与路由会自动生成。
+
+## 图标解析
+
+`src/gallery/appIcons.ts` 提供两级解析：`appIconUrl()` 优先本地 64px 副本，回退 `icon` URL；`appIconUrlSafe()` 额外剔除本会话已失败过的图标。首页、详情页与左侧导航窗格均通过 `appIconUrl()` 渲染，并配合 `<img loading="lazy" referrerpolicy="no-referrer" @error="markIconBroken(app.id)">` 回退为首字母占位。
+
+本地图标副本要求：正方形、≤ 4096 字节（Vite 默认 `assetsInlineLimit`，超过则变为额外请求而非内联 `data:` URL）。
+
+## 状态管理
+
+项目**未引入 Vuex / Pinia**。跨组件状态通过以下方式管理：
+
+| 机制 | 用途 |
+| --- | --- |
+| 模块级单例 | 数据加载器、搜索索引等 |
+| `localStorage` | 端点记忆、草稿保存、加速通道选择等 |
+| 组件内响应式状态 | 页面局部状态 |
+| `provide` / `inject` | 主题与外壳级配置 |
+
+关键 `localStorage` 键：
+
+| 键 | 用途 |
+| --- | --- |
+| `csh-gh-api-base` | 上次成功的 GitHub API 入口 |
+| `csh-gh-mirror-channel` | 上次使用的加速下载通道 |
+| `csh-submit-endpoint` | 上次成功的提交入口 |
+| `csh-submit-draft` | 提交失败时保存的草稿 |
+| `csh-feedback-draft` | 反馈表单草稿 |
+| `csh-docs-download-source` | 文档站下载页上次选择的来源（若访问文档站） |
+
+## 后端调用
+
+网页端的动态能力统一走 `https://api.classsoftwarehub.cn`（`src/gallery/submitEndpoints.ts`，2026-10-24 源码已由 Cloudflare Worker 切换至 EdgeOne Pages）。各模块职责：
+
+| 模块 | 调用 |
+| --- | --- |
+| `submitEndpoints.ts` | 后端基址、单入口、10 秒超时 |
+| `githubMirror.ts` | 加速通道列表；向 `/api/mirror-sign` 换取短时签名链接；混合内容保护 |
+| `ossUpload.ts` | 先 `/api/oss-sign` 取 PUT 签名，再直传 OSS |
+| `ossDownload.ts` | `oss://` 协议：`/api/dl-ticket` 取票据，再 `/api/dl` 取流（每设备每日 25 次） |
+| `desktopDownload.ts` | 查询两个桌面端仓库的 Release |
+| `feedback.ts` | 反馈提交与 GitHub 回退 |
+| `deviceFingerprint.ts` | 生成稳定的设备指纹，用于提交与下载限额 |
+| `visitor.ts` | 访问统计与百度统计 SPA 回放 |
+
+### 回退链
+
+| 场景 | 回退链 |
+| --- | --- |
+| GitHub API | `service.132614.xyz/api/gh`（本站代理）→ `api.github.com` → `gh-proxy.com` → `ghfast.top`；成功入口记忆在 `localStorage['csh-gh-api-base']` |
+| Release 查询 | `service.132614.xyz` 代理 → GitHub API → gh-proxy |
+| GitHub 文件加速 | 自建签名 → `ghfast.top` → `gh-proxy.com` → `ghproxy.net` → `gh.ddlc.top` → GitHub 原始地址 |
+| 提交 / 反馈 / 回声洞 | 单一后端入口，超时 10 秒；失败保存草稿并提供 GitHub 回退 |
+| 内容获取 | `import.meta.glob('回声洞/messages/*.json')` 构建期收集 |
+
+`api.github.com` 未登录限流 60 次/小时/IP，一次「一键读取」消耗 2 次。**新增任何外部请求前必须确认：国内是否可达？不可达时会发生什么？**
+
+## 鉴权与错误处理
+
+* 无账号体系，无登录态。
+* 提交类操作的校验全部在 JS 中完成（提交按钮不是原生 submit 控件，HTML `required` 属性不会触发）。
+* 校验值规范化：`normalizeHash()` 剥离 `MD5:` / `SHA-256` 前缀、`0x` 与字节分隔符，详情页按十六进制长度自动识别算法（32 / 40 / 56 / 64 / 96 / 128 → MD5 / SHA-1 / SHA-224 / SHA-256 / SHA-384 / SHA-512）。
+* `HASH_LENGTHS`（`SubmitPage.vue`）必须与 `HASH_ALGORITHMS`（`DownloadDetailPage.vue`）保持同步。
+* 反馈 URL 长度上限 7000（仅回退路径），溢出时用二分查找最长可容纳前缀。
+* 后端错误统一返回 `{ error }`；页面据此展示可读提示，不把原始堆栈暴露给用户。
+
+## 日志与可观测性
+
+* 访问统计：`src/gallery/visitor.ts`，根挂载与 `router.afterEach` 时按稳定页面键去重上报。
+* 百度统计：`index.html` 异步注入，SPA 路由变化由 `visitor.ts` 回放。
+* 后端健康：`GET /api/status`；页面不对用户展示内部细节。
+
+## 测试与部署
+
+网页端无单元测试框架，质量门禁为 `npm run type-check` 与 `npm run check`。部署由 `deploy.yml` 在推送 `main` 或手动触发时执行，详见 [CI/CD 与发布](./cicd.md)。
+
+---
+
+---
+url: /dev/win7.md
+---
+# Windows 7 兼容开发说明
+> 兼容性策略、运行时依赖、构建差异、功能限制、测试要点与发布注意事项
+
+## 兼容性策略
+
+Windows 7 兼容版的核心策略是**逐文件等价移植**，而非重新设计。移植契约 `src/PORTING.md` 规定两条铁律：
+
+1. **语义等价，不是重新设计**：是在「翻译」已有代码，不是重写功能。原文件的方法、字段、注释（中文长注释尤其）、边界处理、时序、容错分支尽量原样保留；「为什么这么写」的注释不要删、不要精简，只把 WinUI/WinRT 专有名词改成对应的 Avalonia 说法。
+2. **UI 一模一样**：布局结构、控件层级、间距、尺寸、圆角、颜色、图标码位、文案全部照搬。见到 `Glyph="&#xE719;"` 原样抄（图标字体已把 MDL2 码位重映射好）。
+
+**允许的偏离**：只有当 WinUI API 在 Avalonia 里确实不存在时才按替代方案改写（`src/PORTING.md:15-24`）。
+
+## 1.2.0 功能覆盖
+
+1.2.0 起，Win7 版已把 Win10 版的主要页面与服务移植过来：
+
+| 领域 | 状态 |
+| --- | --- |
+| 软件浏览 / 详情 / 下载 | 已覆盖，内容同步与加速选路同源 |
+| 13 个课堂与系统工具 | 已覆盖（含桌面留言、教室喊话、系统镜像下载；个别视觉细节按 Avalonia 等价还原） |
+| Hub AI | 已覆盖（多提供方、DPAPI 密钥、工具调用） |
+| 启动项 / 系统修复 / 应用卸载与残留清理 / AppData 管理 / 自动关机 | 已覆盖 |
+| 工具侧边栏 / 浮窗 / 截屏贴图 / 虚拟键盘 | 已覆盖（截屏走 GDI） |
+| 双通道更新与回滚 | 已覆盖 |
+
+**后端入口仍是历史域名**：`src/Core/ShellConfig.cs` 的 `SubmitEndpoints` 仍指向 `cshapi.132614.xyz` / `submit.132614.xyz`，尚未切换到 `api.classsoftwarehub.cn`。做迁移时需同步 `MirrorSign.cs` 的签名入口、`port.log` 相关排障说明与本文档。
+
+## 平台抽象层
+
+所有「Win10 才有 / Win7 没有」的判定集中在 `src/Platform/`，**禁止在业务代码里另写 `DllImport`**：
+
+| 类型 | 用途 |
+| --- | --- |
+| `OsInfo` | 版本判定。`IsWindows7` / `IsWindows10OrLater` / `IsWindows11` / `SupportsMica` / `SupportsAcrylicBlur` / `SupportsDarkTitleBar` / `SupportsWindowRounding` / `IsDwmCompositionEnabled` / `Describe()` |
+| `NativeMethods`（含 `NativeMethodsDisplay` / `NativeMethodsIcons` / `NativeMethodsMemory` / `NativeMethodsWindow` / `NativeMethodsShell` / `NativeMethodsEx` / `NativeMethodsUtil`） | 全部 P/Invoke |
+| `Backdrop` | `Backdrop.Apply(win, root, prefer)` → 返回实际生效的 `"mica"/"acrylic"/"blur"/"solid"` |
+| `ThemeCompat` | `ThemeCompat.Apply(root)` / `ThemeCompat.Notify()` / `ThemeCompat.Map(str)` |
+| `PageBase` / `Navigation` | 页面基类与导航附加；`Navigation.Attach(frame)` 必须在首次 `Navigate` 前调用 |
+
+**为什么不用 `Environment.OSVersion`**：.NET 读了 exe 清单里的 `supportedOS` 之后会把版本统一「兼容性上报」成 6.2（Win8），在 Win7 上直接误判。必须走 `RtlGetVersion`（`src/Platform/OsInfo.cs:9-11`）。
+
+## WinUI → Avalonia API 替换要点
+
+### 命名空间与根类型
+
+| WinUI 原版 | Avalonia 移植版 |
+| --- | --- |
+| `Microsoft.UI.Xaml.Controls.Page` | `Platform.PageBase`（继承 `Avalonia.Controls.UserControl`，重写 `OnNavigatedTo(object?)` / `OnNavigatedFrom()`） |
+| `Microsoft.UI.Xaml.Window` | `Avalonia.Controls.Window` |
+| `Microsoft.UI.Xaml.Controls.Frame` | `FluentAvalonia.UI.Controls.Frame`（同签名） |
+| `Microsoft.UI.Xaml.Application` | `Avalonia.Application` |
+| `Microsoft.UI.Xaml.Controls.ContentDialog` | `FluentAvalonia.UI.Controls.ContentDialog`（`await dialog.ShowAsync()`） |
+
+### 控件
+
+| WinUI | Avalonia / FluentAvalonia | 备注 |
+| --- | --- | --- |
+| `NavigationView` / `NavigationViewItem` | `FluentAvalonia.UI.Controls.*` | 属性同名；⚠️ 图标属性叫 `IconSource` 不叫 `Icon` |
+| `SettingsCard` | ⚠️ FA 没有 | 自建 `src/Views/SettingsCard.axaml(.cs)`，全体共用同一个 |
+| `VariableSizedWrapGrid` / `ItemsWrapGrid` | `Avalonia.Controls.WrapPanel` | Avalonia 无 VariableSizedWrapGrid |
+| `RelativePanel` | `Avalonia.Controls.Grid` | Avalonia 无 RelativePanel |
+| `ItemsRepeater` | `Avalonia.Controls.ItemsControl` + `ItemsPanel` | — |
+| `GridView` / `ListView` | `Avalonia.Controls.ListBox` | 配 `ItemsPanel` 改横向 / 换行 |
+| `Window.SystemBackdrop` | `Platform.Backdrop.Apply(win, root, prefer)` | — |
+| `ExtendsContentIntoTitleBar` + `SetTitleBar` | 自绘窗口框架（`src/Core/SelfDrawnFrame.cs`） | 48dip 自绘标题栏，同时保留系统拖拽缩放、Aero 吸附与双击最大化 |
+
+### 类型 / 基础设施
+
+| WinUI / WinRT | Avalonia 移植版 |
+| --- | --- |
+| `DispatcherQueue` | `Avalonia.Threading.Dispatcher.UIThread` |
+| `Windows.Storage.ApplicationData.Current.LocalFolder` | `Core.AppPaths.DataDir` |
+| 文件选择器 | `Avalonia.Platform.Storage.IStorageProvider` |
+| 剪贴板 | `TopLevel.GetTopLevel(control).Clipboard`（`IClipboard`） |
+| `Launcher.LaunchUriAsync` | `TopLevel.GetTopLevel(control).Launcher.LaunchUriAsync(uri)` |
+| `ElementTheme` | `Avalonia.Styling.ThemeVariant` |
+| `ThemeResource`（XAML） | `{DynamicResource ...}` |
+| `x:Bind` | `{Binding}`（本项目未启用编译期绑定） |
+| `Grid.ColumnSpacing` / `RowSpacing` | ⛔ Avalonia 的 Grid 没有这两个属性 → 用子元素 `Margin` 模拟 |
+
+## 运行时依赖差异
+
+| 依赖 | WinUI 3 原版 | Windows 7 兼容版 | 处理方式 |
+| --- | --- | --- | --- |
+| 背景材质 | 云母 / 亚克力 | Aero 毛玻璃 / 纯色 | `Platform.Backdrop` 自动分级降级；DWM 合成关闭时一律纯色 |
+| 图标字体 | Segoe MDL2 Assets / Segoe Fluent Icons | 无 | 内嵌字体 `Assets/Fonts/CshSymbols.ttf`（族名 `CshSymbols`，挂在 `SymbolThemeFontFamily`），91 个 MDL2 码位重映射 |
+| 截屏 | Win32 GDI `BitBlt` | Win32 GDI `BitBlt` | 两版同源；原版本就未使用 `Windows.Graphics.Capture` |
+| WebView2 | 运行时不受限 | 运行时止于 109.0.1518.x | SDK 锁 `1.0.1587.40`；探不到运行时时走「用浏览器打开」降级路径 |
+| 渲染 | GPU | 默认软件渲染 | 见下 |
+
+## 渲染策略
+
+Windows 7（含 `--simulate-win7`）**默认直接走软件渲染**，帧缓冲在进程内存里，保帧由进程自己保证。
+
+决策依据（2026-10-08/09 抽号页随机灰矩形问题，真机两轮复核）：
+
+* **现象**：Win7 抽号页出现位置随机的浅灰矩形残影，每帧形状不同。
+* **根因**：Avalonia 组合渲染默认按脏矩形局部重绘，其余像素依赖渲染表面「保住上一帧」。Win7 老显卡（WGL / 老 Intel ICD）的表面保帧不可靠，未重绘区域会露出上一帧残留或随机垃圾像素。
+* **中间方案无效**：`CompositionOptions.UseSaveLayerRootClip`（脏区先画进中间表面再合成）只解决 saveLayer 裁剪一类问题，不改变对表面保帧的依赖，2026-10-09 真机复核确认单独启用无效。
+* **处置**：Win7 默认软件渲染，随机灰矩形从机制上不可能出现；需要验证 GPU 路径时加 `--gpu-render` 临时放行降级链（此时仍带 `UseSaveLayerRootClip`）。软件渲染对「大部分时间静止」的界面开销可接受；WebView2 独立进程渲染，不受影响（`src/Program.cs:81-93`）。
+
+注册 `UseSaveLayerRootClip` 需走反射：`AvaloniaLocator.CurrentMutable` 在 NuGet 的 ref 程序集里被裁掉（编译期不可见，运行时仍全量公开）。注册结果记录到 `RenderFixVerified`，排障时必须能分辨「没注册上」和「注册了但对该机器不够」两种情况（`src/Program.cs:95-118`）。
+
+## 启动加速
+
+`PublishReadyToRun=true` 把 IL 预编译成原生码，省掉目标机上的 JIT。本机实测（2026-10-02）：进程启动 → 主窗口露脸 = 6.4s，其中约 4.4s 花在「进程启动 → 第一条业务日志」之间（.NET 运行时加载 + Avalonia 一堆程序集的 JIT），真正属于应用的初始化只占 1.9s，所以这一段只能在构建期解决。代价是产物体积约 +30%（`src/ClassSoftwareHub.Win7.csproj:50-61`）。
+
+不能开 `PublishTrimmed`（Avalonia 反射绑定 + WebView2 不兼容），也不要开 `PublishReadyToRunComposite`（体积暴涨且收益有限）。
+
+## 构建差异
+
+| 差异点 | 说明 |
+| --- | --- |
+| 目标框架 | `net6.0-windows7.0`，`SupportedOSPlatformVersion=7.0` |
+| 诊断控制台版 | `-p:CshConsoleBuild=true` 时 `OutputType=Exe` 并定义 `CSH_CONSOLE`，把 `Platform/DiagConsole.cs` 编入；正式产物一个字节都不变 |
+| 平台兼容性噪音 | `NoWarn` 加 `CA1416`（明确知道哪些 API 只在更高系统存在，均已在代码里做版本判定） |
+| 排除 Launcher | SDK 默认通配 `**\*.cs` 会把 Launcher 工程一起编进来导致两个 `Main`，故显式 `Compile Remove="Launcher\**"` 等 |
+| 内嵌资源 LogicalName | QuickLinks 的 SVG 必须显式写成 `ClassSoftwareHub.Desktop.Assets.QuickLinks.*`，因为 `QuickLinkIconLoader` 按这个名字找资源，默认生成的名字对不上 |
+
+## 功能限制
+
+1. **C# 语言版本锁 10**：不能用 `required`、原始字符串、列表模式、集合表达式、主构造函数（`src/PORTING.md:202-203`）。
+2. **WebView2 特性受限**：SDK 锁在 `1.0.1587.40`，没有 `AreBrowserExtensionsEnabled` 属性（该属性是 SDK 1.0.1722+ 才有）；该版本本来就不加载浏览器扩展，语义等价，故省略（`src/Services/WebViewRuntimeService.cs:53-55`）。
+3. **WebView2 入口差异**：旧 SDK 的入口是 `CreateAsync`（新 SDK 才叫 `CreateWithOptionsAsync`），参数一致（`src/Services/WebViewRuntimeService.cs:61-62`）。
+4. **3 个低置信度图标映射**：`U+E840`、`U+EEA1`、`U+EEA3` 可能渲染为空白 / 方块，列出但不自行更换码位（`src/PORTING.md:159-160`）。
+5. **模拟模式的局限**：`--simulate-win7` 只是分支模拟，机器真实内核仍是 Win10/11，个别 API 的实际行为会有差异；但「走哪条代码路径」是准的（`src/Platform/OsInfo.cs:25-26`）。
+
+## 测试要点
+
+1. **分支覆盖**：所有按系统版本分叉的判定（扩展客户区、Aero 毛玻璃、深色标题栏、窗口圆角）在 Win7 分支上均需覆盖；开发机用 `--simulate-win7` 复现。
+2. **渲染路径**：默认软件渲染与 `--gpu-render` 放行的 GPU 降级链均需验证；重点关注抽号页等动画密集页面是否出现残影。
+3. **DWM 合成关闭场景**：经典 / 基本主题下 `IsDwmCompositionEnabled` 为 false，背景必须退回纯色，不能留透明。
+4. **WebView2 缺失场景**：未安装运行时与安装了 109.x 运行时两种情况；缺失时必须走「用浏览器打开」降级路径。
+5. **静默更新全链路**：`/SP- /SILENT` 下许可页被跳过、`PrepareToInstall` 的 taskkill 逻辑、`AppMutex` 移除后的行为。
+6. **打包产物形态**：便携版 zip 名含 `portable`；安装版文件名含 `Setup`；两层结构完整；`.md5` 已生成。
+7. **行结尾**：本仓库无 `.gitattributes` 规定，改动文件前确认实际行结尾。
+
+## 发布注意事项
+
+1. **版本号唯一来源**是 `src/Core/ShellConfig.cs` 的 `ShellVersion`，安装脚本的 `DesktopVersion` 必须与它一字不差（不带 `dv` 前缀）（`installer/ClassSoftwareHub-Win7.iss:23-26`）。
+2. **tag 命名**：正式版 `dv1.2.0`，预览版 `dv1.2.0-insider1.11`（带 `insider` 自动勾 Pre-release）。tag **不带任何前缀**（本仓库是 Win7 版自己的独立仓库，Release 列表天然隔离）。
+3. **资产命名**：安装包名必须含 `Setup`（更新器据此认包）；便携包名必须含 `portable`（更新器据此跳过）。
+4. **`.md5` 必须上传**：否则客户端会因 `MissingChecksumException` 中止更新。
+5. **发版脚本与 tag 前缀联动**：`UpdateTagPrefix` 当前为空串，机制保留；若将来合库需填上前缀，**发版脚本里的 `TAG_PREFIX` 要同步改**（`BUILDING.md:106-107`）。
+
+---
+
+---
+url: /doc/appendix/api.md
+---
+# 接口清单
+> 后端路由、GitHub API、自建加速与站点内容清单
+
+## 后端（EdgeOne Pages Functions）
+
+后端仓库为 `c1201y/csh-api`，对外基址 `https://api.classsoftwarehub.cn`，主入口 `functions/api/[[default]].js`。根路径 `/` 为状态面板，所有业务路由以 `/api/` 开头。
+
+### 公共路由
+
+| 路由 | 方法 | 用途 | 主要调用方 |
+| --- | --- | --- | --- |
+| `/api/status` | GET | 健康检查：存储、OSS、GitHub API、加速签名、中继、下载模式 | 状态页、运维 |
+| `/api/submit` | POST | 提交软件草稿（写仓库 `submissions/`） | 网页端 `SubmitPage.vue`、两个桌面端 |
+| `/api/echocave` | POST | 回声洞投稿 | 网页端、两个桌面端 |
+| `/api/feedback` | POST | 反馈中心 | 网页端、两个桌面端 |
+| `/api/oss-sign` | POST | 投稿附件 OSS 直传签名 | 网页端 `ossUpload.ts`、桌面端 `OssUpload.cs` |
+| `/api/mirror-sign` | GET | 为 GitHub 文件签发自建加速链接 | 网页端 `githubMirror.ts`、桌面端 `MirrorSign.cs` |
+| `/api/icon` | GET / HEAD | 图标只读代理（对象键 `k`，带缓存） | 审核工单、网页端 |
+| `/api/dl-ticket` | POST | 申请 OSS 文件下载票据 | 网页端 `ossDownload.ts`、桌面端 |
+| `/api/dl` | GET / HEAD | 凭票据流式下载（支持 Range / 206） | 同上 |
+| `/api/announce/send` | POST | 发送班级公告（6 位配对码） | 网页端「教室喊话」 |
+| `/api/announce/poll` | GET | 设备轮询公告 | 桌面端 |
+| `/api/announce/list` | GET | 列出某配对码下的设备 | 网页端 |
+
+### 管理路由
+
+以下路由需请求头 `X-Purge-Token: <PURGE_TOKEN>`：
+
+| 路由 | 方法 | 用途 |
+| --- | --- | --- |
+| `/api/purge` | POST | 删除对象；传 `requireRegistry: true` 时只允许删除登记表内的对象 |
+| `/api/files` | GET | 列出登记文件 |
+| `/api/dl-stats` | GET | 下载统计、模式、限额、上次 GC |
+| `/api/link` | POST | 生成对象访问链接 |
+| `/api/promote` | POST | 临时对象转正式对象 |
+| `/api/gc` | POST | 手动垃圾回收；默认 `dry` 预览，传 `{"dry": false}` 才删除 |
+| `/api/registry-sync` | POST | OSS 与登记表同步；默认 `dry` 预览，传 `{"dry": false}` 才写入 |
+| `/api/dl-mode` | GET / POST | 查看 / 修改下载模式、下载限额与 GC 阈值 |
+| `/api/oss-check` | GET | 探测对象公网可达性 |
+
+### 下载协议
+
+1. 客户端 `POST /api/dl-ticket`，提交对象键、设备指纹。
+2. 后端校验对象前缀（`upload/`、`soft/`、`releases/`）、设备每日限额（默认 25 次）与登记状态，返回短时票据。
+3. 客户端带票据请求 `GET /api/dl`，后端按当前模式（`auto` / `relay` / `backend` / `direct`）取流，支持 `Range`。
+
+::: warning 票据有效期
+票据约 15 分钟有效，过期需重新申请。设备每日次数由 `DL_DAILY_LIMIT` 控制（默认 25）。
+:::
+
+### 加速签名协议
+
+1. 客户端带 GitHub 原始地址请求 `GET /api/mirror-sign?u=<url>`。
+2. 后端校验主机与路径，调用自建签名节点，返回短时链接。
+3. 链接指向 `https://download.classsoftwarehub.cn/d?u=&e=&s=`，由 nginx 校验签名、有效期与 Referer 白名单。
+4. 签名失败时客户端回退公共镜像与 GitHub 原始地址。
+
+签名限额：每 IP 每日 20 次、全局每日 3000 次、全局每日流量 20 GiB（均可配置）。
+
+## GitHub API（客户端直接调用）
+
+| 用途 | 端点 |
+| --- | --- |
+| 检查更新 / 获取 Release 列表 | `api.github.com/repos/{owner}/{repo}/releases` |
+| 软件数据分支头 sha | `api.github.com/repos/{owner}/{repo}/commits/{branch}` |
+| 软件数据目录列表 | `api.github.com/repos/{owner}/{repo}/contents/{dir}` |
+| 文件内容 | `raw.githubusercontent.com` 及其镜像 |
+| 从 GitHub 一键读取 | `api.github.com/repos/{owner}/{repo}/releases` 等 |
+
+### 回退链
+
+| 类型 | 入口（按序） |
+| --- | --- |
+| API | `https://service.132614.xyz/api/gh`（本站代理）→ `https://api.github.com` → `https://gh-proxy.com/https://api.github.com` → `https://ghfast.top/https://api.github.com` |
+| Raw | `https://raw.githubusercontent.com/...` → `https://cdn.jsdelivr.net/gh/...` → `https://fastly.jsdelivr.net/gh/...` → `https://gh-proxy.com/https://raw.githubusercontent.com/...` |
+| Release 资产 | 自建加速 → `ghfast.top` → `gh-proxy.com` → `ghproxy.net` → `gh.ddlc.top` → GitHub 原始地址 |
+
+## 站点内容清单（预留，尚未发布）
+
+桌面端的内容同步顺序是：**先直读 GitHub 仓库**（`软件数据/`），失败后才尝试站点清单，最后才尝试网盘副本。
+
+| 地址 | 说明 |
+| --- | --- |
+| `https://classsoftwarehub.us.ci/content/manifest.json` | 桌面端常量里的主站清单地址，含每文件 path + sha256；**站点当前没有发布该文件，请求会 404** |
+| `https://pan.132614.xyz/dav/%E7%BD%91%E7%AB%99/content/manifest.json` | 网盘备用清单，同样可能不存在 |
+
+::: warning 不要把它当成可用的数据源
+站点和网盘都没有发布 `content/manifest.json` 时，客户端会回退到本机缓存；首次使用且 GitHub 不可达时，界面会显示「尚未获取到内容」。
+:::
+
+## 站点与外部地址
+
+| 用途 | 地址 |
+| --- | --- |
+| 主站 | `https://classsoftwarehub.cn` |
+| 备用站点 | `https://classsoftwarehub.132614.xyz`、`https://classsoftwarehub.xfane.com` |
+| 后端 | `https://api.classsoftwarehub.cn` |
+| 后端状态面板 | `https://api.classsoftwarehub.cn/` |
+| 自建 GitHub 加速 | `https://download.classsoftwarehub.cn` |
+| WebView2 下载页 | `https://developer.microsoft.com/microsoft-edge/webview2/` |
+
+::: info 历史域名
+`cshapi.132614.xyz`、`submit.132614.xyz` 是迁移前的 Cloudflare Worker 入口。网页端源码已切换至 `api.classsoftwarehub.cn`；两个桌面端仍保留旧域常量，按实际代码为准，升级后统一切换到新域。
+:::
+
+---
+
+---
+url: /doc/appendix/config.md
+---
+# 配置项清单
+> 网页端源码常量、后端环境变量、两个桌面端外壳常量与安装脚本配置
+
+## 网页端
+
+| 配置 | 位置 | 类型 |
+| --- | --- | --- |
+| 中文 UI 文案 | `文字设置.ts` | 源码常量 |
+| 条款 / 法律文本 | `法律文本.ts` | 源码常量 |
+| 英文 UI 文案 | `src/gallery/Strings/en-US/Resources.ts` | 源码常量 |
+| 致谢列表 | `鸣谢文本.ts` | 源码常量 |
+| AI 导航站点 | `AI导航文本.ts` | 源码常量 |
+| 软件数据 | `软件数据/apps/*.json` | 数据文件 |
+| 分类 | `软件数据/categories.json` | 数据文件 |
+| 平台 | `软件数据/platforms.json` | 数据文件 |
+| 忽略 / 跳过记录 | `软件数据/update-ignore.json` | 数据文件 |
+| 回声洞消息 | `回声洞/messages/message<N>.json` | 数据文件 |
+| 镜像通道 | `src/gallery/githubMirror.ts` 的 `MIRROR_CHANNELS` | 源码常量 |
+| 提交入口 | `src/gallery/submitEndpoints.ts` | 源码常量 |
+| 下载票据入口 | `src/gallery/ossDownload.ts` | 源码常量 |
+| 构建 base | `vite.config.ts` 的 `base: './'` | 构建配置 |
+| 单文件开关 | 环境变量 `SINGLEFILE=1` | 构建环境变量 |
+| 开发服务器 | `vite.config.ts`：host `0.0.0.0`、port 5173（未启用轮询监视） | 构建配置 |
+| CI Secrets | `FTP_SERVER` / `FTP_USERNAME` / `FTP_PASSWORD` / `WEBDAV_USERNAME` / `WEBDAV_PASSWORD` | 仓库 Secret |
+| 本地令牌 | `GITHUB_TOKEN` | 环境变量 |
+
+## 后端（csh-api / EdgeOne Pages）
+
+表中非空默认值来自 `functions/api/[[default]].js` 的 `ENV_DEFAULTS`；标「无」的变量没有代码默认值，必须在 EdgeOne 环境变量中提供。部署时通过 EdgeOne 环境变量覆盖。
+
+| 变量 | 默认值 | 说明 |
+| --- | --- | --- |
+| `GITHUB_OWNER` | `c1201y` | 数据仓库所有者 |
+| `GITHUB_REPO` | `classsoftwarehub` | 数据仓库名 |
+| `GITHUB_BRANCH` | `main` | 数据仓库分支 |
+| `GITHUB_TOKEN` | 无 | 读写仓库、创建 Issue |
+| `OSS_BUCKET` | `classsoftwarehub` | OSS 桶名（私有） |
+| `OSS_REGION` | `cn-shanghai` | OSS 区域 |
+| `OSS_ENDPOINT` | `oss-cn-shanghai.aliyuncs.com` | OSS 端点 |
+| `OSS_PUBLIC_BASE` | `https://classsoftwarehub.oss-cn-shanghai.aliyuncs.com` | 公网基址 |
+| `OSS_PREFIX` | `upload` | 直传前缀 |
+| `OSS_ACCESS_KEY_ID` | 无 | OSS V4 签名凭据 |
+| `OSS_ACCESS_KEY_SECRET` | 无 | OSS V4 签名凭据 |
+| `SIGN_API_KEY` | 无 | 加速签名节点密钥 |
+| `DL_SIGN_SECRET` | 无 | 下载票据 HMAC 密钥；未设置时签名为空密钥，生产必须配置 |
+| `DL_MODE` | `auto` | `auto` / `relay` / `backend` / `direct` |
+| `DL_DAILY_LIMIT` | `25` | 每设备每日下载票据上限 |
+| `DL_RELAY_MONTHLY_GB` | `0` | 中继月度流量上限（GB，0 = 不限） |
+| `DL_DIRECT_MONTHLY_GB` | `0` | 直连月度流量上限（GB，0 = 不限） |
+| `RELAY_HOST` | 无 | ECS 中转主机 |
+| `RELAY_PORT` | `8091` | ECS 中转端口 |
+| `RELAY_SCHEME` | `http` | ECS 中转协议 |
+| `RELAY_TOKEN` | 无 | ECS 中转令牌 |
+| `GC_ORPHAN_MINUTES` | `15` | 孤儿文件阈值 |
+| `GC_STALE_RECORD_HOURS` | `24` | 失效登记阈值 |
+| `SUBMIT_MAX_PER_DAY` | `6` | 每设备每日投稿上限 |
+| `SUBMIT_MAX_PENDING` | `3` | 每设备待审核上限 |
+| `SUBMIT_REQUIRE_SOURCE` | `true` | 是否要求提供来源 |
+| `SIGN_PER_IP_PER_DAY` | `20` | 每 IP 每日签名限额 |
+| `SIGN_GLOBAL_PER_DAY` | `3000` | 全局每日签名限额 |
+| `SIGN_GLOBAL_BYTES_PER_DAY` | `21474836480`（20 GiB） | 全局每日签名流量上限（字节） |
+| `PURGE_TOKEN` | 无 | 管理接口令牌 |
+| `ALLOWED_ORIGIN` | `*` | CORS 允许来源 |
+
+## 桌面端（Win10）
+
+| 配置 | 位置 | 默认值 |
+| --- | --- | --- |
+| 站点地址 | `ShellConfig.SiteUrl` | `https://classsoftwarehub.us.ci`（代码当前值；站点主域已切到 `classsoftwarehub.cn`） |
+| 版本号 | `ShellConfig.ShellVersion` | `1.2.0-insider1.4` |
+| 版本前缀 | `ShellConfig.VersionPrefix` | `dv` |
+| 更新仓库 | `ShellConfig.UpdateRepoOwner` / `UpdateRepoName` | `c1201y` / `ClassSoftwareHub-Desktop` |
+| 数据仓库 | `ShellConfig.SiteRepoOwner` / `SiteRepoName` / `SiteRepoBranch` | `c1201y` / `ClassSoftwareHub` / `main` |
+| 数据目录 | `ShellConfig.SiteRepoDataDir` | `软件数据` |
+| 内容清单 | `ShellConfig.ContentManifestUrl` / `ContentManifestUrlFallback` | `https://classsoftwarehub.us.ci/content/manifest.json` / 网盘 `pan.132614.xyz` |
+| 内置内容目录 | `ShellConfig.BundledContentDir` | 无（1.1.1 起取消） |
+| 站点版本对齐 | `ShellConfig.SiteVersionTarget` / `SiteVersionDisplay` | `v2.3.4` / `v2.3.4 - Tangram (20260927PR01)`（网页端当前为 v2.3.5，桌面端常量尚未跟进） |
+| 单实例互斥名 | `ShellConfig.MutexName` | `ClassSoftwareHub.Desktop.SingleInstance` |
+| 唤醒事件名 | `ShellConfig.ActivateEventName` | `ClassSoftwareHub.Desktop.ActivateMainWindow` |
+| 数据目录 | `AppPaths.DataDir` | `%LOCALAPPDATA%\ClassSoftwareHub` |
+| 用户设置 | `settings.json` | 见「用户设置默认值」 |
+| AI 密钥 | `hubai-key.bin` | DPAPI 加密 |
+
+### 用户设置默认值（节选）
+
+| 键 | 默认值 | 说明 |
+| --- | --- | --- |
+| `Backdrop` | `mica` | `mica` / `acrylic` / `solid`，不可用时自动降级 |
+| `Theme` | `system` | 浅色 / 深色 / 跟随系统 |
+| `CloseToTray` | `true` | 关闭窗口收进托盘 |
+| `SidebarEnabled` | `true` | 启用工具侧边栏 |
+| `SidebarEdge` | `right` | 侧边栏贴边位置 |
+| `SidebarMode` | `dock` | `dock` 贴靠 / `free` 自由 |
+| `SidebarModuleIds` | 抽号、计时、秒表、时钟 | 侧边栏模块与顺序 |
+| `HubAiEnabled` | `true` | 启用 Hub AI |
+| `HubAiProvider` | `deepseek` | AI 服务商 |
+| `HubAiBaseUrl` | `https://api.deepseek.com/v1` | 接口地址 |
+| `HubAiModel` | `deepseek-v4-flash`（旧别名，加载时自动修正为 `deepseek-flash`） | 模型 |
+| `UpdateChannel` | 由版本号推导 | `stable` / `insider` |
+| `AutoCheckUpdate` | `true` | 启动时自动检查更新 |
+| `LogKeepDays` | `7` | 日志保留天数 |
+
+## 桌面端（Windows 7）
+
+| 配置 | 位置 | 默认值 |
+| --- | --- | --- |
+| 版本号 | `ShellConfig.ShellVersion` | `1.2.0-insider1.2` |
+| 更新仓库 | `ShellConfig.UpdateRepoOwner` / `UpdateRepoName` | `c1201y` / `ClassSoftwareHub-windows7` |
+| 数据仓库 | `ShellConfig.SiteRepoOwner` / `SiteRepoName` / `SiteRepoBranch` | `c1201y` / `ClassSoftwareHub` / `main` |
+| 数据目录 | `ShellConfig.SiteRepoDataDir` | `软件数据` |
+| 提交入口 | `ShellConfig.SubmitEndpoints`（历史值） | `https://cshapi.132614.xyz`、`https://submit.132614.xyz` |
+| 提交超时 | `ShellConfig.SubmitTimeoutMs` | `10000` ms |
+| 内容清单 | `ShellConfig.ContentManifestUrl` / `ContentManifestUrlFallback` | `https://classsoftwarehub.us.ci/content/manifest.json` / 网盘 `pan.132614.xyz` |
+| 站点版本对齐 | `ShellConfig.SiteVersionTarget` / `SiteVersionDisplay` | `v2.3.4` / `v2.3.4 - Tangram (20260927PR01)`（网页端当前为 v2.3.5，桌面端常量尚未跟进） |
+| 导航超时 | `ShellConfig.LoadTimeoutSeconds` | `25` s |
+| 标题栏高度 | `ShellConfig.TitleBarHeight` | `48` |
+| 单实例互斥名 | `ShellConfig.MutexName` | `ClassSoftwareHub.Desktop.SingleInstance` |
+| 唤醒事件名 | `ShellConfig.ActivateEventName` | `ClassSoftwareHub.Desktop.ActivateMainWindow` |
+| 数据目录 | `AppPaths.DataDir` | `%LOCALAPPDATA%\ClassSoftwareHub` |
+| 排障开关 | 环境变量 `CSH_SIMULATE_WIN7=1` | 未设置 |
+
+## 安装脚本
+
+### Win10（`installer/ClassSoftwareHub.iss`）
+
+| 配置 | 值 |
+| --- | --- |
+| 版本号 | `#define DesktopVersion`，与 `ShellVersion` 一字不差（不带 `dv`） |
+| AppId | `{{7A2C4D18-9F31-4C6B-8E5A-2D0B7F4A1C93}` |
+| 默认安装目录 | `{localappdata}\Programs\ClassSoftwareHub` |
+| 权限要求 | `PrivilegesRequired=lowest` |
+| 最低系统版本 | `MinVersion=6.1sp1`，实际 Windows 10 1809 检查由 `[Code]` 完成 |
+| 允许架构 | `ArchitecturesAllowed=x64compatible` |
+| 输出文件名 | `ClassSoftwareHub-Setup-dv{#DesktopVersion}.exe` |
+| WebView2 | 可选，缺失时引导安装 |
+| 进程处理 | 不设 `AppMutex`，由 `PrepareToInstall` 先礼貌结束再强杀 |
+
+### Windows 7（`installer/ClassSoftwareHub-Win7.iss`）
+
+| 配置 | 值 |
+| --- | --- |
+| 版本号 | `#define DesktopVersion` |
+| AppId | `{{C4E7B2A1-6D38-4F5C-9A17-0E8B3D5C7F42}` |
+| 默认安装目录 | `{localappdata}\Programs\ClassSoftwareHub-Win7` |
+| 权限要求 | `PrivilegesRequired=lowest` |
+| 最低系统版本 | `MinVersion=6.1sp1` |
+| 允许架构 | `ArchitecturesAllowed=x64compatible` |
+| 压缩 | `lzma2/max` + `SolidCompression` |
+| 输出文件名 | `ClassSoftwareHub-Setup-win7-dv{#DesktopVersion}.exe` |
+
+---
+
+---
+url: /doc/appendix/glossary.md
+---
+# 术语表
+> 术语首次出现时给出定义，全文档统一使用
+
+## 项目与形态
+
+| 术语 | 定义 |
+| --- | --- |
+| 网页端 | `ClassSoftwareHub` 仓库，Vue 3 + Vite + TypeScript 实现的纯静态站点，部署于 `https://classsoftwarehub.cn` |
+| 桌面端（WinUI 3 原版） | `ClassSoftwareHub-Desktop` 仓库，基于 WinUI 3 + .NET 10 + Windows App SDK 2.5 的桌面客户端，系统底线为 Windows 10 1809 |
+| Windows 7 兼容版 | `ClassSoftwareHub-windows7` 仓库（代号 `csh-win7`），以 Avalonia 11.2.8 + .NET 6 重写 UI 层的桌面客户端，系统底线为 Windows 7 SP1 |
+| 后端 | `csh-api` 仓库，部署于腾讯 EdgeOne Pages Functions，对外域名 `https://api.classsoftwarehub.cn`，承担提交、反馈、回声洞、签名、下载票据与公告 |
+| 软件数据 | 网页端 `软件数据/apps/*.json` 中逐软件维护的结构化记录，是网页端与桌面端共用的唯一数据源 |
+| 体检 Issue | 「软件信息体检报告 · 待人工处理」Issue，汇总脚本无法自动处理的软件条目 |
+| 回声洞 | 设置页中逐条显示群友投稿并逐字打出的互动组件 |
+| 覆盖已存在 | 审核标签之一，表示用本次提交整份替换站内已存在的同名软件数据 |
+
+## 发行形态
+
+| 术语 | 定义 |
+| --- | --- |
+| 安装版 | 通过安装程序部署、带开始菜单 / 桌面快捷方式与卸载项的发行形态 |
+| 便携版 | 解压即用、不写卸载注册项的发行形态 |
+| 单文件构建 | 将整站打包为一个 HTML 文件的构建模式，可离线双击打开 |
+| 自包含发布 | 将 .NET 运行时一并打包的发布方式，目标机无需单独安装运行时 |
+| 提权助手模式 | 桌面端以 `runas` 启动自身的一个无界面实例执行需管理员权限操作的机制 |
+| 静默安装 | 带 `/SP- /SILENT` 参数的安装方式，跳过许可页并视为已接受 |
+
+## 技术组件
+
+| 术语 | 定义 |
+| --- | --- |
+| age | 一种基于 X25519 + ChaCha20-Poly1305 的现代文件加密工具与格式；本项目仅使用其 v1 规范的客户端加密部分 |
+| Avalonia | 跨平台 .NET UI 框架，本项目中作为 Windows 7 兼容版的 UI 层 |
+| Bech32 | age 公钥使用的编码格式，公钥以 `age1` 开头 |
+| CshSymbols | Windows 7 兼容版内嵌的图标字体，将 Segoe MDL2 Assets 码位重映射，族名为 `CshSymbols` |
+| DWM | Desktop Window Manager，Windows 桌面合成器；Win7 上「毛玻璃」效果依赖其合成开关 |
+| FluentAvaloniaUI | Avalonia 的 Fluent 风格控件库，提供 NavigationView、InfoBar、NumberBox 等控件 |
+| GDI | Windows 图形设备接口；两版截屏都走 GDI `BitBlt`，不依赖 `Windows.Graphics.Capture` |
+| hash 路由 | 使用 URL fragment（`#`）表示路由的 SPA 路由方式；文档路径不变，便于同一份产物部署在不同深度 |
+| Inno Setup | Windows 安装包制作工具，本项目用于编译安装版 |
+| MDL2 Assets | Segoe MDL2 Assets 图标字体，WinUI 应用常用的图标码位来源 |
+| OpenList | 一个支持 WebDAV 的文件列表程序，本项目用作站点镜像 |
+| P/Invoke | 平台调用，.NET 调用非托管 DLL 导出的机制 |
+| ReadyToRun（R2R） | 构建期将 IL 预编译为原生码的技术，可省去目标机 JIT 开销 |
+| RID | Runtime Identifier，.NET 的运行时标识，本项目为 `win-x64` |
+| runas | Windows 以其他用户身份（通常为管理员）启动进程的机制，本项目用于提权助手 |
+| SHA-256 / SHA-512 | 安全哈希算法，用于校验文件完整性 |
+| 遥测 | 匿名使用数据上报；本项目接口已预留但当前实现为空操作，默认关闭 |
+| 映像（镜像）下载 | 操作系统安装镜像的下载入口；站点不存储镜像，仅提供跳转 |
+| WinUIonWeb | 上游开源的 WinUI 风格 Vue 组件库，网页端 UI 的基础 |
+
+## 数据与流程
+
+| 术语 | 定义 |
+| --- | --- |
+| 数据容错 | 单个软件 JSON 格式错误时跳过该文件，其余软件正常渲染，页面顶部显示提示的机制 |
+| 全有或全无 | 版本号与下载直链视为一个整体的判定原则；只要有一处无法处理就不做任何修改 |
+| 版本只许前进 | 写回的版本必须来自实际分发的产物，且只在比站内更新时才覆盖；上游比站内旧就整条跳过 |
+| 本次跳过 | 仅压制当前这一版问题的处理方式；上游发布新版或直链更换后自动恢复提醒 |
+| 不用跟进 | 永久静音某个软件条目的处理方式 |
+| 加速下载 | 对 GitHub 文件提供的加速通道：优先自建签名链接，失败回退公共镜像与原始地址 |
+| 自建加速 | `download.classsoftwarehub.cn`，nginx 校验短时签名与 Referer 白名单后反代 GitHub |
+| 下载票据 | OSS 私有桶的下载保护机制；凭约 15 分钟短时票据经 `/api/dl` 取流，避免永久直链被转发滥用 |
+| 直传签名 | 后端为浏览器 / 客户端生成的 OSS PUT 短时签名，避免 AccessKey 出现在前端 |
+| EdgeOne | 腾讯云边缘平台；本项目的后端函数、状态存储与状态面板部署在其上 |
+| 配对码 | 「教室喊话」的 6 位数字码；发送端与接收设备凭它关联，公告进入队列后由设备轮询取走 |
+| Hub AI | 桌面端内置的多服务商 AI 助手，支持工具调用，密钥以 DPAPI 加密存于本机 |
+| 审核字段 | 草稿中 `_` 前缀的键，仅用于审核，合并时全部剥除，不会发布到网站 |
+
+---
+
+---
+url: /doc/appendix/models.md
+---
+# 数据模型清单
+> 软件数据、下载项、分类、回声洞消息、提交草稿与桌面端模型
+
+## 模型总览
+
+| 模型 | 位置 | 载体 |
+| --- | --- | --- |
+| 软件数据 | `软件数据/apps/*.json` | JSON 文件 |
+| 下载项 | `downloads[]` | JSON 数组元素 |
+| 分类 | `软件数据/categories.json` | JSON |
+| 平台 | `软件数据/platforms.json` | JSON |
+| 回声洞消息 | `回声洞/messages/message<N>.json` | JSON |
+| 提交草稿 | `submissions/*.json` | JSON（含 `_` 前缀审核字段） |
+| 忽略记录 | `软件数据/update-ignore.json` | JSON |
+| 下载票据 | 后端状态存储 | 键值记录，15 分钟有效 |
+| 文件登记 | 后端状态存储 / OSS 对象 | 键值记录 + 对象元数据 |
+| 公告 | 后端状态存储 | 配对码 + 消息队列 |
+| 桌面端 `SoftwareApp` | `Data/SoftwareApp.cs` | C# 记录 |
+| 桌面端 `DownloadLinkKind` | `Data/DownloadLinkKind.cs` | C# 枚举 |
+| 桌面端 `DataIssue` | `Data/*.cs` | C# 记录 |
+| 桌面端 `ToolDef` | `Data/ToolDef.cs` | C# |
+| 桌面端 `SidebarModule` | `Data/SidebarModule.cs` | C# |
+| 桌面端 `AppSettings` | `Services/SettingsStore.cs` | C#，序列化为 `settings.json` |
+| 更新模型 | `Services/Updating/UpdateModels.cs` | C# 记录 |
+| 内容同步结果 | `Services/ContentUpdater.cs`、`GithubContentSync.cs` | C# 记录 |
+
+项目**无关系型数据库**。后端使用 EdgeOne 提供的键值 / Blob 状态存储保存票据、登记与公告；软件数据仍以仓库 JSON 为唯一权威源。桌面端本地缓存为文件，无 schema 迁移机制。
+
+## 软件数据模型
+
+| 字段 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| `id` | string | 是 | 唯一 ASCII 标识，英文小写、数字、短横线；URL 为 `#/download/<id>` |
+| `name` | string | 是 | 软件名称 |
+| `icon` | string | 否 | 图标图片 URL，正方形 256×256 建议 |
+| `category` | string | 是 | `classroom` / `office` / `system` / `media` / `network` / `utility` |
+| `tagline` | string | 是 | 一句话简介 |
+| `description` | string | 是 | 详细介绍 |
+| `version` | string | 否 | 版本号 |
+| `size` | string | 否 | 体积 |
+| `system` | string | 是 | 系统限制 |
+| `website` | string | 否 | 官方网站 |
+| `github` | string | 否 | GitHub 仓库地址（只填仓库地址） |
+| `notice` | string | 否 | 详情页下载区上方蓝色提示条 |
+| `store` | string | 否 | 商店链接 |
+| `platforms` | string\[] | 否 | 平台筛选键数组（取 `platforms.json` 的 key）；仅用于筛选，页面展示仍用 `system` 原文 |
+| `downloads` | array | 是 | 下载项数组 |
+| `sort` | number | 否 | 显示顺序，越小越靠前 |
+| `维护备注` | string | 否 | 维护者备注，网页不显示 |
+
+## 下载项模型
+
+| 字段 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| `platform` | string | 是 | 平台标签，如 `Windows x64 安装版` |
+| `url` | string | 是 | 文件直链、官网下载页、网盘页或 `oss://对象键` |
+| `kind` | string | 否 | `file` / `page` / `netdisk` / `store`；不写按网址自动判断 |
+| `note` | string | 否 | 说明文字（**不要**写入完整校验值） |
+| `size` | string | 否 | 体积；无直链时可写 `网页` |
+| `hash` | string | 否 | 十六进制校验值，算法按长度自动识别 |
+
+## 分类模型
+
+| 字段 | 说明 |
+| --- | --- |
+| `key` | `classroom` / `office` / `system` / `media` / `network` / `utility` |
+| `name` | 分类显示名（教学课堂 / 办公通讯 / 系统工具 / 影音图像 / 网络工具 / 其他工具） |
+| `icon` | 字体符号代码（形如 `\uE954`） |
+
+## 平台模型
+
+| 字段 | 说明 |
+| --- | --- |
+| `key` | `windows` / `macos` / `linux` / `android` / `ios` / `web` |
+| `name` | 平台显示名 |
+| `versionRange` | 是否按版本范围筛选 |
+| `versions[]` | 版本项数组，每项含 `key` 与 `name` |
+
+## 回声洞消息模型
+
+```json
+{
+  "text": "…"
+}
+```
+
+`N` 为当前最大 `message(\d+)` + 1，2 空格缩进。不匹配 `message<数字>.json` 的文件仍会被渲染但排序靠后。
+
+## 提交草稿模型
+
+草稿文件位于 `submissions/`，包含应用字段**加上审核专用元数据**，后者键名以 `_` 开头：
+
+| 键 | 说明 |
+| --- | --- |
+| `_提交时间` | 由服务端写入 |
+| `_原始ID冲突` | 由服务端写入 |
+| `_联系方式` | age 密文 |
+| `_类型` | 草稿类型标记；仅回声洞（`回声洞`）与反馈（`反馈`）草稿带此键，软件草稿不带 |
+
+**约定：`_` 前缀键 = 仅审核用。** 合并时全部剥除。
+
+## 桌面端模型清单
+
+**Win10（`ClassSoftwareHub-Desktop`）** `Data/` 下：`SoftwareApp`、`DownloadLinkKind`、`SearchIndex`、`ToolDef`、`SidebarModule`、`NameRoster`、`PickNumberConfig`、`AutoShutdown`、`ExperimentalFeature`、`Feedback`、`EasiNoteGuard`、`ProcessGuard`、`UiText`，以及 `Core/` 中的 `ClockSettings`、`ClockPresets`、`StableRank` 等。
+
+**Windows 7（`ClassSoftwareHub-windows7`）** `src/Data/` 下：`SoftwareApp`、`DownloadCategory`、`DataIssue`、`MirrorInfo`、`UiText`、`ToolDef`、`SidebarModule`、`DownloadLinkKind`、`NameRoster`、`PickNumberConfig`、`MessageConfig`、`AutoShutdown`、`ExperimentalFeature`、`Feedback`、`EasiNoteGuard`、`ProcessGuard`、`LegalDocs`、`SearchIndex`、`ClockPresets`、`ClockSettings`。
+
+两个桌面端 `ContentStore` 的解析逻辑与网页端 `src/gallery/data/index.ts` 保持一致：逐文件容错解析 → 坏文件跳过并记 `DataIssue` → 必填 `id`/`name` 校验 → `id` 重复跳过 → 按 `sort` 排序 → 分类读取（坏了就从软件里现推）。1.1.1 起上游删除的文件会同步删除本地缓存；仅当目录列表疑似被截断时保留，避免误删。
+
+---
+
+---
+url: /doc/appendix/scripts.md
+---
+> 网页端维护脚本、Win10 桌面端与 Windows 7 兼容版工具脚本、package.json 脚本
+
+## 网页端 `scripts/`
+
+| 脚本 | 语言 | 用途 |
+| --- | --- | --- |
+| `check-updates.mjs` | Node.js | GitHub Releases 版本核对；`--apply` 写回，`--only=` 指定软件，`--no-link` 跳过直链存活检查 |
+| `resolve-direct-links.mjs` | Node.js | 无 GitHub 仓库软件的直链与版本号解析；`RESOLVERS` 为登记表；`--apply` 写回，`--only=` 指定软件 |
+| `untracked-buckets.mjs` | Node.js | 「为什么这个软件无法跟踪」登记表；`import` `RESOLVERS` 以保持单一事实源 |
+| `update-ignore.mjs` | Node.js | 维护忽略 / 跳过记录；`--list` 查看已永久忽略的软件 |
+| `icon-sync.py` | Python | 图标本地化；`--apply` 下载转换，`--all` 全部远程图标，`--only a,b` 指定软件 |
+| `upload-webdav.py` | Python | OpenList WebDAV 上传；建目录 → PUT → 校验 → 清理 |
+| `gen-age-key.mjs` | Node.js | 生成 age 密钥对 |
+
+## 桌面端（Win10）`tools/`
+
+| 脚本 | 语言 | 用途 |
+| --- | --- | --- |
+| `publish-release.mjs` | Node.js | 发版；上传安装包与 `.md5`、创建 Release、按通道勾选 Pre-release |
+| `sync-legal.mjs` | Node.js | 从站点 `法律文本.ts` 生成安装器 `Legal.rtf` 与桌面端条款 |
+| `package-tests/` | C# | 打包相关测试工程 |
+
+## Windows 7 兼容版 `tools/`
+
+| 脚本 | 语言 | 用途 |
+| --- | --- | --- |
+| `pack-win7-portable.ps1` | PowerShell | 组装便携版；参数 `-AppDir` `-LauncherDir` `-Version` `-OutRoot` `-Zip` |
+| `publish-release-win7.mjs` | Node.js | 发版；参数 `--version` `--channel` `--installer` `--portable` `--notes` `--dry-run` |
+| `package-tests/` | C# | 打包相关测试工程 |
+
+## package.json 脚本（网页端）
+
+| 脚本 | 命令 |
+| --- | --- |
+| `dev` | `vite --host=0.0.0.0` |
+| `build-only` | `vite build` |
+| `build` | `npm run build-only` |
+| `build:single` | `cross-env SINGLEFILE=1 vite build` |
+| `preview` | `vite preview` |
+| `type-check` | `vue-tsc --build` |
+| `check` | `npm run type-check && npm run build-only` |
+
+## 常用维护命令速查
+
+```bash
+# 软件版本核对（只读）
+node scripts/check-updates.mjs --report=报告.md --pending=待审.md
+# 软件版本核对（写回）
+node scripts/check-updates.mjs --apply --report=报告.md --pending=待审.md
+# 非 GitHub 应用直链解析（只读）
+node scripts/resolve-direct-links.mjs --report=解析报告.md
+# 图标本地化
+python scripts/icon-sync.py --apply --only 7-zip
+# 查看已永久忽略的软件
+node scripts/update-ignore.mjs --list
+```
+
+---
+
+---
+url: /doc/guide/admin.md
+---
+> **面向站点维护者与机房管理员** - 权限、数据维护、后端运维、版本核对与备份
+
+## 系统组成
+
+| 系统 | 仓库 / 位置 | 权限模型 |
+| --- | --- | --- |
+| 网站（含软件数据） | `c1201y/ClassSoftwareHub` | 公开仓库；写权限由维护者持有。凭据通过仓库 Secrets（`FTP_*`、`WEBDAV_*`、`GITHUB_TOKEN`）注入 |
+| 后端服务 | `c1201y/csh-api` → `api.classsoftwarehub.cn` | 腾讯 EdgeOne Pages Functions；密钥只放环境变量 |
+| 对象存储 | 阿里云 OSS 私有桶 `classsoftwarehub`（cn-shanghai） | 仅后端持有 AccessKey；浏览器通过短时签名直传 / 票据下载 |
+| 两个桌面端 | `ClassSoftwareHub-Desktop`、`ClassSoftwareHub-windows7` | 各自独立发布与更新 |
+
+::: danger 凭据
+**任何凭据不得明文写入仓库任何文件（含注释）**。公开仓库中写入即公开，且进入 git 历史后无法撤回，只能更换凭据。后端密钥统一通过 EdgeOne 环境变量配置。
+:::
+
+## 配置管理
+
+**站点文字**：中文站的界面文案主要在仓库根目录 `文字设置.ts`，只改引号内的值，**不得改左侧键名**。条款与法律文本在 `法律文本.ts`，鸣谢名单在 `鸣谢文本.ts`，AI 导航文案在 `AI导航文本.ts`；英文界面文案在 `src/gallery/Strings/en-US/Resources.ts`。
+
+**AI 导航**：根目录 `AI导航文本.ts`，每个网站一段配置。
+
+**软件数据**：只修改 `软件数据/apps/*.json`，**不得修改** `src/gallery/data/index.ts`（加载器）。
+
+**分类**：`软件数据/categories.json` 含 6 个分类：
+
+| key | 名称 |
+| --- | --- |
+| `classroom` | 教学课堂 |
+| `office` | 办公通讯 |
+| `system` | 系统工具 |
+| `media` | 影音图像 |
+| `network` | 网络工具 |
+| `utility` | 其他工具 |
+
+**平台**：`软件数据/platforms.json` 定义 Windows / macOS / Linux / Android / iOS / Web 六个平台及版本范围。
+
+**桌面端常量**：两个桌面端的外壳常量各自集中在 `Core/ShellConfig.cs`，包括站点地址、版本号、更新仓库、内容清单地址等。发版时主要修改 `ShellVersion` 与 `SiteVersionTarget` / `SiteVersionDisplay`：
+
+| 项目 | Win10 桌面端 | Windows 7 兼容版 |
+| --- | --- | --- |
+| 更新仓库 | `ClassSoftwareHub-Desktop` | `ClassSoftwareHub-windows7` |
+| 安装标识 | `{7A2C4D18-9F31-4C6B-8E5A-2D0B7F4A1C93}` | `{C4E7B2A1-6D38-4F5C-9A17-0E8B3D5C7F42}` |
+| 默认目录 | `%LOCALAPPDATA%\Programs\ClassSoftwareHub` | `%LOCALAPPDATA%\Programs\ClassSoftwareHub-Win7` |
+| 安装包 | `ClassSoftwareHub-Setup-dv<版本>.exe` | `ClassSoftwareHub-Setup-win7-dv<版本>.exe` |
+
+## 数据维护
+
+### 软件数据字段
+
+| 字段 | 含义 | 约束 |
+| --- | --- | --- |
+| `id` | 唯一英文标识，网址为 `#/download/<id>` | 仅允许英文小写、数字与短横线；不得包含 `?` `&` `=` |
+| `name` | 软件名称 | 无限制 |
+| `icon` | 图标图片链接 | 建议正方形 256×256；留空显示占位 |
+| `category` | 所属分类 | 必须是 `categories.json` 中的 key |
+| `tagline` | 一句话简介 | 首页卡片 |
+| `description` | 详细介绍 | 详情页 |
+| `version` `size` `system` | 版本号 / 体积 / 系统限制 | — |
+| `website` `github` | 官方网站 / 仓库 | `github` 必须是真仓库地址，非 GitHub 分发软件不填 |
+| `notice` | 更新提示 | 可选；详情页下载区上方蓝色提示条 |
+| `downloads` | 下载项数组 | 可按平台分组 |
+| `sort` | 显示顺序 | 数值越小越靠前，省略表示最后 |
+| `维护备注` | 维护者备注 | 网页不显示 |
+
+### 下载项格式
+
+```json
+{
+  "platform": "Windows x64 安装版",
+  "note": "官方安装包，GitHub 链接有时不稳定",
+  "size": "373 KB",
+  "kind": "file",
+  "hash": "3F7A9C1D…",
+  "url": "https://github.com/xxx/xxx/releases/download/xxx.exe"
+}
+```
+
+`kind` 决定按钮文案与行为：
+
+| 取值 | 含义 | 详情页表现 |
+| --- | --- | --- |
+| `file` | 文件直链 | 按钮写「下载」，本页直接开始下载 |
+| `page` | 官网下载页 | 按钮写「前往官网」，新标签页打开 |
+| `netdisk` | 第三方网盘 | 按钮写「前往网盘」，新标签页打开 |
+| `store` | 应用商店 | 自动并入商店卡片 |
+
+`hash` 只填十六进制串，算法按长度自动识别（32 = MD5、40 = SHA-1、56 = SHA-224、64 = SHA-256、96 = SHA-384、128 = SHA-512）。不得将校验值整串写入 `note`。
+
+### 处理他人提交的草稿
+
+草稿工单标题带 `[待审核]`，在 Issue 上打标签处理：
+
+| 标签 | 效果 |
+| --- | --- |
+| `approved` | 合并为 `apps/<id>.json`。**若站内已有同 id 文件，直接拒绝并说明** |
+| `覆盖已存在` | 整份替换站内文件；机器人把差异与旧版完整内容贴进 Issue |
+| `rejected` | 删除草稿并关闭工单 |
+
+草稿中 `_` 开头的键（如 `_联系方式`、`_提交时间`）为审核专用字段，合并时全部剥除。
+
+### 图标本地化
+
+图标挂在 GitHub / jsDelivr 等国内不稳定域名、或体积偏大时，执行：
+
+```bash
+python scripts/icon-sync.py --apply --only <软件id>
+```
+
+生成 64×64、≤ 4 KB 的 `src/assets/icons/<id>.webp`，构建时内联进产物。
+
+## 后端运维
+
+### 源码与部署
+
+后端源码在 `c1201y/csh-api`，主入口为 `functions/api/[[default]].js`，部署在腾讯 EdgeOne Pages，对外域名 `https://api.classsoftwarehub.cn`。根路径 `/` 提供状态面板（`functions/status.js`），`/api/status` 提供 JSON 健康检查。
+
+状态面板会逐项显示：状态存储（Blob/KV）、OSS 对象存储、GitHub API、加速签名配置、ECS 中继（方法一）、后端直连 OSS（方法二）、当前下载模式，以及公告 / 投稿 / 直传 / 回声洞 / 反馈 / 下载闸门六项功能的可用性。
+
+### 环境变量
+
+| 变量 | 默认值 | 说明 |
+| --- | --- | --- |
+| `GITHUB_OWNER` / `GITHUB_REPO` / `GITHUB_BRANCH` | `c1201y` / `classsoftwarehub` / `main` | 软件数据与提交草稿所在仓库 |
+| `GITHUB_TOKEN` | 无 | 读写仓库、创建 Issue；未配置时回声洞 / 反馈不可用 |
+| `OSS_BUCKET` | `classsoftwarehub` | OSS 桶名（私有） |
+| `OSS_REGION` / `OSS_ENDPOINT` | `cn-shanghai` / `oss-cn-shanghai.aliyuncs.com` | OSS 区域与端点 |
+| `OSS_PUBLIC_BASE` | `https://classsoftwarehub.oss-cn-shanghai.aliyuncs.com` | 公网访问基址（探测用） |
+| `OSS_PREFIX` | `upload` | 直传对象前缀 |
+| `OSS_ACCESS_KEY_ID` / `OSS_ACCESS_KEY_SECRET` | 无 | OSS V4 签名凭据 |
+| `SIGN_API_KEY` | 无 | 调用 GitHub 加速签名节点的密钥 |
+| `DL_SIGN_SECRET` | 无 | 下载票据 HMAC 密钥；未配置时使用空密钥，生产环境必须设置 |
+| `DL_MODE` | `auto` | 下载模式：`auto` / `relay` / `backend` / `direct` |
+| `DL_DAILY_LIMIT` | `25` | 每设备每日下载票据上限 |
+| `DL_RELAY_MONTHLY_GB` / `DL_DIRECT_MONTHLY_GB` | `0` | 中继 / 直连月度流量上限，0 = 不限制 |
+| `RELAY_HOST` / `RELAY_PORT` / `RELAY_SCHEME` / `RELAY_TOKEN` | 无 / `8091` / `http` / 无 | ECS 中转（OSS 内网） |
+| `GC_ORPHAN_MINUTES` | `15` | 无登记对象的孤儿文件清理阈值 |
+| `GC_STALE_RECORD_HOURS` | `24` | 失效登记记录的清理阈值 |
+| `SUBMIT_MAX_PER_DAY` | `6` | 每设备每日投稿上限 |
+| `SUBMIT_MAX_PENDING` | `3` | 每设备待审核投稿上限 |
+| `SUBMIT_REQUIRE_SOURCE` | `true` | 是否要求投稿提供来源 |
+| `SIGN_PER_IP_PER_DAY` / `SIGN_GLOBAL_PER_DAY` | `20` / `3000` | 加速签名次数限额 |
+| `SIGN_GLOBAL_BYTES_PER_DAY` | `21474836480`（20 GiB） | 加速签名每日流量上限 |
+| `PURGE_TOKEN` | 无 | 管理接口令牌（请求头 `X-Purge-Token`） |
+| `ALLOWED_ORIGIN` | `*` | CORS 允许来源 |
+
+未配置 `OSS_*` 时，投稿直传与下载闸门不可用；未配置 `GITHUB_TOKEN` 时，回声洞与反馈不可用；未配置 `SIGN_API_KEY` 时，自建加速签名不可用；未配置 `DL_SIGN_SECRET` 时下载票据改用空密钥签名。状态页会明确列出缺失项。
+
+### 下载模式
+
+| 模式 | 行为 |
+| --- | --- |
+| `auto` | 优先 ECS 中继（OSS 内网），不可用时回退后端直连 OSS |
+| `relay` | 固定走 ECS 中继 |
+| `backend` | 固定由 EdgeOne 函数直连 OSS |
+| `direct` | 票据直接指向 OSS 公网签名地址 |
+
+运行时可经 `POST /api/dl-mode` 覆盖（写入状态存储），无需重新部署；`GET /api/dl-mode` 查看当前值与来源。
+
+### 管理接口
+
+以下接口需在请求头携带 `X-Purge-Token`：
+
+| 接口 | 方法 | 用途 |
+| --- | --- | --- |
+| `/api/purge` | POST | 删除指定对象；传 `requireRegistry: true` 时拒绝删除不在登记表中的对象 |
+| `/api/files` | GET | 列出登记的文件 |
+| `/api/dl-stats` | GET | 下载统计、模式、限额与上次 GC |
+| `/api/link` | POST | 生成对象访问链接 |
+| `/api/promote` | POST | 将临时对象转为正式对象 |
+| `/api/gc` | POST | 手动触发垃圾回收；默认 `dry` 预览，传 `{"dry": false}` 才真正删除 |
+| `/api/registry-sync` | POST | 同步 OSS 与本地登记表；默认 `dry` 预览，传 `{"dry": false}` 才写入 |
+| `/api/dl-mode` | GET / POST | 查看 / 修改下载模式与限额 |
+| `/api/oss-check` | GET | 探测对象是否可通过公网访问 |
+
+公告接口（`/api/announce/send|poll|list`）用于「教室喊话」工具：发送方需 6 位配对码，接收端以设备 ID + 配对码轮询。
+
+### 垃圾回收
+
+下载票据约 15 分钟有效。后端在签发票据时**惰性触发** GC（距上次超过 20 分钟才真正执行），清理：
+
+* 超过 `GC_ORPHAN_MINUTES` 仍无登记对象的孤儿文件
+* 超过 `GC_STALE_RECORD_HOURS` 的失效登记记录
+
+手动排查时 `POST /api/gc` 默认就是预览（`dry` 不为 `false` 即只报告不删除）；确认无误后再带 `{"dry": false}` 正式执行。
+
+## 版本自动核对
+
+站点**每周五上午**自动核对每个软件的版本号、下载直链与体积，来源有两条：GitHub Releases（`scripts/check-updates.mjs`）与官方下载源（`scripts/resolve-direct-links.mjs`）。
+
+判定原则为**全有或全无**：版本号与下载直链是一个整体，只要有一处无法处理就不做任何修改。
+
+脚本无法确定的条目汇总为「软件信息体检报告 · 待人工处理」Issue，每条提供三个复选框：`已改好 → 重新检测`、`本次跳过`、`不用跟进`（也可评论 `/ignore 软件id` 永久忽略）。
+
+```bash
+# 仅检查，不修改任何文件
+node scripts/check-updates.mjs --report=报告.md --pending=待审.md
+# 检查并写回可确定的信息
+node scripts/check-updates.mjs --apply --report=报告.md --pending=待审.md
+# 非 GitHub 应用的直链解析（只读）
+node scripts/resolve-direct-links.mjs --report=解析报告.md
+# 查看已永久忽略的软件
+node scripts/update-ignore.mjs --list
+```
+
+建议配置 `GITHUB_TOKEN`（匿名接口限流 60 次/小时）。
+
+## 日志查看
+
+**后端**：在 EdgeOne Pages 控制台查看函数日志。函数内的 `console.error`（如中继异常）会出现在日志中；敏感值不得写入日志。
+
+**站点**：静态站点无服务端日志。前端访问统计由独立统计服务提供。
+
+**桌面端**：
+
+1. 打开设置页的「日志」区。
+2. 日志按「启动一次一个目录」组织，目录名即启动时间（形如 `logs\2026-10-11_00-13-41\`）。
+3. 每个目录含两个文件：`app.log`（日常全部日志）与 `crash.log`（崩溃与页面加载失败）。
+4. 行格式为 `[时间] [级别] [模块] 消息`，支持按级别与模块筛选。
+5. 用户反馈问题时，通常只需提供 `crash.log`。
+
+日志目录也可直接在文件管理器中打开：`%LOCALAPPDATA%\ClassSoftwareHub\logs\`。两个桌面端共用该目录。
+
+## 备份与恢复
+
+| 对象 | 备份方式 | 恢复方式 |
+| --- | --- | --- |
+| 软件数据 | 已在 git 版本控制中，通过提交历史回溯 | `git show <父提交>:软件数据/apps/<id>.json` |
+| 站点文字 | 同上 | 同上 |
+| 后端配置 | 记录 EdgeOne 环境变量清单（密钥另存密码库） | 在控制台重新配置 |
+| 后端状态 | 状态存储由 EdgeOne Blob 托管；对象在 OSS | 先 `POST /api/registry-sync` 预览，确认后带 `{"dry": false}` 重建登记表 |
+| 桌面端用户设置 | 复制 `%LOCALAPPDATA%\ClassSoftwareHub\` 目录 | 粘贴回原路径 |
+| 桌面端内容缓存 | 删除后重启可重新同步，无需专门备份 | — |
+| 桌面端日志 | 复制 `%LOCALAPPDATA%\ClassSoftwareHub\logs\` | — |
+
+---
+
+---
+url: /doc/guide/desktop.md
+---
+# 桌面端使用说明
+> **快速上手** - 两个桌面端的共同行为：安装、首次启动、更新与卸载
+
+本章适用于 WinUI 3 桌面版（Windows 10）与 Windows 7 兼容版。两者共享同一套软件数据、更新协议与数据目录布局，差异集中在系统要求、安装包命名与视觉实现：
+
+| 版本 | 系统要求 | 安装包 | 详细说明 |
+| --- | --- | --- | --- |
+| 桌面端（Win10） | Windows 10 1809+（x64） | `ClassSoftwareHub-Setup-dv<版本>.exe` | [Windows 10 使用说明](./win10.md) |
+| Windows 7 兼容版 | Windows 7 SP1+（x64） | `ClassSoftwareHub-Setup-win7-dv<版本>.exe` / `ClassSoftwareHub-Portable-win7-dv<版本>.zip` | [Windows 7 版本使用说明](./win7.md) |
+
+## 安装
+
+### 安装版
+
+1. 从[下载页面](/download)获取对应系统的安装包。
+2. 双击运行。安装前若检测到应用正在运行，安装程序会先礼貌关闭进程，不退再强杀；应用无未保存状态，设置即时落盘，被杀不丢数据。
+3. 按向导完成安装，可选创建桌面快捷方式。
+4. 安装完成自动拉起应用。
+
+两个版本均为**当前用户安装**，默认目录分别是：
+
+* Win10：`%LOCALAPPDATA%\Programs\ClassSoftwareHub`
+* Win7：`%LOCALAPPDATA%\Programs\ClassSoftwareHub-Win7`
+
+### 便携版（仅 Windows 7 兼容版）
+
+1. 获取 `ClassSoftwareHub-Portable-win7-dv<版本>.zip`。
+2. 解压到任意位置（U 盘亦可）。
+3. 双击根目录的 `ClassSoftwareHub.exe` 启动。
+4. `app` 文件夹必须与启动器放在一起，单独拿走 exe 无法启动。
+
+::: warning 校验安装包
+每个安装包均附带同名 `.md5` 文件，下载后请校验完整性。
+:::
+
+## 首次启动
+
+1. Win10 版新装首次启动先进入分步配置向导（共十二步），外观、下载、截图、侧边栏、Hub AI、更新与开机启动等选项在向导内一次选定，走完后才显示主界面；Win7 版启动后直接进入主界面，展示站点简介与快速入口。
+2. **首次启动必须联网**：安装包不自带软件数据，软件清单需从 GitHub 仓库同步；未取到时界面显示「尚未获取到内容」并给出重试入口。Win7 版随包附带的只有系统镜像站清单与图标，不含软件清单。
+3. 同步完成后即可浏览软件、使用工具。后续启动只在上游数据变化时增量同步。
+
+## 登录
+
+桌面端**无账号登录**。所有需要身份的操作（提交软件、回声洞投稿、反馈中心）均为匿名提交，由维护者在后台处理。
+
+## 共同功能
+
+| 功能 | 说明 |
+| --- | --- |
+| 软件下载 | 与网页端一致的分类浏览、详情查看、下载与校验值；清单跟随网站数据自动更新 |
+| 全站搜索 | 一次搜索软件、内置工具与页面 |
+| 内置工具 | Win10 版共 18 个：课堂工具（抽号、计时、时钟、方程求解、化学方程式配平）、系统工具（图片取色、编码 / 哈希、自动关机、磁盘空间、白板专杀、AppData 管理、系统修复、PowerPoint 触控优化、虚拟内存、幽灵文件清理、系统功能、系统优化），函数图像单独成项 |
+| 查阅单词 / 文档库 | Win10 版提供内置词库查词与图文教程库，教程随站点更新 |
+| 工具侧边栏 / 浮窗 | 把常用工具放到屏幕边缘或独立浮窗，可置顶、可贴边 |
+| 截屏贴图 | 框选屏幕区域后编辑、复制、存盘与钉图 |
+| 外观 | 浅色 / 深色主题；背景材质按系统能力分级降级 |
+| 自动更新 | 双通道（正式版 / 预览版），自动核对版本、下载并校验安装包 |
+| 更新日志 | 站内直接查看历史版本说明 |
+| 数据容错 | 单条数据异常不影响整站，页面顶部给出明确提示 |
+
+各版本的工具数量与系统集成能力不同：Win10 版提供 18 个内置工具，另有 Hub AI、查阅单词、文档库、教室喊话、任务进行、应用卸载、开机启动项等页面；Win7 版提供 13 个工具，其中包含 Win10 版没有的桌面留言与系统镜像下载。详见各版本说明。
+
+## 数据存储位置
+
+| 内容 | 位置 |
+| --- | --- |
+| 设置、缓存、内容（数据根目录） | `%LOCALAPPDATA%\ClassSoftwareHub\` |
+| 同步下来的软件数据 | `%LOCALAPPDATA%\ClassSoftwareHub\content\` |
+| 日志 | `%LOCALAPPDATA%\ClassSoftwareHub\logs\{启动时间}\`，每次启动一个目录 |
+| WebView2 用户数据 | `%LOCALAPPDATA%\ClassSoftwareHub\WebView2\` |
+| 文档库缓存与正文（Win10） | `%LOCALAPPDATA%\ClassSoftwareHub\docs\` |
+| 查词词库缓存（Win10） | `%LOCALAPPDATA%\ClassSoftwareHub\dict\` |
+| Hub AI 相关（Win10） | `hubai-key.bin`（密钥）、`hubai-sessions\`（对话记录）、`hubai-tools\`（可选工具包） |
+| 授权与在线条款（Win10） | `license.json`、`legal\legal.json` |
+| 便携版排障日志 | 便携版目录旁的 `port.log` |
+
+两个版本共用同一数据根目录。若同机安装两版，设置、内容缓存与日志会共用；安装目录与安装标识不同，程序本体互不覆盖。
+
+## 更新
+
+1. 在设置页选择更新通道：正式版（stable）或预览版（insider）。
+2. 点击「检查更新」。客户端读取**本版本自己的仓库** Release：正式版取非预发布的最新版，预览版取预发布及非预发布。
+3. 发现新版本后下载安装包并校验：优先使用同名 `.md5` 资产，其次使用 GitHub API 返回的 SHA256。Win7 版在发布方未提供任何校验值时会中止更新、不运行未校验的安装包；Win10 版当前会记录警告后继续安装，建议尽量使用带校验值的发布。
+4. 安装过程为静默安装，许可页会被跳过并视为已接受，升级流程不被打断。
+5. Windows 7 安装版采用「启动器 + `app\` 子目录」两层结构，更新只替换 `app\` 内的程序文件，桌面快捷方式指向的启动器路径保持有效；Win10 版为单层安装，原地覆盖。
+
+### 回滚
+
+设置页可查看历史版本列表（正式版通道只列正式版，预览版通道同时列出预览版），选择任意版本安装，不校验版本高低。
+
+### 便携版更新（仅 Win7）
+
+便携版不会自动替换自己（正在运行的程序无法覆盖自身）。有新版本时，请到发布页下载新的便携包，解压后**替换整个 `app` 文件夹**；存放在 `%LOCALAPPDATA%\ClassSoftwareHub` 的设置不会丢失。
+
+## 卸载
+
+**安装版**：通过「设置 → 应用 → 已安装的应用」或控制面板的卸载项执行。卸载不会删除 `%LOCALAPPDATA%\ClassSoftwareHub` 中的设置、缓存与日志；如需彻底清除，请手动删除该目录。Win10 版还提供应用内「卸载残留清理」。
+
+**便携版**：直接删除解压目录即可。该形态不经安装程序，不写卸载注册表项；设置与缓存仍保存在 `%LOCALAPPDATA%\ClassSoftwareHub`。
+
+## 故障排查
+
+| 现象 | 原因 | 处理方式 |
+| --- | --- | --- |
+| 双击桌面图标无反应，多次点击仍无界面 | 关闭窗口默认是收进托盘，进程未退出；第二个实例被单实例互斥体拦下 | 第二个实例会通过命名事件唤醒第一个实例并显示主窗口。若仍无反应，查看托盘区（含溢出区）是否有应用图标 |
+| 进程留在任务管理器中，托盘菜单「退出」无效 | 工具浮窗等窗口拦截了关闭事件 | 已通过「应用正在退出」全局标记修复；如复现，请在任务管理器结束进程并反馈 |
+| 软件列表为空，提示「尚未获取到内容」 | 首次启动未联网，或 GitHub 访问不通 | 连接网络后点击重试；若持续失败，检查网络能否访问 `github.com` |
+| 详情页内打开官网无反应 | 未安装 WebView2 运行时 | 安装 WebView2 运行时；Windows 7 上最高仅支持 109.x 版本 |
+| 主界面无法显示（Win7） | 极少数老显卡 D3D11 与 OpenGL 均不可用 | 以 `--software-render` 参数启动；若旧实例卡住，可加 `--takeover` 一并接管 |
+| 界面点不动或托盘无图标（Win7） | 走了非预期的系统版本分支 | 便携版目录旁的 `port.log` 与 `%LOCALAPPDATA%\ClassSoftwareHub\logs\` 下的日志可定位；反馈时请附带 |
+
+更多按版本拆分的问题见[常见问题](./faq.md)与[故障排查](./troubleshooting.md)。
+
+---
+
+---
+url: /doc/guide/faq.md
+---
+# 常见问题
+> 按「现象 — 原因 — 处理方式」组织，覆盖网页端、Win10 桌面端、Win7 兼容版与后端
+
+## 网页端
+
+### 页面顶部出现红色提示条
+
+* **现象**：页面顶部显示「有 N 个数据文件未读取」，并列出文件名与大致行号。
+* **原因**：某个软件 JSON 格式错误。
+* **处理方式**：该文件被跳过，其余软件正常显示。修正对应文件的 JSON 语法后刷新即可。若为访客，请将文件名与行号反馈给维护者。
+
+### 详情页显示「未找到该软件」
+
+* **现象**：打开详情页提示未找到该软件。
+* **原因**：历史数据中曾有 `id` 混入 `?` `&` `=` 等参数符号，导致路由解析失败。
+* **处理方式**：该问题已修复；如仍出现，请反馈具体地址。
+
+### 点击「下载」没有反应
+
+* **现象**：点击下载按钮后没有开始下载。
+* **原因**：该下载项是官网下载页或网盘，按钮文字分别为「前往官网」「前往网盘」。
+* **处理方式**：查看按钮文字与说明。真正的文件直链按钮文字为「下载」。
+
+### 加速链接提示过期或 403
+
+* **现象**：点开自建加速链接提示过期、签名无效或无权限。
+* **原因**：自建加速链接约 15 分钟有效；签名还受 Referer 白名单与每日配额限制。
+* **处理方式**：刷新页面重新获取链接；仍失败时在来源下拉中改用公共镜像或 GitHub 原始地址。
+
+### 提交时提示额度用尽
+
+* **现象**：提交软件或反馈时提示今日次数已达上限。
+* **原因**：后端按设备限制投稿频率（默认每日 6 次、最多 3 条待审核）。
+* **处理方式**：次日再试；紧急问题可先在 GitHub Issue 反馈。
+
+### 后端不可用
+
+* **现象**：提交、公告、OSS 下载等功能报错，但软件列表正常。
+* **原因**：EdgeOne 后端或 OSS 临时异常。
+* **处理方式**：打开 `https://api.classsoftwarehub.cn/` 查看状态面板；静态浏览与 GitHub 下载不受影响。
+
+### 图片图标无法显示
+
+* **现象**：软件卡片显示首字母占位而非图标。
+* **原因**：数据中 `icon` 留空，或图片 URL 加载失败。
+* **处理方式**：不影响下载。可向维护者反馈补充图标。
+
+### 商店链接变成死循环
+
+* **现象**：点击商店链接后，商店提示先去商店里装商店。
+* **原因**：本机没有「应用商店」（LTSC / 精简版 / 被卸载过）。
+* **处理方式**：按 `Win + R` 输入 `wsreset -i` 让 Windows 联网装回商店；备用命令 `winget install 9WZDNCRFJBMP`。
+
+### 备用站打不开
+
+* **现象**：备用站点无法访问。
+* **原因**：区域性网络问题。
+* **处理方式**：改用主站。
+
+## 桌面端（通用）
+
+### 双击桌面图标无反应
+
+* **现象**：关闭窗口后再点桌面图标，多次点击仍无界面。
+* **原因**：关闭窗口默认是收进托盘，进程并未退出；第二个实例被单实例互斥体拦下。
+* **处理方式**：第二个实例会通过命名事件唤醒第一个实例并显示主窗口。若仍无反应，查看托盘区（含溢出区）是否有应用图标；Win7 版可加 `--takeover` 启动。
+
+### 软件列表为空
+
+* **现象**：首次启动后软件列表为空，提示「尚未获取到内容」。
+* **原因**：首次启动未联网，或 GitHub 访问不通。安装包不自带软件数据（Win7 版只附带镜像站清单与图标）。
+* **处理方式**：连接网络后点击重试；若持续失败，检查网络能否访问 `github.com` 与 `raw.githubusercontent.com`。
+
+### 详情页内打开官网无反应
+
+* **现象**：在软件详情页点击「打开官网」没有反应。
+* **原因**：未安装 WebView2 运行时。
+* **处理方式**：安装 WebView2 运行时。Windows 7 上最高仅支持 109.x。
+
+### 更新校验失败
+
+* **现象**：更新下载完成后提示校验不通过。
+* **原因**：下载不完整、代理改写内容，或发布资产本身异常。
+* **处理方式**：重新下载；若持续失败，到发布页手动下载并核对 `.md5`，或按 GitHub API 返回的 SHA256 校验。
+
+### AI 助手无法连接
+
+* **现象**：Hub AI 发送消息报网络错误或 401。
+* **原因**：API 地址、模型名或密钥不正确；或本机无法访问该服务商。
+* **处理方式**：在 AI 设置页核对服务商、Base URL、模型与密钥；本地模型需先启动 Ollama / LM Studio。密钥仅保存在本机（DPAPI 加密）。
+
+## Windows 10 桌面端
+
+### 安装后首次启动先出现了配置向导
+
+* **现象**：装完启动没有直接进主界面，而是一步步询问外观、下载、截图、侧边栏与 Hub AI 等设置。
+* **原因**：新装首次启动会走分步配置向导，把常用选项一次问完，省去装完再逐项查找。
+* **处理方式**：按向导走完即可。选项之后都能在设置页修改；中途退出会在下次启动时接着走。
+
+### 导航栏里的入口不见了
+
+* **现象**：某个页面或工具不在导航栏里，或导航项后面的 New / Beta 标记消失。
+* **原因**：入口可能被收进了「课堂工具 / 系统工具」分组；New / Beta 标记只在本版本发布后显示三天。
+* **处理方式**：在「设置 → 自定义导航栏」中把需要的入口调回一级；标记过期属正常现象，不影响功能。
+
+### 设置页提示需要激活
+
+* **现象**：设置页显示「未激活」，投稿、反馈或教室喊话无法使用。
+* **原因**：使用的是自行编译的版本。官方发布的安装包无需激活，也不会显示该提示。
+* **处理方式**：如持有激活码，在设置页输入即可；激活后显示激活时间。
+
+### 安装时提示系统版本过低
+
+* **现象**：安装程序拒绝安装。
+* **原因**：系统低于 Windows 10 1809（build 17763）。
+* **处理方式**：升级系统，或改用 Windows 7 兼容版 / 网页端。
+
+### 界面卡顿或花屏
+
+* **现象**：滚动、动画卡顿，偶发花屏。
+* **原因**：显卡驱动异常或硬件加速不可用。
+* **处理方式**：更新显卡驱动；仍异常时附带日志反馈。
+
+### 下载速度慢
+
+* **现象**：大文件下载速度明显低于带宽。
+* **原因**：自建加速不可用，已回退公共镜像或 GitHub；或源站限速。
+* **处理方式**：稍后重试；自建加速按 IP 有限额，繁忙时会自动回退。
+
+## Windows 7 兼容版
+
+### 界面出现随机灰矩形残影
+
+* **现象**：抽号页等动画密集页面出现位置随机的浅灰矩形残影。
+* **原因**：Windows 7 老显卡的表面保帧不可靠。
+* **处理方式**：本版默认已启用软件渲染；如仍出现，尝试加 `--software-render` 参数启动。
+
+### 主界面无法显示
+
+* **现象**：启动后看不到主界面。
+* **原因**：极少数老显卡 D3D11 与 OpenGL 均不可用。
+* **处理方式**：以 `--software-render` 参数启动；若旧实例卡住，可加 `--takeover` 一并接管。
+
+### WebView2 装不上
+
+* **现象**：安装 WebView2 运行时失败。
+* **原因**：Windows 7 上运行时止于 109.0.1518.x，官方引导程序拉取的是更新版本。
+* **处理方式**：手动安装 109.x 离线包；不安装也不影响主要功能，网页浮层会降级为外部浏览器打开。
+
+## 开发与维护
+
+### 文件回退或丢失
+
+* **现象**：本地修改的数据文件回退或丢失。
+* **原因**：项目位于 OneDrive 等同步目录下，可能发生同步冲突。
+* **处理方式**：对照上游重新应用修改。建议将工作副本移出同步目录。
+
+### 组件库升级后图片图标失效
+
+* **现象**：升级 WinUIonWeb 后导航项的图片图标不再显示。
+* **原因**：`WinNavigationView` 相对上游补充了「图片图标」支持，升级后需重新应用该补丁。
+* **处理方式**：重新应用补丁后重新构建。
+
+---
+
+---
+url: /doc/guide/troubleshooting.md
+---
+# 故障排查
+> 按「现象 — 原因 — 处理方式」组织。排查前请先获取日志
+
+## 排查前置：获取日志
+
+| 形态 | 日志位置 |
+| --- | --- |
+| 桌面端（Win10 / Win7） | `%LOCALAPPDATA%\ClassSoftwareHub\logs\{启动时间}\`，每次启动一个目录 |
+| 桌面端（便携版） | 便携版目录旁的 `port.log` |
+| 桌面端（崩溃） | 上述目录中的 `crash.log` |
+| 后端 | EdgeOne Pages 控制台的函数日志 |
+
+日志行格式为 `[时间] [级别] [模块] 消息`。反馈问题时请附带 `crash.log` 与最近的 `app.log`。
+
+**诊断控制台**：正式版产物为 Windows 子系统，双击不弹出控制台。Win7 版如需在现场看到 stdout/stderr，可使用带 `-p:CshConsoleBuild=true` 的专用构建（该开关仅用于现场排障，产物不进发布包）。
+
+**分支模拟**：在开发机上可加 `--simulate-win7` 参数（或设环境变量 `CSH_SIMULATE_WIN7=1`）强制走 Windows 7 判定分支，无需真装一台 Windows 7 即可复现教室机的代码路径。注意这只是分支模拟，机器真实内核仍是开发机系统，个别 API 的实际行为会有差异。
+
+## 命令行开关
+
+| 开关 | 作用 | 适用场景 |
+| --- | --- | --- |
+| `--software-render` | 强制软件渲染（Win7） | 老显卡 D3D11 与 OpenGL 均不可用，界面不出或花屏 |
+| `--gpu-render` | 放行 GPU 渲染降级链（Win7） | 在 Windows 7 上对比验证 GPU 路径 |
+| `--takeover` | 单实例冲突时跳过敲门等待，直接结束拿不出可见主窗口的现有实例（Win7） | 看不到界面又不想开任务管理器 |
+| `--simulate-win7` | 强制按 Windows 7 分支运行（Win7） | 开发机复现教室机代码路径 |
+| `--minimized` | 启动时不显示主窗口，直接收进托盘（两版） | 开机自启 / 仅使用托盘与侧边栏 |
+| `--palette` | 不显示主窗口，直接弹出工具浮窗（两版） | 只调出工具面板 |
+
+## 现象与处理
+
+### 启动类
+
+| 现象 | 原因 | 处理方式 |
+| --- | --- | --- |
+| 双击无任何反应 | 单实例互斥体拦下第二个实例，而第一个实例拿不出可见主窗口 | 加 `--takeover` 启动一次（Win7）；Win10 检查托盘区 |
+| 启动后较慢才出界面 | .NET 运行时加载与 JIT 开销 | 属预期。发布产物已启用预编译；老机器可关闭不必要的开机启动项 |
+| 启动即崩溃，`crash.log` 有记录 | 运行时或依赖异常 | 查看 `crash.log` 中的异常类型与堆栈，附带反馈 |
+| 启动后没有主窗口 | 使用了 `--minimized` / `--palette`，或窗口停在隐藏态 | 从托盘菜单选择「显示主窗口」；Win7 可用 `--takeover` |
+
+### 渲染类
+
+| 现象 | 原因 | 处理方式 |
+| --- | --- | --- |
+| 界面花屏或不出 | 显卡驱动不兼容 D3D11 / OpenGL | Win7 加 `--software-render` 启动；Win10 更新显卡驱动 |
+| 随机灰矩形残影 | Windows 7 老显卡表面保帧不可靠 | Windows 7 默认已走软件渲染；如仍出现，显式加 `--software-render` |
+| 背景透明异常（出现黑块或穿透） | DWM 合成被关闭（经典 / 基本主题） | 改用启用 Aero 的主题；程序在合成关闭时会自动退回纯色底 |
+| 圆角、云母、亚克力缺失 | Windows 7 不支持这些特性 | 属预期降级，非故障 |
+
+### 数据类
+
+| 现象 | 原因 | 处理方式 |
+| --- | --- | --- |
+| 软件列表为空 | 未联网或 GitHub 访问不通 | 联网后重试；检查能否访问 `github.com` 与 `raw.githubusercontent.com` |
+| 软件列表部分缺失 | 个别 JSON 格式错误被跳过 | 页面顶部会给出提示条，列出失败文件与原因 |
+| 数据一直不更新 | 内容同步失败 | 查看日志中 `content` 模块的链路记录 |
+| 已下架软件仍显示 | 本地缓存未同步完成 | 重启应用触发同步；上游删除后本地缓存会同步删除 |
+| 图标加载缓慢 | 图标托管在 GitHub / jsDelivr 等国内不稳定域名 | 维护者可执行 `python scripts/icon-sync.py --apply` 生成本地副本 |
+
+### 下载类
+
+| 现象 | 原因 | 处理方式 |
+| --- | --- | --- |
+| 下载 403 / 链接过期 | 自建加速签名约 15 分钟有效，或不在 Referer 白名单 | 刷新页面重新取链；或改选公共镜像 |
+| 下载速度慢 | 自建加速繁忙 / 限额，已回退公共镜像或 GitHub | 稍后重试；必要时切换来源 |
+| OSS 下载提示票据无效 | 票据过期（约 15 分钟）或设备限额（默认 25 次/天） | 重新获取票据；次日再试 |
+| 大文件下载中断 | 网络波动；桌面端不支持跨重启续传 | 重新下载；保持网络稳定 |
+
+### 更新类
+
+| 现象 | 原因 | 处理方式 |
+| --- | --- | --- |
+| 检查更新提示「尚未配置更新源」 | 更新仓库常量未配置 | 检查 `Core/ShellConfig.cs` 的 `UpdateRepoOwner` / `UpdateRepoName` |
+| 更新下载后校验失败 | 下载包不完整或被篡改 | 重新下载；若持续失败，请反馈该版本的 `.md5`（或 GitHub API 的 SHA256）与实际哈希 |
+| 更新中止且提示缺少校验值 | 发布方未提供任何可用校验值 | Win7 版会按预期中止，请发布方补传 `.md5` 资产；Win10 版当前会记录警告后继续安装 |
+| 收不到预览版更新 | 当前处于正式版通道 | 在设置页切换到预览版（insider）通道 |
+| 收到了另一个版本的更新 | 更新仓库配置指向了共享仓库 | 确认 `UpdateRepoName` 指向本版本自己的仓库（`ClassSoftwareHub-Desktop` / `ClassSoftwareHub-windows7`） |
+
+### 安装类
+
+| 现象 | 原因 | 处理方式 |
+| --- | --- | --- |
+| 安装程序提示系统不满足要求（Win7） | 低于 Windows 7 SP1 | 安装 Service Pack 1，或改用网页版 |
+| 安装程序提示系统不满足要求（Win10） | 低于 Windows 10 1809（build 17763） | 升级系统，或改用 Win7 版 / 网页版 |
+| 安装过程中提示应用正在运行 | 旧版本进程未退出（关闭窗口默认收进托盘） | 按提示确认，安装程序会先礼貌关闭，不退再强杀 |
+| 安装后桌面没有快捷方式 | 安装时取消了「创建桌面快捷方式」任务 | 重新运行安装程序并勾选；升级时会按桌面现状保留 |
+| 静默更新「什么都没发生」 | 旧版安装脚本曾依赖 `AppMutex` 拦运行中实例，弹框被静默参数自动取消 | 已移除 `AppMutex`，改由安装脚本自行结束进程 |
+
+### 后端类
+
+| 现象 | 原因 | 处理方式 |
+| --- | --- | --- |
+| 提交 / 反馈 / 回声洞失败 | 后端未配置 `GITHUB_TOKEN`，或 GitHub 接口异常 | 查看 `https://api.classsoftwarehub.cn/` 状态面板与服务端日志 |
+| 投稿直传失败 | 未配置 `OSS_ACCESS_KEY_ID/SECRET/BUCKET`，或对象超过 2.5 GB | 补齐环境变量；检查文件大小与网络 |
+| 加速签名全部失败 | 未配置 `SIGN_API_KEY`，或签名节点异常 | 配置密钥；检查自建加速节点 |
+| OSS 下载全部失败 | 下载中继不可用且直连模式未启用 | 在 `/api/dl-mode` 切换模式；检查 `RELAY_*` 与 OSS 配置 |
+| 公告收不到 | 配对码错误、接收端未轮询，或状态存储不可用 | 核对 6 位配对码；确认设备已注册；查看状态页 |
+
+## 反馈问题时请提供
+
+1. 操作系统版本（例如 Windows 10 22H2 build 19045 / Windows 7 SP1 build 7601）。
+2. 应用版本（设置页「关于」中查看）与安装形态（安装版 / 便携版）。
+3. 更新通道（正式版 / 预览版）。
+4. `crash.log`，必要时附上最近的 `app.log`。
+5. 复现步骤与截图。
+6. 便携版请附带 `port.log`；后端问题请注明接口与时间。
+
+---
+
+---
+url: /doc/guide/web.md
+---
+# 网页端使用说明
+> **快速上手** - 无需安装、无需登录，打开浏览器即可使用
+
+## 访问方式
+
+| 入口 | 地址 |
+| --- | --- |
+| 主站 | `https://classsoftwarehub.cn` |
+| 备用站点 | `https://classsoftwarehub.us.ci`|
+
+网页端为纯静态站点，**无需注册账号**即可浏览与下载。亦可以使用 `npm run build:single`命令，在本地生成约 2 MB 的单文件 HTML 供离线打开；线上部署使用的是多文件构建。
+
+## 登录与账号
+
+网页端**不提供账号体系**，无登录环节。涉及身份的功能通过以下方式实现：
+
+1. **提交软件、回声洞投稿、反馈中心**：填写内容后直接提交，无需 GitHub 账号；提交进入审核队列，由维护者在 GitHub Issue 上处理。
+2. **联系方式加密**：「提交软件」与「反馈中心」的联系方式字段在浏览器本地用 age 公钥加密后再提交，公开记录中仅为密文，仅维护者可用私钥解密。
+
+## 后端服务
+
+网页端的动态能力由自建后端提供，地址为 `https://api.classsoftwarehub.cn`（腾讯 EdgeOne Pages Functions，源码仓库 `c1201y/csh-api`）。它负责：
+
+* 接收软件提交、回声洞投稿与反馈，写入仓库草稿并转成审核 Issue
+* 为 OSS 直传签发短时凭证，为私有桶文件签发下载票据
+* 为 GitHub 文件签发自建加速链接
+* 提供站点状态、公告、下载统计与维护清理接口
+
+浏览与下载不依赖账号；后端不可用时，静态页面仍可打开，动态功能会给出明确错误提示。
+
+## 主要功能
+
+| 功能 | 说明 |
+| --- | --- |
+| 软件浏览 | 首页按分类（教学课堂 / 办公通讯 / 系统工具 / 影音图像 / 网络工具 / 其他工具）展示软件卡片 |
+| 平台筛选 | 按 Windows / macOS / Linux / Android / iOS / Web 平台筛选 |
+| 软件详情 | 详细介绍、版本号、体积、系统限制、官方网站与 GitHub 仓库，以及逐平台下载项与校验值 |
+| 下载 | 文件直链项在本页直接开始下载；官网下载页项在新标签页打开；网盘项跳转分享页 |
+| 校验值 | 显示首尾各几位，悬停可查看完整值，点击即可复制 |
+| 加速下载 | GitHub 文件优先走自建加速，失败自动回退公共镜像与原始地址 |
+| 全站搜索 | `Ctrl + K` 或 `Ctrl + F` 唤出搜索面板，一次搜索软件、内置工具、AI 导航站点与页面 |
+| 内置工具 | 12 个纯本地 / 轻服务端工具，见下方清单 |
+| AI 导航 | 国产 AI 网站的整行可点导航 |
+| 教室喊话 | 输入教室机的 6 位配对码，文字会在对方屏幕上全屏大字展示 |
+| 欢迎弹窗 | 首次访问落在首页时弹出一次，提供仓库地址、作者主页、相关文章、QQ 群、投喂作者入口 |
+| 回声洞 | 逐条显示群友投稿并逐字打出 |
+| 条款页 | 用户协议、隐私政策、免责声明集中在 `/agreement` |
+
+### 内置工具清单
+
+| 分组 | 工具 |
+| --- | --- |
+| 图片与颜色 | 图片取色、颜色转换 / 配色 |
+| 课堂 | 随机抽号、课堂计时器、全屏时钟、教室喊话 |
+| 文本与编码 | 文本处理、编码 / 哈希工具、Markdown 预览 |
+| 实用工具 | 二维码生成、时间戳转换、系统镜像下载 |
+
+## 典型操作流程
+
+### 下载一个软件
+
+1. 打开站点，首页按分类或平台浏览，也可在搜索面板输入软件名称。
+2. 点击卡片进入详情页（地址形如 `#/download/7-zip`）。
+3. 核对版本号、系统限制与体积。
+4. 在下载区选择对应平台的条目：
+   * 按钮文字为「下载」→ 本页直接开始下载；
+   * 按钮文字为「前往官网」→ 新标签页打开厂商下载页；
+   * 按钮文字为「前往网盘」→ 新标签页打开分享页。
+5. 如需校验完整性，点击校验值复制完整哈希，与下载到的文件自行比对。
+
+### 使用课堂抽号工具
+
+1. 通过搜索面板或底部导航进入「内置工具」，选择「随机抽号」。
+2. 输入号码范围（例如学号 1~50）。
+3. 按需设置一次抽取数量、是否抽过不重复、是否按号码随机分组。
+4. 开始抽取。
+
+### 提交一个软件
+
+1. 进入「提交软件」页（`#/submit`）。
+2. 可直接填写，或使用「从 GitHub 一键读取」自动填充仓库信息。
+3. 填写必填项：`id`、`name`、`category`、`tagline`、`description`、`system`、联系方式，以及至少一条下载项（文件直链、官网下载页或网盘页均可）。
+4. 可选填写校验值，支持带 `MD5:` 前缀或按字节分隔的写法。
+5. 提交后进入审核队列；维护者在 Issue 上标注 `approved` 后合并发布。
+
+每设备每日最多提交 6 次、最多 3 条待审核；联系方式可用 age 公钥加密。
+
+## 权限说明
+
+| 角色 | 可执行的操作 |
+| --- | --- |
+| 访客 | 浏览、搜索、下载、使用全部内置工具、提交软件、回声洞投稿、提交反馈 |
+| 维护者 | 合并或驳回提交、编辑软件数据与站点文字、修改 CI 配置、管理后端环境变量 |
+
+网页端不存在用户级服务端鉴权；「提交」由后端校验后写入公开仓库草稿或创建 Issue。清理、文件登记、下载统计等管理接口需 `X-Purge-Token`；状态与公告接口公开。
+
+## 常见问题
+
+| 现象 | 原因 | 处理方式 |
+| --- | --- | --- |
+| 页面顶部出现红色提示条 | 某个软件 JSON 格式错误 | 该文件被跳过，其余软件正常显示。将提示中的文件名与行号反馈给维护者修正 |
+| 点击「下载」没有反应 | 该下载项是官网下载页或网盘，按钮文字分别为「前往官网」「前往网盘」 | 查看按钮文字与说明 |
+| 图标显示为首字母占位 | 该软件 `icon` 为空或图片加载失败 | 不影响下载；可向维护者反馈补充图标 |
+| 加速链接提示已过期 | 自建签名链接约 15 分钟有效 | 刷新页面重新下载 |
+| 提交时提示额度用尽 | 每设备每日 6 次、最多 3 条待审核 | 次日再试，或先在 GitHub Issue 反馈 |
+| 备用站打不开 | 区域性网络问题 | 改用主站 |
+
+后端自身状态可在 `https://api.classsoftwarehub.cn/` 查看。
+
+---
+
+---
+url: /doc/guide/win10.md
+---
+# 桌面端（Windows 10）使用说明
+> **WinUI 3 原版** - 面向 Windows 10 1809 及以上，完整功能与系统集成
+
+## 安装前提
+
+| 项目 | 要求 |
+| --- | --- |
+| 操作系统 | Windows 10 1809（build 17763）及以上，x64 |
+| .NET 运行时 | **无需单独安装**。应用为自包含发布 |
+| WebView2 运行时 | 可选。仅「应用内网页浮层」需要；安装程序会尝试引导安装 |
+| 磁盘空间 | 安装版默认装入 `%LOCALAPPDATA%\Programs\ClassSoftwareHub` |
+
+安装包文件名形如 `ClassSoftwareHub-Setup-dv<版本>.exe`。安装程序在启动时自行判断系统版本：低于 Windows 10 1809 时拒绝安装，并提示改用 Windows 7 兼容版或网页版。安装为**当前用户级**（`PrivilegesRequired=lowest`），不需要管理员权限。
+
+## 安装与卸载
+
+### 安装
+
+1. 从[下载页面](/download)获取 Win10 安装包。
+2. 双击运行。若检测到应用正在运行，安装程序会先请求关闭，确认后礼貌结束进程，不退再强制结束。
+3. 按向导完成安装，可选创建桌面快捷方式。
+4. 安装完成自动拉起应用。
+
+::: warning 校验安装包
+每个安装包均附带同名 `.md5` 文件，下载后请校验完整性。客户端更新时会优先按 `.md5`、其次按 GitHub API 的 SHA256 校验，校验不通过不会执行安装包；未提供任何校验值的发布当前会记录警告后继续安装。
+:::
+
+### 卸载
+
+通过「设置 → 应用 → 已安装的应用」或控制面板卸载。卸载项显示名形如 `ClassSoftwareHub dv<版本>`。
+
+卸载**不会删除** `%LOCALAPPDATA%\ClassSoftwareHub` 中的设置、缓存与日志；如需彻底清除，请在卸载后手动删除该目录，或在卸载前使用应用内「应用卸载」页的残留清理。
+
+## 首次启动
+
+新装后首次启动进入分步配置向导，共十二步：欢迎、外观、下载、截图、屏幕边缘侧边栏、侧边栏位置、侧边栏大小、Hub AI、更新、开机启动、条款、完成。外观主题、下载位置、常用功能与 Hub AI 相关选项在向导内一次选定，不必装完再逐项查找。向导走完后才显示主界面。
+
+首次启动必须联网：
+
+1. 安装包**不自带软件数据**，启动后从 GitHub 公开仓库同步软件清单。
+2. 未取到时界面显示「尚未获取到内容」并提供重试入口。
+3. 同步完成后即可浏览软件、使用工具。后续启动只在上游 commit 变化时增量同步。
+
+桌面端**无账号登录**。提交软件、回声洞投稿、反馈中心均为匿名提交，由维护者在后台处理。
+
+## 主要功能
+
+### 软件与下载
+
+| 功能 | 说明 |
+| --- | --- |
+| 分类浏览 | 按用途分类展示软件卡片，磁贴与网格两种视图，支持全站搜索 |
+| 软件详情 | 版本、体积、系统限制、官网、仓库、开发者与开源协议、逐平台下载项与校验值 |
+| 下载 | 文件直链、官网页面、网盘、应用商店四类入口 |
+| 多线程下载 | ≥ 8 MB 的文件自动分片，最多 8 路并行、每段 3 次重试；不支持跨重启续传 |
+| GitHub 加速 | 设置中可选「自动 / 自建加速 / GitHub 源」；自动模式并行测速排序并缓存 8 分钟，自建加速取不到签名时回退公益镜像与原始地址 |
+| 下载管理 | 进行中 / 已完成列表、速度与进度、取消与重试，统一在「任务进行」中查看；关闭浮层不会中断任务 |
+| 安装或解压 | 下载完成后可直接启动安装程序，或解压到指定位置 |
+
+### 导航与搜索
+
+* 顶栏搜索框按 `Ctrl+K` 唤起，一次检索软件、内置工具与页面。
+* 首页顶部可显示应用内公告，用于通知全体用户的事项。
+* 本版新增的入口在导航栏标注 **New**，仍在打磨的标注 **Beta**，显示三天后自动消失，更换版本后重新计时。
+
+### 内置工具（共 18 个）
+
+| 分组 | 工具 |
+| --- | --- |
+| 课堂工具 | 随机抽号、课堂计时器（倒计时 / 秒表）、全屏时钟、方程求解、化学方程式配平 |
+| 系统工具 | 图片取色、编码 / 哈希、自动关机、磁盘空间、白板专杀、AppData 管理、系统修复、PowerPoint 触控优化、虚拟内存、幽灵文件清理、系统功能、系统优化 |
+| 单独入口 | 函数图像 |
+
+函数图像支持显函数、隐函数、不等式、极坐标与参数方程，可作点、线段、圆、椭圆、双曲线与多边形，并能绘制平行线、垂线与切线。
+
+::: tip 自定义导航栏
+默认放在一级导航的页面（教室喊话、查阅单词、文档库、PowerPoint 触控优化）与上述工具，都可以在「设置 → 自定义导航栏」中重新安排：常用页面单独提到一级，其余收进「课堂工具 / 系统工具」。首页、软件下载、Hub AI、侧边布局、函数图像固定在一级，不参与调整。
+:::
+
+### 学习与文档
+
+| 功能 | 说明 |
+| --- | --- |
+| 查阅单词 | 内置约三万条常用词，未收录的词转在线词典查询；支持英汉互译与整句翻译，另有不离开当前界面的快速查词浮窗 |
+| 文档库 | 收录电脑优化与使用技巧的图文教程，支持按标题、简介与标签检索，可读 Markdown、纯文本与 Word 文档 |
+| 教室喊话 | 向同一配对码的设备发送一条通知，显示 180 秒后自动消失；接收方设备上运行本应用即可收到 |
+
+文档库的文章随站点更新，不必等待版本发布。
+
+### Hub AI
+
+内置 AI 助手页，支持多家服务商：
+
+| 服务商 | 默认接入地址 |
+| --- | --- |
+| DeepSeek（默认） | `https://api.deepseek.com/v1` |
+| 通义千问 | `https://dashscope.aliyuncs.com/compatible-mode/v1` |
+| Kimi | `https://api.moonshot.cn/v1` |
+| 智谱 GLM | `https://open.bigmodel.cn/api/paas/v4` |
+| MiniMax | `https://api.minimax.chat/v1` |
+| OpenAI | `https://api.openai.com/v1` |
+| 本地模型 | Ollama / LM Studio，默认 `http://127.0.0.1:11434/v1`，密钥可留空 |
+| 自定义 | 任意 OpenAI 兼容接口 |
+
+密钥使用 Windows DPAPI 加密后存于本地（`hubai-key.bin`），不上传服务器。同一服务商可配置多条模型，各自独立保存密钥。
+
+对话可以调用工具读取本机概况、目录占用、已安装软件、开机启动项、软件库与文档库，也可在开启联网后检索与打开网页。工具均为只读操作，不会改动系统。单次提问的回答时间上限为八分钟，超出时说明已经查到的部分，可继续追问；回答末尾会给出可直接点击的入口，涉及修改系统的操作只提供跳转，由用户自行确认。
+
+软件下载、AppData 管理、应用卸载、PowerPoint 触控优化等页面提供提问入口，可就当前页面提问。
+
+### 工具侧边栏
+
+可把常用工具放进屏幕边缘的侧边栏，支持：
+
+* **两种模式**：贴靠（只能贴左右边）与自由（四条边均可）
+* **双栏**：左右两条同时显示，可分别配置
+* **模块**：抽号、计时、秒表、时钟等，可勾选、排序、拖入拖出
+* **密度与间距**：标准 / 紧凑，展开与收起可分别设置
+* 支持置顶、贴边隐藏与展开动画
+
+### 截屏贴图
+
+拖拽框选屏幕区域后进入编辑：画笔、荧光笔、箭头、矩形、椭圆、文字、马赛克；支持撤销重做、复制、存盘与钉图。截屏走 Win32 GDI（`CreateDIBSection` + `BitBlt`），不依赖 `Windows.Graphics.Capture`。
+
+### 实验性功能
+
+以下四项位于「实验性功能」页，结果不保证准确，可通过「反馈中心」提交使用结论。
+
+| 页面 | 能力 |
+| --- | --- |
+| 本机核实 | 读取「程序和功能」注册表，与软件清单做名称模糊比对；结果不保证准确 |
+| 程序专杀 | 用户指定进程名，分别配置结束时间点 |
+| 应用卸载 | 调用软件自带卸载器卸载，需要时提权；并提供已卸载软件的残留清理 |
+| 开机启动项 | 查看 / 启用 / 禁用当前用户与所有用户的启动项（注册表 `Run` 3 处 + 启动文件夹 2 处，共 5 个位置） |
+
+应用本体以普通用户权限运行；「所有用户」级启动项、系统修复命令、系统功能与系统优化、虚拟内存调整、卸载残留清理会通过 `runas` 启动提权助手（弹一次 UAC）。
+
+### 授权与条款
+
+官方发布的安装包无需激活，投稿、反馈、教室喊话等在线服务可直接使用。自行编译的版本需要使用激活码，激活后设置页显示激活时间。
+
+条款与声明（用户协议、隐私政策、免责声明）改为在线获取，内容更新不再随版本发布；取不到网络时使用安装包内置的副本。
+
+## 数据存储位置
+
+| 内容 | 位置 |
+| --- | --- |
+| 设置、缓存、内容（数据根目录） | `%LOCALAPPDATA%\ClassSoftwareHub\` |
+| 用户设置 | `%LOCALAPPDATA%\ClassSoftwareHub\settings.json` |
+| 同步下来的软件数据 | `%LOCALAPPDATA%\ClassSoftwareHub\content\` |
+| 文档库缓存与正文 | `%LOCALAPPDATA%\ClassSoftwareHub\docs\` |
+| 查阅单词词库缓存 | `%LOCALAPPDATA%\ClassSoftwareHub\dict\` |
+| Hub AI 密钥（DPAPI 加密） | `%LOCALAPPDATA%\ClassSoftwareHub\hubai-key.bin`，多条模型带 id 后缀 |
+| Hub AI 对话记录 | `%LOCALAPPDATA%\ClassSoftwareHub\hubai-sessions\` |
+| Hub AI 工具包（可选） | `%LOCALAPPDATA%\ClassSoftwareHub\hubai-tools\` |
+| 授权信息 | `%LOCALAPPDATA%\ClassSoftwareHub\license.json` |
+| 在线条款缓存 | `%LOCALAPPDATA%\ClassSoftwareHub\legal\legal.json` |
+| 公告缓存 | `%LOCALAPPDATA%\ClassSoftwareHub\notice-cache.json` |
+| 更新下载 | `%LOCALAPPDATA%\ClassSoftwareHub\updates\` |
+| 日志 | `%LOCALAPPDATA%\ClassSoftwareHub\logs\{启动时间}\`，每次启动一个目录 |
+| WebView2 用户数据 | `%LOCALAPPDATA%\ClassSoftwareHub\WebView2\` |
+
+## 更新
+
+1. 在设置页选择更新通道：正式版（stable）或预览版（insider）。
+2. 客户端读取**本版本自己的仓库** `ClassSoftwareHub-Desktop` 的 Release：正式版取非预发布的最新版，预览版取预发布及非预发布。
+3. 发现新版本后下载安装包，优先按同名 `.md5`、其次按 GitHub API 的 SHA256 校验，校验不通过不会执行安装包。当前 Win10 版在发布方未提供任何校验值时会记录警告后继续安装；如遇此类发布，建议等待补传校验值。
+4. 安装过程为静默安装，许可页跳过并视为已接受。
+5. 可查看历史版本并回滚，回滚不校验版本高低。
+
+## 故障排查
+
+| 现象 | 原因 | 处理方式 |
+| --- | --- | --- |
+| 双击桌面图标无反应 | 关闭窗口默认收进托盘，第二个实例被单实例互斥体拦下 | 第二个实例会通过命名事件唤醒第一个实例；也可检查托盘区（含溢出区） |
+| 软件列表为空 | 首次启动未联网，或 GitHub 访问不通 | 联网后重试；若持续失败，检查 `github.com` 与 `raw.githubusercontent.com` 连通性 |
+| 详情页内打开官网无反应 | 未安装 WebView2 运行时 | 安装 WebView2 Runtime（Evergreen） |
+| 界面卡顿或花屏 | 显卡驱动异常，或硬件加速不可用 | 更新显卡驱动；仍异常时反馈日志 |
+| 下载速度慢 | 自建加速不可用，已回退公共镜像或 GitHub 原始地址 | 稍后重试；自建加速按 IP 有限额 |
+| 更新提示校验失败 | 下载不完整或发布资产异常 | 重新下载；仍失败请反馈版本号与日志 |
+| Hub AI 报网络错误或 401 | 密钥无效、额度用尽，或服务商地址填写有误 | 在「设置 → Hub AI → 模型服务」中重新填写密钥并测试连接 |
+| 提示需要激活 | 使用的是自行编译的版本 | 在设置页输入激活码；官方安装包不会出现该提示 |
+
+日志位于 `%LOCALAPPDATA%\ClassSoftwareHub\logs\`，反馈时请提供最近一次启动目录中的 `app.log` 与 `crash.log`。
+
+---
+
+---
+url: /doc/guide/win7.md
+---
+# Windows 7 版本使用说明
+> **为教室老机器而生** - 把系统底线降到 Windows 7 SP1
+
+## 安装前提
+
+| 项目 | 要求 |
+| --- | --- |
+| 操作系统 | Windows 7 **SP1** 及以上（.NET 6 在 Windows 7 上要求 SP1，这是硬门槛） |
+| 架构 | x64 |
+| .NET 运行时 | **无需单独安装**。应用为自包含发布 |
+| WebView2 运行时 | 可选。仅「应用内网页浮层」需要；未安装时主要功能不受影响 |
+| 磁盘空间 | 安装版默认装入 `%LOCALAPPDATA%\Programs\ClassSoftwareHub-Win7` |
+
+安装程序在启动阶段执行两项检查：
+
+1. **系统版本检查**：低于 Windows 7 SP1 时拒绝安装，并提示安装 SP1 或改用网页版，提供「打开网页版」按钮。
+2. **WebView2 运行时检查**：未检测到时仅提示，不自动下载。原因是 Windows 7 上 WebView2 运行时止于 109.x，官方引导程序拉取的是更新版本、装了也无法使用。
+
+## 安装形态
+
+| 形态 | 文件 | 说明 |
+| --- | --- | --- |
+| 安装版 | `ClassSoftwareHub-Setup-win7-dv<版本>.exe` | Inno Setup 6，当前用户安装，写卸载项与快捷方式 |
+| 便携版 | `ClassSoftwareHub-Portable-win7-dv<版本>.zip` | 解压即用，不写卸载注册项；`app\` 必须与启动器同目录 |
+
+安装版采用「启动器 + `app\` 子目录」两层结构，更新时只替换 `app\`，启动器与桌面快捷方式路径永远有效。便携版的 `使用说明.txt` 为带 BOM 的 UTF-8，避免 Windows 7 记事本按 ANSI 解码导致中文乱码。
+
+## 运行环境
+
+* **渲染**：Windows 7 上默认直接走软件渲染（帧缓冲在进程内存中），从根本上避免老显卡表面保帧不可靠导致的残影。代价是界面稍慢，但对「大部分时间静止」的界面开销可接受；WebView2 为独立进程渲染，不受影响。
+* **视觉效果降级链**：Windows 7 无云母 / 亚克力 / 深色标题栏 / 窗口圆角，背景材质会自动分级降级到 Aero 毛玻璃或纯色。DWM 合成被关闭（经典 / 基本主题）时一律退回纯色底，不留透明。
+* **图标字体**：Windows 7 无 Segoe MDL2 Assets / Segoe Fluent Icons，已改用内嵌字体，原有图标码位重映射，视觉尽量与原版保持一致（少数码位仍可能显示为空白或方块，见「已知限制」）。
+* **截屏**：两版截屏都走 Win32 GDI `BitBlt`（原版即未使用 `Windows.Graphics.Capture`），Win7 版为同源实现。
+
+## 功能范围
+
+1.2.0 起，Windows 7 兼容版已覆盖桌面端的核心能力：
+
+| 能力 | 说明 |
+| --- | --- |
+| 软件浏览与下载 | 与网页端共享软件数据，支持校验值与 GitHub 加速 |
+| 课堂工具 | 抽号、计时、秒表、全屏时钟、编码 / 哈希、图片取色、函数图像、化学方程式配平等 |
+| 工具侧边栏 / 浮窗 | 贴靠与自由两种模式，可置顶、可拖拽 |
+| 截屏贴图 | GDI 截屏 + 编辑与钉图 |
+| Hub AI | 多服务商接入，密钥本地 DPAPI 加密 |
+| PowerPoint 续播 | 放映浮窗按科目续播，支持跨科目选择课件 |
+| 文档库 | 站内教程与使用文档的客户端内置入口，支持离线阅读 |
+| 系统工具 | 开机启动项、系统修复、应用卸载与残留清理、AppData 管理、自动关机、系统优化、系统功能、虚拟内存、幽灵文件清理 |
+| 自动更新 | 双通道，校验通过后才安装 |
+
+### PowerPoint 触控与续播
+
+Windows 7 兼容版针对教室放映场景提供两项增强，均可在「系统工具」中找到：
+
+* **按科目续播**：放映过程中打开浮窗，可直接选择任意科目从上次停留的页面继续，不要求该科目为当前科目。未记录过的科目可先为其指定课件，指定后即可续播。
+* **触控翻页防误触**：使用笔、荧光笔、橡皮或激光笔批注时，轻点与上下滑动不再触发翻页。判定依据为 Office 暴露的当前指针类型；同时保留本地菜单记录作为兜底，读取不到指针状态时按箭头处理，不影响既有手势。
+
+## 与原版的差异
+
+| 项目 | Win10 原版 | Windows 7 兼容版 |
+| --- | --- | --- |
+| 系统底线 | Windows 10 1809 | Windows 7 SP1 |
+| UI 框架 | WinUI 3 | Avalonia 11.2.8 + FluentAvaloniaUI 2.4.1 |
+| 背景材质 | 云母 / 亚克力 | Aero 毛玻璃或纯色（按 DWM 合成状态降级） |
+| 标题栏 | 客户区扩展 + 系统绘制窗口按钮 | 自绘 48px 标题栏，保留系统拖拽缩放、Aero 吸附与双击最大化 |
+| 图标字体 | Segoe MDL2 Assets | 内嵌字体 |
+| 截屏 | GDI `BitBlt` | GDI `BitBlt`（同源） |
+| WebView2 | 运行时版本不受限 | 运行时止于 109.0.1518.x，SDK 锁定 `1.0.1587.40` |
+| 启动加速 | JIT | ReadyToRun 预编译（代价为体积约 +30%） |
+| 安装形态 | 仅安装版 | 安装版 + 便携版 |
+
+## 已知限制
+
+1. **WebView2 运行时上限**：Windows 7 上最高仅支持 109.0.1518.x，无法使用更新的 WebView2 特性。应用内网页浮层在运行时不可用时降级为「用浏览器打开」。
+2. **C# 语言版本锁定为 10**：.NET 6 SDK 的上限。
+3. **控件等价还原**：Avalonia 无 `VariableSizedWrapGrid`、`RelativePanel`、`ItemsRepeater`，需以等价控件还原，个别布局细节可能与原版存在可见差异。
+4. **软件渲染下的性能**：动画密集场景帧率低于 GPU 渲染路径。
+5. **个别图标映射**：少数 MDL2 码位可能渲染为空白或方块。
+6. **PowerPoint 指针状态读取**：触控防误触依赖 Office 暴露的当前指针类型。该接口通过 COM 晚绑定读取，在未安装 PowerPoint、使用 WPS 演示或放映未开始时不可用，此时按箭头处理并沿用本地菜单记录，不影响既有手势。该链路需在装有 PowerPoint 的机器上实际放映方可确认，未做真机验证。
+
+## 升级建议
+
+| 场景 | 建议 |
+| --- | --- |
+| 教室机可升级至 Windows 10 1809 及以上 | 改用 Win10 桌面端，获得云母 / 亚克力等视觉效果与 GPU 渲染 |
+| 教室机必须留在 Windows 7 | 继续使用本版本；保持 SP1 已安装，并注意 WebView2 运行时最高只能装 109.x |
+| 无桌面端需求 | 直接使用网页端，功能一致，且不受系统版本限制 |
+| 同机混用 | 两版安装目录与 AppId 不同，可同机共存，互不覆盖 |
+
+## 与原版共存
+
+两版是**同机可共存**的两个产品：
+
+* **安装形状不同**：本版可选「启动器 + `app\` 子目录」两层结构，以后换版本只覆盖 `app\` 即可，启动器和快捷方式永远有效。
+* **安装标识不同**：安装程序依靠 AppId 认亲，两版使用不同的标识，不会把对方当成「自己的旧版本」。
+* **目录不同**：默认装到 `...\Programs\ClassSoftwareHub-Win7`，避免在同机上与 Win10 版抢文件。
+* **更新隔离**：客户端的「检查更新」与「更新日志」只读本版本的仓库 Release，不会收到另一个版本的更新。
+
+---
+
+---
+url: /doc/overview.md
+---
+# 欢迎来到 ClassSoftwareHub！
+
+> **把「电教委员常用软件下载站」装进教室里的每一台机器**
+> 面向教室电脑与电教设备管理场景，无广告、无捆绑、开源优先。
+
+
+::: warning 系统兼容性提示
+Windows 7 兼容版的系统底线为 **Windows 7 SP1 及以上（x64）**。低于该版本时安装程序会拒绝安装，并引导改用网页版。
+WinUI 3 桌面版要求 **Windows 10 1809（build 17763）及以上（x64）**。两者安装目录与安装标识不同，可在同一台机器上共存。
+:::
+
+::: tip 无需运行时
+两个桌面端均为**自包含发布**（self-contained），目标机无需单独安装 .NET 运行时。WebView2 运行时为可选组件，未安装时仅「应用内网页浮层」不可用，其余功能不受影响。
+:::
+
+::: info 开源协议
+本项目基于 **GNU GPL-3.0** 协议开源。你可以自由使用、修改和分发本软件，但修改后的版本必须同样以 GPL-3.0 协议开源。
+:::
+
+# 它是什么？
+
+**ClassSoftwareHub** 是一个面向电教委员的常用软件下载站与课堂工具箱。站点按用途收录常用软件，提供版本号、体积、系统限制与校验值，并给出文件直链。
+
+网页端与两个桌面端的工具形态不同：网页端内置随机抽号、课堂计时器、全屏时钟、编码与哈希、图片取色、文本处理、Markdown 预览、二维码生成、时间戳转换，以及系统镜像下载入口；Win10 桌面端另有 18 个原生工具（课堂工具、系统工具与函数图像），并内置 Hub AI、查阅单词、文档库、教室喊话等页面，可以读取本机情况、检索软件与文档、在对话末尾给出可点击的入口。
+
+项目由四个仓库组成同一产品的四种形态：
+
+| 形态 | 仓库 | 技术形态 | 系统要求 |
+| --- | --- | --- | --- |
+| 网页端 | `ClassSoftwareHub` | Vue 3 + Vite + TypeScript 静态站点 | 任意现代浏览器 |
+| 桌面端（Win10） | `ClassSoftwareHub-Desktop` | WinUI 3 + .NET 10 + Windows App SDK 2.5 | Windows 10 1809 及以上（x64） |
+| Windows 7 兼容版 | `ClassSoftwareHub-windows7` | Avalonia 11.2.8 + .NET 6 | Windows 7 SP1 及以上（x64） |
+| 后端服务 | `csh-api` | 腾讯 EdgeOne Pages Functions + 阿里云 OSS | 由维护者部署，用户无需安装 |
+
+## 核心优势
+
+* **收录干净**：无广告、无捆绑、开源优先，避免装机污染
+* **一软件一数据**：软件数据为独立 JSON 文件，单条异常不影响整站
+* **版本自动核对**：每周自动跟踪 GitHub Releases 与官方下载源
+* **校验值透明**：MD5 / SHA 系列校验值按长度自动识别，可一键复制
+* **跨形态一致**：网页端与两个桌面端共享同一份软件数据
+* **下载有备用通道**：自建 GitHub 加速 + 多家公益镜像 + 原始地址自动回退
+* **老机器可用**：Windows 7 兼容版把系统底线降到 SP1
+
+## 适用场景
+
+* **教室机批量装机**：挑选无捆绑常用软件，批量下载
+* **老旧机器使用桌面客户端**：系统无法升级至 Windows 10 的教室机
+* **课堂现场工具**：随机抽号、计时、全屏时钟、截屏贴图等高频操作
+* **镜像下载导航**：集中提供操作系统镜像的可信下载入口，站内不存储镜像
+
+## 数据如何流转
+
+```mermaid
+graph LR
+    A["网站仓库<br/>软件数据/apps/*.json"] -->|"GitHub 公开仓库直读"| B["桌面端（Win10）"]
+    A -->|"GitHub 公开仓库直读"| C["Windows 7 兼容版"]
+    W["网页端"] -->|"读写 / 下载票据"| API["EdgeOne Pages 后端<br/>api.classsoftwarehub.cn"]
+    B -->|"提交 / 反馈 / 加速签名"| API
+    C -->|"提交 / 反馈 / 加速签名"| API
+    API -->|"写入 submissions/*.json"| A
+    API -->|"受控直传 / 票据下载"| OSS["阿里云 OSS<br/>私有桶"]
+    API -->|"内网中转"| ECS["ECS 中转<br/>:8091"]
+    ECS --> OSS
+```
+
+软件数据仍以网站仓库的 `软件数据/apps/*.json` 为唯一权威源；后端只承担「提交收件箱、反馈、回声洞、OSS 直传签名、下载票据、GitHub 加速签名」等动态能力，不存储软件正文。
+
+::: info 内容包
+两个桌面端安装包**均不自带软件数据**（Win10 1.1.1 起取消内置副本），首次启动必须联网，从 GitHub 公开仓库直读 `软件数据/apps/*.json`。Windows 7 版仍随包附带系统镜像站清单与图标，仅作离线兜底，不包含软件清单。若上游删除了某个软件，本地缓存也会同步删除，避免「已下架的软件删了又复活」。
+:::
+
+## 下载与加速
+
+* 网页端下载 GitHub 文件时，优先走**自建加速** `download.classsoftwarehub.cn`（短时签名链接），失败时自动回退到 `ghfast.top`、`gh-proxy.com`、`ghproxy.net`、`gh.ddlc.top` 等公益镜像，最后回退原始 GitHub 地址。
+* 自建加速的签名由后端 `/api/mirror-sign` 签发，链接约 15 分钟有效，并受 Referer 白名单与每日配额限制。
+* 站点自有文件（图标、提交附件等）存放在阿里云 OSS 私有桶，由后端签发短时票据后经 `/api/dl` 流式下载。
+
+## 版本与发布
+
+* **网页端**：对外版本号 `X.Y.Z` + 代号后缀，另有内部版本号 `AAAABBCCPRDD`
+* **桌面端（Win10）**：`dv` + `主.功能.补丁`，预览版追加 `-insider架构.迭代`
+* **Windows 7 兼容版**：同一版本号规则，仓库与发布线独立
+* **发布隔离**：两个桌面端各自独立发布、各自独立更新，互不接收对方的版本
+
+## 获取帮助
+
+* 站点：[classsoftwarehub.cn](https://classsoftwarehub.cn)
+* 备用站点：[classsoftwarehub.132614.xyz](https://classsoftwarehub.132614.xyz)、[classsoftwarehub.xfane.com](https://classsoftwarehub.xfane.com)
+* 问题反馈：[GitHub Issues](https://github.com/c1201y/ClassSoftwareHub/issues)
+* QQ 群：487903798
+
+---
+
+---
+url: /download.md
+---
+# 下载
+> 获取网页端与桌面端产物
+
+## 网页端
+
+网页端为在线站点，无需下载：
+
+| 入口 | 地址 |
+| --- | --- |
+| 主站 | `https://classsoftwarehub.cn` |
+| 备用站点 | `https://classsoftwarehub.132614.xyz`、`https://classsoftwarehub.xfane.com` |
+
+网页端不随 Release 发布离线包。确实需要离线使用时，可在源码仓库执行 `npm run build:single`，自行生成单文件 HTML（约 2 MB，双击即可在浏览器打开）；线上部署使用的是普通多文件构建 `npm run build`。
+
+## 桌面端
+
+两个桌面版本各自独立发版，从各自的 GitHub Releases 获取：
+
+| 版本 | 包 | 文件 | 说明 |
+| --- | --- | --- | --- |
+| 桌面版（Win10 / 11） | 安装版 | `ClassSoftwareHub-Setup-dv<版本>.exe` | 当前用户安装到 `%LOCALAPPDATA%\Programs\ClassSoftwareHub`，带开始菜单 / 桌面快捷方式与卸载项 |
+| Windows 7 兼容版 | 安装版 | `ClassSoftwareHub-Setup-win7-dv<版本>.exe` | 默认装入 `%LOCALAPPDATA%\Programs\ClassSoftwareHub-Win7` |
+| Windows 7 兼容版 | 便携版 | `ClassSoftwareHub-Portable-win7-dv<版本>.zip` | 解压即用，双击根目录的启动器运行，不写卸载注册项 |
+
+桌面版（Win10 / 11）只提供安装版；两个版本的安装目录与安装标识不同，可共存。每个安装包都附带同名 `.md5`，下载后请校验完整性。
+
+## 版本通道
+
+| 通道 | tag 形态 | 说明 |
+| --- | --- | --- |
+| 正式版（stable） | `dv1.2.0` | 经过完整测试，推荐日常使用；发布时不勾选 Pre-release |
+| 预览版（insider） | `dv1.2.0-insider1.11` | 提前体验新功能；发布时勾选 Pre-release |
+
+客户端可在设置页切换更新通道。正式版通道只接收非预发布版本，预览版通道同时接收预发布与非预发布版本。
+
+正式版发布后，预览线在其基础上重新累积（`dv1.2.0` → 下一轮 `dv1.3.0-insider1.0`），预览版用户升级到正式版后即回到正式版序列。
+
+## 系统要求
+
+| 版本 | 系统要求 |
+| --- | --- |
+| Windows 7 兼容版 | Windows 7 SP1 及以上（x64） |
+| WinUI 3 桌面版（Win10 / 11） | Windows 10 1809（build 17763）及以上（x64） |
+
+两版安装目录与安装标识不同，可在同一台机器上共存。
+
+## 相关链接
+
+* 网页端 Releases：[github.com/c1201y/ClassSoftwareHub/releases](https://github.com/c1201y/ClassSoftwareHub/releases)
+* 桌面版（Win10 / 11）Releases：[github.com/c1201y/ClassSoftwareHub-Desktop/releases](https://github.com/c1201y/ClassSoftwareHub-Desktop/releases)
+* Windows 7 版 Releases：[github.com/c1201y/ClassSoftwareHub-windows7/releases](https://github.com/c1201y/ClassSoftwareHub-windows7/releases)
+* 问题反馈：[github.com/c1201y/ClassSoftwareHub/issues](https://github.com/c1201y/ClassSoftwareHub/issues)
+
+---
+
+---
+url: /faq/basic-settings.md
+---
+# 基础设置问题
+> 高频基础问题速查
+
+## 网页端打不开怎么办
+
+依次尝试：主站 → 备用站点。若两者均无法访问，请检查本地网络或 DNS 设置；若只有备用站打不开，多为区域性网络问题，改用主站即可。
+
+## 网页端需要登录吗
+
+不需要。网页端无账号体系，浏览、搜索、下载与全部内置工具均对访客开放。提交软件、回声洞投稿与反馈中心亦无需账号。
+
+## 桌面端首次启动为什么是空列表
+
+安装包不自带软件数据，首次启动必须联网从 GitHub 仓库同步。未取到时界面显示「尚未获取到内容」并给出重试入口。连接网络后点击重试即可。Win7 版随包只附带系统镜像站清单与图标，同样不含软件清单。
+
+## 桌面端数据存放在哪里
+
+| 内容 | 位置 |
+| --- | --- |
+| 数据根目录 | `%LOCALAPPDATA%\ClassSoftwareHub\` |
+| 同步的软件数据 | `%LOCALAPPDATA%\ClassSoftwareHub\content\` |
+| 日志 | `%LOCALAPPDATA%\ClassSoftwareHub\logs\{启动时间}\` |
+| WebView2 用户数据 | `%LOCALAPPDATA%\ClassSoftwareHub\WebView2\` |
+
+## 如何切换深色模式
+
+桌面端在设置页「外观」中切换，支持 `system` / `light` / `dark` 三值。开启「分体外观」后，侧边栏、工具浮窗与截图编辑窗可使用独立的外观设置。
+
+## 关闭窗口后程序还在运行吗
+
+默认是。关闭窗口默认收进托盘而非退出进程，因此再次点击桌面图标时，第二个实例会唤醒已运行的实例并显示主窗口。如需关闭窗口即退出，可在设置中关闭「收进托盘」选项。
+
+## 便携版和安装版有什么区别（仅 Windows 7 兼容版）
+
+| 对比项 | 安装版 | 便携版 |
+| --- | --- | --- |
+| 安装方式 | 运行安装程序 | 解压即用 |
+| 快捷方式 | 开始菜单 / 桌面 | 无，双击根目录 exe |
+| 卸载项 | 有 | 无，直接删除目录 |
+| 注册表 | 写入卸载项 | 不写卸载项 |
+| 自动更新 | 支持 | 不支持自动替换自身，需手动替换 `app\` 文件夹 |
+| 结构 | 启动器 + `app\` | 启动器 + `app\`（同构） |
+
+## 两个桌面版本能同时装吗
+
+能。Windows 7 兼容版与 WinUI 3 原版的安装目录（`...\Programs\ClassSoftwareHub-Win7`）与安装标识均不同，不会互相覆盖，也不会收到对方的更新。两版共用同一数据根目录（`%LOCALAPPDATA%\ClassSoftwareHub`），因此设置、内容缓存与日志会共享。
+
+## 更新一直失败怎么办
+
+1. 确认更新通道设置是否正确（正式版通道收不到预览版）。
+2. 确认网络可访问 `github.com`。
+3. 若提示校验失败，请重新下载；若提示缺少校验值，说明该发布既没有同名 `.md5`，GitHub API 也未返回 SHA256。Win7 版会中止更新、不运行未校验的安装包；Win10 版当前会记录警告后继续安装，建议改用带校验值的发布。
+4. 查看日志中 `update` 模块的链路记录。
+
+---
+
+---
+url: /faq/ipc-url-faq.md
+---
+# 提交与反馈问题
+> 提交软件、回声洞投稿与反馈中心的常见问题
+
+## 提交软件必须填哪些项
+
+必填项：`id`、`name`、`category`、`tagline`、`description`、`system`、联系方式，以及**至少一条下载项**。下载项可以是文件直链，也可以是官网下载页或网盘页（`kind` 分别记为 `page` / `netdisk`）。提交页会在前端进行拦截校验。
+
+`id` 仅允许英文小写、数字与短横线，不得包含 `?` `&` `=` 等参数符号——历史上曾有 `id` 混入这些符号，导致详情页显示「未找到该软件」，现已修正。
+
+## 「从 GitHub 一键读取」是什么
+
+提交页提供的辅助功能：填入 GitHub 仓库地址后，自动读取该仓库的 Releases 与资产信息，填充版本号、体积与下载直链。未登录的 GitHub 接口限流 60 次/小时/IP，一次读取约消耗 2 次。
+
+## 校验值怎么填
+
+只填十六进制那一串即可，算法按长度自动识别：
+
+| 长度 | 算法 |
+| --- | --- |
+| 32 | MD5 |
+| 40 | SHA-1 |
+| 56 | SHA-224 |
+| 64 | SHA-256 |
+| 96 | SHA-384 |
+| 128 | SHA-512 |
+
+带 `MD5:` 前缀或按字节分隔（冒号 / 空格）的写法均可直接粘贴，提交时会自动规范化。
+
+::: warning 不要把校验值写进 note
+128 位哈希没有可断行的地方，整串写入 `note` 会导致文字溢出卡片。
+:::
+
+## 为什么我的联系方式是密文
+
+「提交软件」与「反馈中心」的联系方式在浏览器本地用 age 公钥加密后再提交。公开的提交记录与复制出的文本中均为密文，仅维护者可用私钥解密查看。这是有意设计——该字段会被原文发布在公开 Issue 中，明文一旦泄露无法撤回。
+
+## 提交后多久会处理
+
+提交进入仓库的 `submissions/` 目录，由工作流自动创建 `[待审核]` Issue。维护者在 Issue 上打标签后合并或驳回。具体时效取决于维护者排期。
+
+## 为什么提交成功但没有发布
+
+可能原因：草稿已创建但尚未被审核。请通过提交页给出的入口或 QQ 群查询进度。若多次提交同一软件，最早的草稿可能因幂等键基于文件路径而各自独立等待审核。
+
+## 反馈提交失败怎么办
+
+1. 页面在网络失败后会出现「改用 GitHub 提交」按钮，点击后打开预填好的 Issue 表单。
+2. 「复制反馈内容」按钮始终可用，可取走整理好的文本自行提交。
+3. 表单草稿保存在浏览器本地，关闭页面后重新进入仍可恢复；成功提交后自动清除。
+
+## 回声洞投稿有限制吗
+
+有。单条文本不超过 200 字符。投稿写入草稿后进入审核队列，审核通过才会出现在页面上。
+
+## 上传文件有多大限制
+
+单文件上限 2.5 GB（天花板是 OSS 单次 PUT 的 5 GB，再大必须分片）。比它大的文件请改填官网或 GitHub Releases 直链。
+
+## 下载提示额度用尽
+
+本站 OSS 对象采用票据闸门机制：每台设备每天默认 25 次下载额度（后端 `DL_DAILY_LIMIT`），凭约 15 分钟有效的短时票据取流。额度用尽后请次日再试，或改用该软件的官方直链。
+
+---
+
+---
+url: /faq/startup-issues.md
+---
+# 启动与安装问题
+> 启动失败、安装异常与渲染问题的排查
+
+## 双击桌面图标没反应
+
+**现象**：点击桌面图标后无任何窗口出现，多次点击仍无界面。
+
+**原因**：关闭窗口默认收进托盘，进程并未退出；第二个实例被单实例互斥体拦下，而第一个实例未能亮出主窗口。
+
+**处理方式**：查看托盘区（含溢出区）是否有应用图标并点击。若仍无反应，可在任务管理器中结束残留的进程后重新启动；Windows 7 兼容版还可加 `--takeover` 启动一次，该参数会在单实例冲突时直接结束拿不出可见主窗口的现有实例。
+
+## 安装程序提示系统不满足要求
+
+**现象**：运行安装程序时提示系统版本过低并终止安装。
+
+**原因**：Win10 版低于 Windows 10 1809（build 17763），或 Win7 版低于 Windows 7 SP1（.NET 6 在 Windows 7 上要求 SP1）。
+
+**处理方式**：升级到对应系统底线后重试；无法升级时改用网页版，功能一致且不受系统版本限制。
+
+## 安装过程中提示应用正在运行
+
+**现象**：安装过程中弹出对话框提示应用正在运行。
+
+**原因**：旧版本进程未退出（关闭窗口默认收进托盘）。
+
+**处理方式**：按提示确认即可。安装程序会先礼貌关闭（`taskkill`），不退再强杀；应用无未保存状态、设置即时落盘，被杀不丢数据，安装完成后会自动拉起应用。
+
+## 安装后桌面没有快捷方式
+
+**现象**：安装完成后桌面没有应用图标。
+
+**原因**：安装时取消了「创建桌面快捷方式」任务；或在升级场景中，用户此前已删除桌面图标，安装程序按现状保留而不会强行建回。
+
+**处理方式**：重新运行安装程序并勾选「创建桌面快捷方式」任务；或从开始菜单手动创建。
+
+## 启动后界面花屏或不出（Windows 7 兼容版）
+
+**现象**：启动后主界面花屏、出现色块，或完全不显示。
+
+**原因**：显卡驱动不兼容 D3D11 / OpenGL，自动降级链也救不回来。
+
+**处理方式**：以 `--software-render` 参数启动，强制走软件渲染。界面会慢一点，但至少能出来。该参数在 Windows 7 兼容版的正式版构建中同样可用；Win10 版没有渲染相关的启动开关。
+
+## 界面出现随机灰矩形残影
+
+**现象**：抽号页等动画密集页面出现位置随机的浅灰矩形残影，每帧形状不同。
+
+**原因**：Windows 7 老显卡的表面保帧不可靠，局部重绘时未重绘区域露出残留像素。
+
+**处理方式**：Windows 7 上默认已启用软件渲染，该问题从机制上不可能出现。如仍出现，显式加 `--software-render` 参数启动。
+
+## 启动很慢（Windows 7 兼容版）
+
+**现象**：从启动到主窗口露脸需要数秒。
+
+**原因**：.NET 运行时加载与程序集 JIT 开销占大头。实测进程启动到主窗口露脸约 6.4s，其中约 4.4s 花在运行时加载与 JIT 上。
+
+**处理方式**：属预期。发布产物已启用 ReadyToRun 预编译以缩短这一段。老机器上可进一步关闭不必要的开机启动项。
+
+## 排查用的命令行开关
+
+| 开关 | 适用版本 | 作用 |
+| --- | --- | --- |
+| `--software-render` | Windows 7 兼容版 | 强制软件渲染 |
+| `--gpu-render` | Windows 7 兼容版 | 放行 GPU 渲染降级链（对比验证用） |
+| `--takeover` | Windows 7 兼容版 | 单实例冲突时直接结束拿不出可见主窗口的实例 |
+| `--simulate-win7` | Windows 7 兼容版 | 在开发机上强制按 Windows 7 分支运行 |
+| `--minimized` | 两版 | 启动后直接收进托盘，不显示主窗口 |
+| `--palette` | 两版 | 不显示主窗口，直接弹出工具浮窗 |
+
+Win10 版只识别 `--minimized` 与 `--palette`，其余开关会被忽略。
+
+---
+
+---
+url: /friends.md
+---
+# 致谢与许可
+> 本项目依赖的上游组件与致谢信息
+
+## 许可证
+
+本项目与上游一致，采用 **GNU GPL-3.0** 协议开源。你可以自由使用、修改和分发本软件，但修改后的版本必须同样以 GPL-3.0 协议开源。
+
+* 网页端：`LICENSE`
+* Windows 7 兼容版：`LICENSE` / `LICENSE.txt`
+
+## 致谢
+
+| 项目 | 说明 |
+| --- | --- |
+| [Avalonia](https://avaloniaui.net/) | 跨平台 UI 框架，Windows 7 兼容版的 UI 层基础 |
+| [FluentAvalonia](https://github.com/amwx/FluentAvalonia) | Fluent 风格控件库 |
+| [WinUIonWeb](https://github.com/Furry-Xiyi/WinUIonWeb) | 网页端使用的 WinUI 风格 Vue 组件库 |
+| [Vue](https://vuejs.org/) / [Vite](https://vitejs.dev/) / [TypeScript](https://www.typescriptlang.org/) | 网页端技术栈 |
+| [age](https://age-encryption.org/) | 联系方式本地加密所遵循的规范 |
+| 以及所有贡献者 | — |
+
+## 文档站架构致谢
+
+本文档站的站点架构（VuePress 2 + vuepress-theme-plume 主题、目录组织方式与信息架构）参考了 [SECTL/SecRandom-docs](https://github.com/SECTL/SecRandom-docs) 的实现，在此致谢。文档全部内容由本项目独立撰写。
+
+## 相关链接
+
+| 链接 | 地址 |
+| --- | --- |
+| 主站 | `https://classsoftwarehub.cn` |
+| 备用站点 | `https://classsoftwarehub.132614.xyz`、`https://classsoftwarehub.xfane.com` |
+| 网页端仓库 | `https://github.com/c1201y/ClassSoftwareHub` |
+| Windows 7 版仓库 | `https://github.com/c1201y/ClassSoftwareHub-windows7` |
+| WinUI 3 原版仓库 | `https://github.com/c1201y/ClassSoftwareHub-Desktop` |
+| 问题反馈 | `https://github.com/c1201y/ClassSoftwareHub/issues` |
+| QQ 群 | 487903798 |
+| 投喂作者 | `https://ifdian.net/a/TinyNickCSHub` |
+
+---
+
+---
+url: /team.md
+---
+# 团队
+## 开发团队
+
+## 鸣谢
+
+以下老师与同学为项目提供了开发之外的支持。软件与上游组件的完整致谢见 [致谢与许可](./friends.md)。
+
+| 致谢对象 | 贡献 |
+| --- | --- |
+| 开心的阿罗娜（热心 QQ 群友） | 赞助桌面端开发与网站服务器搭建 |
+| Xr080606 | 赞助桌面端开发与网站服务器搭建 |
+
+本页分工与鸣谢信息与网页端设置页「关于」下方的「鸣谢」卡片保持一致。想参与开发或反馈问题，请阅读 [贡献指南](./dev/contribute.md)。
